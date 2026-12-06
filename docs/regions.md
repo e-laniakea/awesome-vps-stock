@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [vps0.cc](https://vps0.cc/) · [捡漏区](https://vps0.cc/deals)
 
-> 更新：`2026-12-07 01:02`（UTC+8）
+> 更新：`2026-12-07 01:03`（UTC+8）
 
 ## 日本 Japan
 

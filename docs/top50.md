@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [vps0.cc](https://vps0.cc/) · [捡漏区](https://vps0.cc/deals) · [IP 纯净度](https://vps0.cc/ipcheck)
 
-> 更新：`2026-12-07 01:02`（UTC+8）｜ 收录 `50` 款
+> 更新：`2026-12-07 01:03`（UTC+8）｜ 收录 `50` 款
 
 仅保留 `in-stock` 且等效月付 `≤ ¥120` 的常规配置，每家厂商最多展示 2 款。完整实时筛选请前往 [vps0.cc](https://vps0.cc/)。
 

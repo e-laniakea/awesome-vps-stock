@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [vps0.cc](https://vps0.cc/) · [CN2 GIA](https://vps0.cc/vps/cn2-gia) · [AS9929](https://vps0.cc/vps/as9929) · [CMIN2](https://vps0.cc/vps/cmin2) · [台湾 HiNet](https://vps0.cc/vps/tw-hinet)
 
-> 更新：`2026-12-07 01:02`（UTC+8）｜ 收录 `30` 款
+> 更新：`2026-12-07 01:03`（UTC+8）｜ 收录 `30` 款
 
 中国大陆方向直连或回程优化且当前有货的套餐，含实测延迟。
 

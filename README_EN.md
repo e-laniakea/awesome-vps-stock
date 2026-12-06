@@ -5,10 +5,10 @@
 [![Auto Update](https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml/badge.svg)](https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml)
 ![Providers](https://img.shields.io/badge/Providers-144-1d4ed8?style=flat-square)
 ![Plans](https://img.shields.io/badge/Plans-8473-0f766e?style=flat-square)
-![In Stock](https://img.shields.io/badge/In%20Stock-5461-15803d?style=flat-square)
-![Updated](https://img.shields.io/badge/Updated-2026--12--06%2017%3A02-475569?style=flat-square)
+![In Stock](https://img.shields.io/badge/In%20Stock-5453-15803d?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--06%2017%3A03-475569?style=flat-square)
 
-Twice-daily snapshot of verified `in-stock` VPS plans across **144 providers / 8473 plans** (5461 in stock as of `2026-12-06 17:02` UTC), normalized to monthly CNY.
+Twice-daily snapshot of verified `in-stock` VPS plans across **144 providers / 8473 plans** (5453 in stock as of `2026-12-06 17:03` UTC), normalized to monthly CNY.
 
 For live filtering, price history, and restock alerts use **[vps0.cc](https://vps0.cc/)** directly. This repo keeps daily diffs, JSON snapshots, and a CLI IP check script.
 

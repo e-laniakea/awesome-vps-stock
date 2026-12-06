@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [vps0.cc](https://vps0.cc/) · [原生/家宽专题](https://vps0.cc/vps/native-ip) · [IP 纯净度查询](https://vps0.cc/ipcheck)
 
-> 更新：`2026-12-07 01:02`（UTC+8）｜ 收录 `30` 款
+> 更新：`2026-12-07 01:03`（UTC+8）｜ 收录 `30` 款
 
 自带原生 IP、双 ISP 或住宅家宽标签的在售套餐，下单后可用 [vps0.cc/ipcheck](https://vps0.cc/ipcheck) 复测纯净度。
 

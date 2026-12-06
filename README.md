@@ -5,10 +5,10 @@
 [![Auto Update](https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml/badge.svg)](https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml)
 ![Providers](https://img.shields.io/badge/Providers-144-1d4ed8?style=flat-square)
 ![Plans](https://img.shields.io/badge/Plans-8473-0f766e?style=flat-square)
-![In Stock](https://img.shields.io/badge/In%20Stock-5461-15803d?style=flat-square)
-![Updated](https://img.shields.io/badge/Updated-2026--12--07%2001%3A02-475569?style=flat-square)
+![In Stock](https://img.shields.io/badge/In%20Stock-5453-15803d?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--07%2001%3A03-475569?style=flat-square)
 
-每 12 小时同步全球 **144 家厂商 / 8473 款套餐**（当前有货 **5461** 款），统一折算成月付人民币（`2026-12-07 01:02` UTC+8）。
+每 12 小时同步全球 **144 家厂商 / 8473 款套餐**（当前有货 **5453** 款），统一折算成月付人民币（`2026-12-07 01:03` UTC+8）。
 
 交互筛选、历史价格与补货提醒直接用主站 **[vps0.cc](https://vps0.cc/)**；本仓库放精简榜单、异动记录、JSON 快照和终端查 IP 脚本。
 
