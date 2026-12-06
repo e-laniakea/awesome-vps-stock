@@ -1,12 +1,8 @@
-name: Submit Missing VPS Provider
-description: Suggest a reliable VPS provider or official deals page to track on VPS0.cc and awesome-vps-stock
+name: Submit Missing Provider / 补录厂商
+description: 提交未被 VPS0.cc 收录的官方 VPS 厂商或促销页面
 title: "[Provider]: "
 labels: ["provider-request"]
 body:
-  - type: markdown
-    attributes:
-      value: |
-        感谢推荐新厂商！核实可用后，我们会加入 [VPS0.cc](https://vps0.cc/) 实时库存监控并同步到本榜单。
   - type: input
     id: provider_name
     attributes:
@@ -17,21 +13,21 @@ body:
   - type: input
     id: storefront_url
     attributes:
-      label: 官方订购页 / 促销页链接 (Official Store / Deals URL)
+      label: 官方订购页或促销页链接 / Official Store URL
       placeholder: https://...
     validations:
       required: true
   - type: input
     id: regions
     attributes:
-      label: 机房地区与线路特点 (Locations & Network Routes)
+      label: 机房地区与线路 / Locations & Routes
       placeholder: e.g. JP Tokyo / CN2 GIA / Native IP
     validations:
       required: false
   - type: textarea
     id: notes
     attributes:
-      label: 补充说明或测试 IP (Optional Notes / Looking Glass / Test IP)
-      placeholder: Any test IP, looking glass URL, or reason you recommend this provider.
+      label: 补充说明或公开测试 IP / Notes or Test IP
+      placeholder: Looking Glass 链接或公开测试 IP（可选）
     validations:
       required: false

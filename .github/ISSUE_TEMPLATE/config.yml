@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: VPS0.cc 实时库存与筛选
+    url: https://vps0.cc/
+    about: 按地区、预算、线路与 IP 属性实时检索全站有货套餐。
+  - name: IP 纯净度在线检测
+    url: https://vps0.cc/ipcheck
+    about: 检测任意公网 IP / 域名 / ASN 风险分、原生归属与黑名单。
+  - name: GitHub Discussions 交流区
+    url: https://github.com/e-laniakea/awesome-vps-stock/discussions
+    about: 选型建议、踩坑避雷与长期交流讨论。

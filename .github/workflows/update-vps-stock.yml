@@ -35,6 +35,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md README_EN.md docs/ data/snapshot.json
-          git commit -m "chore: update Top 50 in-stock VPS rankings ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          git add README.md README_EN.md docs/ data/snapshot.json feed.xml
+          git commit -m "chore: update VPS rankings & movers ($(date -u +'%Y-%m-%d %H:%M UTC'))"
           git push

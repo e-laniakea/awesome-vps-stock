@@ -1,0 +1,26 @@
+name: Benchmark & IP Report / 实测与纠错反馈
+description: 提交实测 IP 纯净度、延迟数据，或反馈价格/库存/路线标注错误
+title: "[Report]: "
+labels: ["benchmark"]
+body:
+  - type: input
+    id: provider_plan
+    attributes:
+      label: 厂商与型号 / Provider & Plan
+      placeholder: e.g. AkileCloud HK Lite / Plan ID
+    validations:
+      required: true
+  - type: input
+    id: report_url
+    attributes:
+      label: VPS0.cc 检测链接或官网页面 / IP Check Link (Optional)
+      placeholder: https://vps0.cc/ipcheck?ip=...
+    validations:
+      required: false
+  - type: textarea
+    id: metrics
+    attributes:
+      label: 实测数据或勘误内容 / Measured Data or Correction
+      placeholder: 例如：三网晚高峰延迟、实际路由（去程/回程）、当前官网是否缺货或价格变动
+    validations:
+      required: true

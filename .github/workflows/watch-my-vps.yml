@@ -1,0 +1,48 @@
+name: Watch My VPS Stock
+
+on:
+  # Uncomment below after forking to run hourly automatically:
+  # schedule:
+  #   - cron: "0 * * * *"
+  workflow_dispatch:
+    inputs:
+      query:
+        description: "Keyword filter (e.g. DMIT / RackNerd / HiNet)"
+        required: false
+        default: ""
+      region:
+        description: "Country code (e.g. JP / HK / US / SG / TW)"
+        required: false
+        default: ""
+      route:
+        description: "Route filter (e.g. CN2 GIA / AS9929 / CMIN2)"
+        required: false
+        default: ""
+      max_cny:
+        description: "Max equivalent monthly CNY price (e.g. 35)"
+        required: false
+        default: "35"
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Query VPS0.cc stock & notify
+        env:
+          WATCH_QUERY: ${{ github.event.inputs.query || vars.WATCH_QUERY || '' }}
+          WATCH_REGION: ${{ github.event.inputs.region || vars.WATCH_REGION || '' }}
+          WATCH_ROUTE: ${{ github.event.inputs.route || vars.WATCH_ROUTE || '' }}
+          WATCH_PRESET: ${{ vars.WATCH_PRESET || '' }}
+          WATCH_MAX_CNY: ${{ github.event.inputs.max_cny || vars.WATCH_MAX_CNY || '' }}
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/watch_stock.py
