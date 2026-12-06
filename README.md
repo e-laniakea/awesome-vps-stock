@@ -5,12 +5,12 @@
 [![Auto Update](https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml/badge.svg)](https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml)
 ![Providers](https://img.shields.io/badge/Providers-144%2B-1d4ed8?style=flat-square)
 ![Total Plans](https://img.shields.io/badge/Tracked%20Plans-8475%2B-0f766e?style=flat-square)
-![In Stock](https://img.shields.io/badge/In%20Stock-5519-15803d?style=flat-square)
-![Updated](https://img.shields.io/badge/Updated-2026--12--06%2009%3A07-475569?style=flat-square)
+![In Stock](https://img.shields.io/badge/In%20Stock-5517-15803d?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--06%2009%3A21-475569?style=flat-square)
 
 > 由 **[VPS0.cc](https://vps0.cc/)** 实时监控引擎驱动，通过 GitHub Actions 每天自动拉取全球 **144 家 VPS 厂商、8475+ 官方套餐** 最新库存与汇率，统一折算为**等效人民币月付**（年付÷12、小时×730）生成本榜单。
 >
-> **最后更新**：`2026-12-06 09:07`（北京时间 UTC+8）｜ **当前全站有货**：`5519` 款
+> **最后更新**：`2026-12-06 09:21`（北京时间 UTC+8）｜ **当前全站有货**：`5517` 款
 
 ---
 
@@ -25,7 +25,7 @@
 
 ## 🏆 今日 Top 50 性价比有货 VPS 榜单
 
-> 按同区同配置性价比（`isTopValue` / 同档分位数 / 实测延迟 / 等效月付）综合排序，每家厂商最多展示 2 款代表机型以保证多样性。完整 **5519** 款有货筛选请前往 **[VPS0.cc 实时看板](https://vps0.cc/)**。
+> 按同区同配置性价比（`isTopValue` / 同档分位数 / 实测延迟 / 等效月付）综合排序，每家厂商最多展示 2 款代表机型以保证多样性。完整 **5517** 款有货筛选请前往 **[VPS0.cc 实时看板](https://vps0.cc/)**。
 
 | # | 厂商 | 型号 | 地区 | 配置 | 线路 / IP | 原价 | 折合月付 | 实时核验 |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- | ---: | :---: |

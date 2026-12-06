@@ -2,7 +2,7 @@
 
 [⬅️ 返回总榜 README](../README.md) · [🌐 VPS0.cc 实时看板](https://vps0.cc/) · [CN2 GIA](https://vps0.cc/vps/cn2-gia) · [AS9929](https://vps0.cc/vps/as9929) · [CMIN2](https://vps0.cc/vps/cmin2) · [台湾 HiNet](https://vps0.cc/vps/tw-hinet)
 
-> **更新时间**：`2026-12-06 09:07`（UTC+8）｜ **当前收录**：`30` 款有货套餐
+> **更新时间**：`2026-12-06 09:21`（UTC+8）｜ **当前收录**：`30` 款有货套餐
 
 实时筛选中国大陆方向直连/回程优化且当前有货的 VPS 套餐，包含实测延迟参考。
 
@@ -22,7 +22,7 @@
 | 12 | [TooServer](https://vps0.cc/providers/tooserver) | 轻量型 100M | 🇹🇼 台湾·台中 | 2C / 2GB / 20GB · 不限流量 | HiNet, 中华电信, 独享固定 IP (23ms) | ¥550/月 | **¥550.00**/月 | [查看实时库存](https://vps0.cc/#overview?plan=tooserver-tch-100) |
 | 13 | [干杯Cloud](https://vps0.cc/providers/ganbeicloud) | CN2 GIA 线路机 · M | 🇺🇸 美国·洛杉矶 | 2C / 2GB / 30GB · 1500 GB | CN2 GIA, CN2 | ¥130/月 | **¥130.00**/月 | [查看实时库存](https://vps0.cc/#overview?plan=ganbeicloud-56) |
 | 14 | [星舰云](https://vps0.cc/providers/starship) | Taiwan-HiNet #1 (Static IP) | 🇹🇼 台湾 | 2C / 2GB / 20GB · 20 TB | HiNet, 固定 IP | 起 ¥258/月 | **¥258.00**/月 | [查看实时库存](https://vps0.cc/#overview?plan=starship-tw-hinet-1) |
-| 15 | [Serverfield](https://vps0.cc/providers/serverfield) | 中華電信 (Hinet - Chunghwa Telecom) VPS - 4T | 🇹🇼 台湾·台中 | 4C / 8GB / 80GB · 4.000GB | HiNet, 中华电信, NAT (24ms) | 起 $105.99/月 | **¥706.39**/月 | [查看实时库存](https://vps0.cc/#overview?plan=store-serverfield-1nsv1rm) |
+| 15 | [Serverfield](https://vps0.cc/providers/serverfield) | 中華電信 (Hinet - Chunghwa Telecom) VPS - 4T | 🇹🇼 台湾·台中 | 4C / 8GB / 80GB · 4.000GB | HiNet, 中华电信, NAT (27ms) | 起 $105.99/月 | **¥706.39**/月 | [查看实时库存](https://vps0.cc/#overview?plan=store-serverfield-1nsv1rm) |
 | 16 | [AkileCloud](https://vps0.cc/providers/akilecloud) | LAXPro-Ultra | 🇺🇸 美国 | 4C / 4GB / 40GB · 5000GB/月 | 大陆优化, 原生 IP | ¥324.99/月 | **¥324.99**/月 | [查看实时库存](https://vps0.cc/#overview?plan=akile-plan-857) |
 | 17 | [Tudcloud](https://vps0.cc/providers/tudcloud) | HK.KVM.1C1G | 🇭🇰 香港 | 1C / 1GB / 10GB · 3Mbps | CN2 GIA, CN2 | 起 $5/月 | **¥33.32**/月 | [查看实时库存](https://vps0.cc/#overview?plan=store-tudcloud-68rjac) |
 | 18 | [Tudcloud](https://vps0.cc/providers/tudcloud) | HK.KVM.1C2G | 🇭🇰 香港 | 1C / 2GB / 15GB · 5Mbps | CN2 GIA, CN2 | 起 $8/月 | **¥53.32**/月 | [查看实时库存](https://vps0.cc/#overview?plan=store-tudcloud-177oo5p) |

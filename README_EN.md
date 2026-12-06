@@ -5,12 +5,12 @@
 [![Auto Update](https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml/badge.svg)](https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml)
 ![Providers](https://img.shields.io/badge/Providers-144%2B-1d4ed8?style=flat-square)
 ![Total Plans](https://img.shields.io/badge/Tracked%20Plans-8475%2B-0f766e?style=flat-square)
-![In Stock](https://img.shields.io/badge/In%20Stock-5519-15803d?style=flat-square)
-![Updated](https://img.shields.io/badge/Updated-2026--12--06%2001%3A07-475569?style=flat-square)
+![In Stock](https://img.shields.io/badge/In%20Stock-5517-15803d?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--06%2001%3A21-475569?style=flat-square)
 
 > Automated twice-daily index of the **Top 50 best-value in-stock VPS plans** across **144+ cloud & hosting providers (8475+ plans)**, powered by **[VPS0.cc](https://vps0.cc/)**. All currencies & billing cycles (hourly, monthly, quarterly, annual) are normalized to an equivalent monthly cost for fair side-by-side comparison.
 >
-> **Last Updated**: `2026-12-06 01:07` (UTC) | **Currently In Stock**: `5519` plans
+> **Last Updated**: `2026-12-06 01:21` (UTC) | **Currently In Stock**: `5517` plans
 
 ---
 
@@ -25,7 +25,7 @@
 
 ## 🏆 Top 50 Best-Value In-Stock VPS Plans
 
-> Ranked by peer value percentile, tested latency, and normalized monthly price (capped at 2 plans per provider for diversity). Explore all **5519** in-stock plans at **[VPS0.cc](https://vps0.cc/)**.
+> Ranked by peer value percentile, tested latency, and normalized monthly price (capped at 2 plans per provider for diversity). Explore all **5517** in-stock plans at **[VPS0.cc](https://vps0.cc/)**.
 
 | # | Provider | Plan | Location | Specs | Network / IP | Price | Equiv. Monthly | Action |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- | ---: | :---: |

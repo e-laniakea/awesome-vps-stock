@@ -2,7 +2,7 @@
 
 [⬅️ 返回总榜 README](../README.md) · [🌐 VPS0.cc 实时看板](https://vps0.cc/) · [原生/家宽专题](https://vps0.cc/vps/native-ip) · [IP 纯净度检测](https://vps0.cc/ipcheck)
 
-> **更新时间**：`2026-12-06 09:07`（UTC+8）｜ **当前收录**：`30` 款有货套餐
+> **更新时间**：`2026-12-06 09:21`（UTC+8）｜ **当前收录**：`30` 款有货套餐
 
 实时筛选自带原生 IP、双 ISP 或住宅家宽标签的在售套餐，适合 AI 服务、跨境业务与流媒体场景。建议下单后前往 [VPS0.cc/ipcheck](https://vps0.cc/ipcheck) 复测 IP 纯净度。
 
