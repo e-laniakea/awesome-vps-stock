@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [vps0.cc](https://vps0.cc/) · [捡漏区](https://vps0.cc/deals)
 
-> 更新：`2026-12-07 01:03`（UTC+8）｜ 收录 `30` 款
+> 更新：`2026-12-07 04:30`（UTC+8）｜ 收录 `30` 款
 
 全周期折算等效月付不超过 ¥35 的有货套餐。
 
@@ -15,8 +15,8 @@
 | 5 | [轻云互联](https://vps0.cc/providers/qingyunl) · [QiMini-轻量级(香港)](https://vps0.cc/#overview?plan=qingyunl-sku-194) | 香港 | 1C 0.5G 40G · 不限 | CN2 GIA · CN2 | **¥25**/月 |
 | 6 | [丽萨主机](https://vps0.cc/providers/lisahost) · [美国9929精品网 - 美国原生ip](https://vps0.cc/#overview?plan=lisahost-66) | 美国·洛杉矶 | 1C 1G 10G · 400GB | AS9929 · 原生 IP | **¥24.92**/月 (¥299/年) |
 | 7 | [丽萨主机](https://vps0.cc/providers/lisahost) · [美国4837三网大陆回程优化 - 双ISP家宽住宅美国原生…](https://vps0.cc/#overview?plan=lisahost-52) | 美国·洛杉矶 | 1C 1G 10G · 600GB | AS4837 · 大陆优化 | **¥33.25**/月 (¥399/年) |
-| 8 | [ExtraVM](https://vps0.cc/providers/extravm) · [1GB RAM](https://vps0.cc/#overview?plan=store-extravm-1vh2rta) | 日本·东京 | 1C 1G 15G · 1TB | 44ms | **¥33.35**/月 ($5/月) |
-| 9 | [ExtraVM](https://vps0.cc/providers/extravm) · [1GB RAM](https://vps0.cc/#overview?plan=store-extravm-18nmnur) | 新加坡 | 1C 1G 15G · 1TB | 38ms | **¥33.35**/月 ($5/月) |
+| 8 | [ExtraVM](https://vps0.cc/providers/extravm) · [1GB RAM](https://vps0.cc/#overview?plan=store-extravm-1vh2rta) | 日本·东京 | 1C 1G 15G · 1TB | 47ms | **¥33.35**/月 ($5/月) |
+| 9 | [ExtraVM](https://vps0.cc/providers/extravm) · [1GB RAM](https://vps0.cc/#overview?plan=store-extravm-18nmnur) | 新加坡 | 1C 1G 15G · 1TB | 31ms | **¥33.35**/月 ($5/月) |
 | 10 | [AkileCloud](https://vps0.cc/providers/akilecloud) · [HKLite-Mini](https://vps0.cc/#overview?plan=akile-plan-811) | 香港 | 1C 1G 10G · 2500GB/月 | PCCW · Cogent | **¥24.99**/月 |
 | 11 | [AkileCloud](https://vps0.cc/providers/akilecloud) · [JPHyper-Mini](https://vps0.cc/#overview?plan=akile-plan-944) | 日本 | 2C 2G 10G · 2500GB/月 | GSL · PCCW | **¥25.99**/月 |
 | 12 | [HostSailor](https://vps0.cc/providers/hostsailor) · [Mini sailor](https://vps0.cc/#overview?plan=hostsailor-kvm-vps-ssd-mini-sailor) | 美国·洛杉矶 | 1C 0.25G 10G · 256GB | 142ms | **¥19.94**/月 ($2.99/月) |

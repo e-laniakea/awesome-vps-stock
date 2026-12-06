@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [vps0.cc](https://vps0.cc/) · [CN2 GIA](https://vps0.cc/vps/cn2-gia) · [AS9929](https://vps0.cc/vps/as9929) · [CMIN2](https://vps0.cc/vps/cmin2) · [台湾 HiNet](https://vps0.cc/vps/tw-hinet)
 
-> 更新：`2026-12-07 01:03`（UTC+8）｜ 收录 `30` 款
+> 更新：`2026-12-07 04:30`（UTC+8）｜ 收录 `30` 款
 
 中国大陆方向直连或回程优化且当前有货的套餐，含实测延迟。
 
@@ -10,7 +10,7 @@
 | :---: | :--- | :--- | :--- | :--- | ---: |
 | 1 | [DediOne](https://vps0.cc/providers/dedione) · [20260606-LAX.VPS.CMIN2.1C1G10…](https://vps0.cc/#overview?plan=store-dedione-ob3iwh) | 美国·洛杉矶 | 1G 10G · 5Mbps | CMIN2 · 143ms | **¥11.11**/月 ($19.99/年) |
 | 2 | [Lamhosting](https://vps0.cc/providers/lamhosting) · [HiNet-B](https://vps0.cc/#overview?plan=lamhosting-hinet-b) | 台湾 | 2C 2G 20G · 2T 单向 | HiNet · 动态 IP | **¥29.99**/月 |
-| 3 | [TooServer](https://vps0.cc/providers/tooserver) · [轻量型 40M](https://vps0.cc/#overview?plan=tooserver-tch-40) | 台湾·台中 | 2C 2G 20G · 不限 | HiNet · 中华电信 · 25ms | **¥350**/月 |
+| 3 | [TooServer](https://vps0.cc/providers/tooserver) · [轻量型 40M](https://vps0.cc/#overview?plan=tooserver-tch-40) | 台湾·台中 | 2C 2G 20G · 不限 | HiNet · 中华电信 · 23ms | **¥350**/月 |
 | 4 | [轻云互联](https://vps0.cc/providers/qingyunl) · [QiSuper-建站型(香港)](https://vps0.cc/#overview?plan=qingyunl-sku-195) | 香港 | 2C 1G 60G · 不限 | CN2 GIA · CN2 | **¥30**/月 |
 | 5 | [DediOne](https://vps0.cc/providers/dedione) · [LAX.VPS.CN2.1C1G10G-Annual](https://vps0.cc/#overview?plan=store-dedione-o95u05) | 美国·洛杉矶 | 1G 10G · 500GB | CN2 GIA · CN2 · 147ms | **¥32.79**/月 ($59/年) |
 | 6 | [AkileCloud](https://vps0.cc/providers/akilecloud) · [DE9929-Starter](https://vps0.cc/#overview?plan=akile-plan-1106) | 德国 | 1C 1G 10G · 1000GB/月 | AS9929 · 大陆优化 | **¥39.9**/月 |
@@ -20,7 +20,7 @@
 | 10 | [丽萨主机](https://vps0.cc/providers/lisahost) · [日本原生IP大带宽VPS - 大陆优化网络](https://vps0.cc/#overview?plan=lisahost-96) | 日本 | 1C 1G 10G · 600GB | 大陆优化 · 原生 IP | **¥41.58**/月 (¥499/年) |
 | 11 | [丽萨主机](https://vps0.cc/providers/lisahost) · [美国9929精品网 - 美国原生ip](https://vps0.cc/#overview?plan=lisahost-66) | 美国·洛杉矶 | 1C 1G 10G · 400GB | AS9929 · 原生 IP | **¥24.92**/月 (¥299/年) |
 | 12 | [干杯Cloud](https://vps0.cc/providers/ganbeicloud) · [CN2 GIA 线路机 · S](https://vps0.cc/#overview?plan=ganbeicloud-55) | 美国·洛杉矶 | 1C 1G 20G · 800 GB | CN2 GIA · CN2 | **¥70**/月 |
-| 13 | [TooServer](https://vps0.cc/providers/tooserver) · [轻量型 100M](https://vps0.cc/#overview?plan=tooserver-tch-100) | 台湾·台中 | 2C 2G 20G · 不限 | HiNet · 中华电信 · 25ms | **¥550**/月 |
+| 13 | [TooServer](https://vps0.cc/providers/tooserver) · [轻量型 100M](https://vps0.cc/#overview?plan=tooserver-tch-100) | 台湾·台中 | 2C 2G 20G · 不限 | HiNet · 中华电信 · 23ms | **¥550**/月 |
 | 14 | [AkileCloud](https://vps0.cc/providers/akilecloud) · [DE9929-Standard](https://vps0.cc/#overview?plan=akile-plan-1107) | 德国 | 1C 1G 20G · 2000GB/月 | AS9929 · 大陆优化 | **¥79.9**/月 |
 | 15 | [干杯Cloud](https://vps0.cc/providers/ganbeicloud) · [CN2 GIA 线路机 · M](https://vps0.cc/#overview?plan=ganbeicloud-56) | 美国·洛杉矶 | 2C 2G 30G · 1500 GB | CN2 GIA · CN2 | **¥130**/月 |
 | 16 | [星舰云](https://vps0.cc/providers/starship) · [Taiwan-HiNet #1 (Static IP)](https://vps0.cc/#overview?plan=starship-tw-hinet-1) | 台湾 | 2C 2G 20G · 20 TB | HiNet · 固定 IP | **¥258**/月 |

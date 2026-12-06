@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [vps0.cc](https://vps0.cc/) · [捡漏区](https://vps0.cc/deals)
 
-> 更新：`2026-12-07 01:03`（UTC+8）
+> 更新：`2026-12-07 04:30`（UTC+8）
 
 ## 日本 Japan
 
@@ -12,9 +12,9 @@
 | :---: | :--- | :--- | :--- | :--- | ---: |
 | 1 | [丽萨主机](https://vps0.cc/providers/lisahost) · [日本原生IP大带宽VPS - 大陆优化网络](https://vps0.cc/#overview?plan=lisahost-96) | 日本 | 1C 1G 10G · 600GB | 大陆优化 · 原生 IP | **¥41.58**/月 (¥499/年) |
 | 2 | [BandwagonHost](https://vps0.cc/providers/bandwagonhost) · [SPECIAL 40G KVM PROMO V5 - CN…](https://vps0.cc/#overview?plan=social-bandwagonhost-88-jpty-1) | 日本·Tokyo | 3C 2G 40G · 2000 GB | CN2 GIA · CN2 | **¥200.08**/月 ($89.99/季) |
-| 3 | [ExtraVM](https://vps0.cc/providers/extravm) · [1GB RAM](https://vps0.cc/#overview?plan=store-extravm-1vh2rta) | 日本·东京 | 1C 1G 15G · 1TB | 44ms | **¥33.35**/月 ($5/月) |
+| 3 | [ExtraVM](https://vps0.cc/providers/extravm) · [1GB RAM](https://vps0.cc/#overview?plan=store-extravm-1vh2rta) | 日本·东京 | 1C 1G 15G · 1TB | 47ms | **¥33.35**/月 ($5/月) |
 | 4 | [BandwagonHost](https://vps0.cc/providers/bandwagonhost) · [SPECIAL 40G KVM PROMO V5 - CN…](https://vps0.cc/#overview?plan=social-bandwagonhost-88-jpos-1) | 日本·Osaka | 3C 2G 40G · 2000 GB | CN2 GIA · CN2 | **¥200.08**/月 ($89.99/季) |
-| 5 | [ExtraVM](https://vps0.cc/providers/extravm) · [2GB RAM](https://vps0.cc/#overview?plan=store-extravm-1s6wgqn) | 日本·东京 | 1C 2G 30G · 2TB | 44ms | **¥53.36**/月 ($8/月) |
+| 5 | [ExtraVM](https://vps0.cc/providers/extravm) · [2GB RAM](https://vps0.cc/#overview?plan=store-extravm-1s6wgqn) | 日本·东京 | 1C 2G 30G · 2TB | 47ms | **¥53.36**/月 ($8/月) |
 | 6 | [AkileCloud](https://vps0.cc/providers/akilecloud) · [JPHyper-Mini](https://vps0.cc/#overview?plan=akile-plan-944) | 日本 | 2C 2G 10G · 2500GB/月 | GSL · PCCW | **¥25.99**/月 |
 | 7 | [AkileCloud](https://vps0.cc/providers/akilecloud) · [JPIIJ-Starter](https://vps0.cc/#overview?plan=akile-plan-820) | 日本 | 1C 1G 20G · 2000GB/月 | IIJ · SoftBank | **¥48.6**/月 |
 | 8 | [Misaka Network](https://vps0.cc/providers/misaka) · [S3N-1C2G](https://vps0.cc/#overview?plan=misaka-tokyo-s3n-1c2g-premium) | 日本·东京 | 1C 2G 32G · 2 TB | 44ms | **¥133.4**/月 ($20/月) |
@@ -66,8 +66,8 @@
 | 10 | [HostSailor](https://vps0.cc/providers/hostsailor) · [Mini sailor](https://vps0.cc/#overview?plan=hostsailor-kvm-vps-ssd-mini-sailor) | 美国·洛杉矶 | 1C 0.25G 10G · 256GB | 142ms | **¥19.94**/月 ($2.99/月) |
 | 11 | [HostSailor](https://vps0.cc/providers/hostsailor) · [Sailor](https://vps0.cc/#overview?plan=hostsailor-kvm-vps-ssd-sailor) | 美国·洛杉矶 | 2C 0.5G 15G · 512GB | 142ms | **¥33.28**/月 ($4.99/月) |
 | 12 | [干杯Cloud](https://vps0.cc/providers/ganbeicloud) · [CN2 GIA 线路机 · M](https://vps0.cc/#overview?plan=ganbeicloud-56) | 美国·洛杉矶 | 2C 2G 30G · 1500 GB | CN2 GIA · CN2 | **¥130**/月 |
-| 13 | [Misaka Network](https://vps0.cc/providers/misaka) · [S2N-1C1G](https://vps0.cc/#overview?plan=misaka-sanjose-s2n-1c1g-premium) | 美国·圣何塞 | 1C 1G 16G · 1 TB | 158ms | **¥40.02**/月 ($6/月) |
-| 14 | [Misaka Network](https://vps0.cc/providers/misaka) · [S2N-1C2G](https://vps0.cc/#overview?plan=misaka-seattle-s2n-1c2g-premium) | 美国·西雅图 | 1C 2G 32G · 2 TB | 125ms | **¥66.7**/月 ($10/月) |
+| 13 | [Misaka Network](https://vps0.cc/providers/misaka) · [S2N-1C1G](https://vps0.cc/#overview?plan=misaka-sanjose-s2n-1c1g-premium) | 美国·圣何塞 | 1C 1G 16G · 1 TB | 157ms | **¥40.02**/月 ($6/月) |
+| 14 | [Misaka Network](https://vps0.cc/providers/misaka) · [S2N-1C2G](https://vps0.cc/#overview?plan=misaka-seattle-s2n-1c2g-premium) | 美国·西雅图 | 1C 2G 32G · 2 TB | 126ms | **¥66.7**/月 ($10/月) |
 | 15 | [edgeNAT](https://vps0.cc/providers/edgenat) · [CERA4837 · 美西 D2](https://vps0.cc/#overview?plan=edgenat-sku-123) | 美国·洛杉矶 | 2C 2G 50G · 2000G | AS4837 | **¥60**/月 |
 
 ## 新加坡 Singapore
@@ -76,14 +76,14 @@
 
 | # | 厂商 / 型号 | 地区 | 配置 | 线路 / IP | 折合月付 |
 | :---: | :--- | :--- | :--- | :--- | ---: |
-| 1 | [ExtraVM](https://vps0.cc/providers/extravm) · [1GB RAM](https://vps0.cc/#overview?plan=store-extravm-18nmnur) | 新加坡 | 1C 1G 15G · 1TB | 38ms | **¥33.35**/月 ($5/月) |
-| 2 | [ExtraVM](https://vps0.cc/providers/extravm) · [2GB RAM](https://vps0.cc/#overview?plan=store-extravm-e55hc2) | 新加坡 | 1C 2G 30G · 2TB | 38ms | **¥53.36**/月 ($8/月) |
+| 1 | [ExtraVM](https://vps0.cc/providers/extravm) · [1GB RAM](https://vps0.cc/#overview?plan=store-extravm-18nmnur) | 新加坡 | 1C 1G 15G · 1TB | 31ms | **¥33.35**/月 ($5/月) |
+| 2 | [ExtraVM](https://vps0.cc/providers/extravm) · [2GB RAM](https://vps0.cc/#overview?plan=store-extravm-e55hc2) | 新加坡 | 1C 2G 30G · 2TB | 31ms | **¥53.36**/月 ($8/月) |
 | 3 | [BandwagonHost](https://vps0.cc/providers/bandwagonhost) · [SPECIAL 40G KVM PROMO V5 - SI…](https://vps0.cc/#overview?plan=social-bandwagonhost-173-sg-8) | 新加坡·Singapo… | 2C 2G 40G · 500 GB | CN2 GIA · CN2 | **¥333.43**/月 ($49.99/月) |
-| 4 | [Misaka Network](https://vps0.cc/providers/misaka) · [S3N-1C1G](https://vps0.cc/#overview?plan=misaka-singapore-s3n-1c1g-premium) | 新加坡 | 1C 1G 16G · 1 TB | 34ms | **¥66.7**/月 ($10/月) |
+| 4 | [Misaka Network](https://vps0.cc/providers/misaka) · [S3N-1C1G](https://vps0.cc/#overview?plan=misaka-singapore-s3n-1c1g-premium) | 新加坡 | 1C 1G 16G · 1 TB | 30ms | **¥66.7**/月 ($10/月) |
 | 5 | [BandwagonHost](https://vps0.cc/providers/bandwagonhost) · [SPECIAL 80G KVM PROMO V5 - SI…](https://vps0.cc/#overview?plan=social-bandwagonhost-174-sg-8) | 新加坡·Singapo… | 4C 4G 80G · 1000 GB | CN2 GIA · CN2 | **¥580.22**/月 ($86.99/月) |
-| 6 | [Misaka Network](https://vps0.cc/providers/misaka) · [S3N-1C2G](https://vps0.cc/#overview?plan=misaka-singapore-s3n-1c2g-premium) | 新加坡 | 1C 2G 32G · 2 TB | 34ms | **¥133.4**/月 ($20/月) |
-| 7 | [TooServer](https://vps0.cc/providers/tooserver) · [新加坡 8vCore-EPYC VPS 16G/160G…](https://vps0.cc/#overview?plan=tooserver-singapore-vps-4776) | 新加坡 | 8C 16G 160G · 不限 | 独享 IP · 原生 IP · 36ms | **¥599**/月 |
-| 8 | [TooServer](https://vps0.cc/providers/tooserver) · [新加坡 2vCore VPS 4GB/20G SSD 1G…](https://vps0.cc/#overview?plan=tooserver-singapore-vps-4389) | 新加坡 | 2C 4G 20G · 10TB | 独享 IP · 36ms | **¥250**/月 |
+| 6 | [Misaka Network](https://vps0.cc/providers/misaka) · [S3N-1C2G](https://vps0.cc/#overview?plan=misaka-singapore-s3n-1c2g-premium) | 新加坡 | 1C 2G 32G · 2 TB | 30ms | **¥133.4**/月 ($20/月) |
+| 7 | [TooServer](https://vps0.cc/providers/tooserver) · [新加坡 8vCore-EPYC VPS 16G/160G…](https://vps0.cc/#overview?plan=tooserver-singapore-vps-4776) | 新加坡 | 8C 16G 160G · 不限 | 独享 IP · 原生 IP · 57ms | **¥599**/月 |
+| 8 | [TooServer](https://vps0.cc/providers/tooserver) · [新加坡 2vCore VPS 4GB/20G SSD 1G…](https://vps0.cc/#overview?plan=tooserver-singapore-vps-4389) | 新加坡 | 2C 4G 20G · 10TB | 独享 IP · 57ms | **¥250**/月 |
 | 9 | [OVHcloud](https://vps0.cc/providers/ovhcloud) · [VPS-2 2027](https://vps0.cc/#overview?plan=ovhcloud-sgp-vps-2027-model2) | 新加坡 | 4C 8G 75G · 1000 Mbps | — | **¥64.19**/月 (CA$13.7/月) |
 | 10 | [OVHcloud](https://vps0.cc/providers/ovhcloud) · [VPS-3 2027](https://vps0.cc/#overview?plan=ovhcloud-sgp-vps-2027-model3) | 新加坡 | 6C 12G 100G · 2000 Mbps | — | **¥92.77**/月 (CA$19.8/月) |
 | 11 | [AkileCloud](https://vps0.cc/providers/akilecloud) · [SGLite-Mini](https://vps0.cc/#overview?plan=akilecloud-sg-lite-mini) | 新加坡 | 1C 1G 5G · 1000GB/月 | — | **¥24.99**/月 |

@@ -2,11 +2,12 @@
 
 [返回首页](../README.md) · [捡漏区](https://vps0.cc/deals) · [Atom RSS](../feed.xml)
 
-> 更新：`2026-12-07 01:03`（UTC+8）
+> 更新：`2026-12-07 04:30`（UTC+8）
 
 ## 新补货 & 降价机型
 
-_本次对比上一轮快照暂无新增补货或 ≥5% 降价机型。_
+- **新补货** · BinaryLane `HDD Storage · hdd-500gb`（澳大利亚·Sydney）— **¥87.82/月** · [查看](https://vps0.cc/#overview?plan=binarylane-hdd-500gb-syd)
+- **新补货** · CloudCone `SSD VPS 6`（美国）— **¥177.86/月** · [查看](https://vps0.cc/#overview?plan=cloudcone-ssd-vps-6)
 
 ## 当前官网特惠（Deals）
 
@@ -28,7 +29,7 @@ _本次对比上一轮快照暂无新增补货或 ≥5% 降价机型。_
 | 14 | [CloudCone](https://vps0.cc/providers/cloudcone) · [SSD VPS 1](https://vps0.cc/#overview?plan=cloudcone-ssd-vps-1) | 美国 | 2C 1G 30G · 4 TB | — | **¥14.45**/月 ($26/年) |
 | 15 | [Bumboohost](https://vps0.cc/providers/bumboohost) · [BUMBOO#1-1](https://vps0.cc/#overview?plan=store-bumboohost-vqpogp) | 全球 | 1C 1G 20G · 200Mbps | — | **¥15.27**/月 (VND 60000/月) |
 | 16 | [Webdock](https://vps0.cc/providers/webdock) · [VPS Essential](https://vps0.cc/#overview?plan=webdock-vps-xeon-essential-2025-dk) | 丹麦 | 1C 2G 15G · 1 TB | — | **¥15.53**/月 (€2.15/月) |
-| 17 | [AkileCloud](https://vps0.cc/providers/akilecloud) · [LAXLite-Mini](https://vps0.cc/#overview?plan=akile-plan-1007) | 美国 | 1C 2G 10G · 2000GB/月 | — | **¥15.99**/月 |
-| 18 | [Cloudzy](https://vps0.cc/providers/cloudzy) · [Cloud VPS · 512 MB](https://vps0.cc/#overview?plan=cloudzy-cloud-vps-512mb) | 全球 | 1C 0.5G 20G · 1 TB | — | **¥16.54**/月 ($2.48/月) |
+| 17 | [Cloudzy](https://vps0.cc/providers/cloudzy) · [Cloud VPS · 512 MB](https://vps0.cc/#overview?plan=cloudzy-cloud-vps-512mb) | 全球 | 1C 0.5G 20G · 1 TB | — | **¥16.54**/月 ($2.48/月) |
+| 18 | [Vultr](https://vps0.cc/providers/vultr) · [vc2-1c-0.5gb-v6](https://vps0.cc/#overview?plan=vultr-atl-vc2-1c-0.5gb-v6) | 美国·Atlanta | 1C 0.5G 10G · 512 GB | 仅 IPv6 | **¥16.67**/月 ($2.5/月) |
 | 19 | [DediOne](https://vps0.cc/providers/dedione) · [20260606-LAX.VPS.CMIN2.1C1G10…](https://vps0.cc/#overview?plan=store-dedione-ob3iwh) | 美国·洛杉矶 | 1G 10G · 5Mbps | CMIN2 · 143ms | **¥11.11**/月 ($19.99/年) |
 | 20 | [DediOne](https://vps0.cc/providers/dedione) · [LAX.VPS.CMIN2.1C1G10G-Annual](https://vps0.cc/#overview?plan=store-dedione-uxbi6z) | 美国·洛杉矶 | 1G 10G · 500GB | CMIN2 · 143ms | **¥16.67**/月 ($29.99/年) |
