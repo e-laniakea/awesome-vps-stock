@@ -2,12 +2,23 @@
 
 [返回首页](../README.md) · [捡漏区](https://vps0.cc/deals) · [Atom RSS](../feed.xml)
 
-> 更新：`2026-12-07 04:30`（UTC+8）
+> 更新：`2026-12-07 16:10`（UTC+8）
 
 ## 新补货 & 降价机型
 
-- **新补货** · BinaryLane `HDD Storage · hdd-500gb`（澳大利亚·Sydney）— **¥87.82/月** · [查看](https://vps0.cc/#overview?plan=binarylane-hdd-500gb-syd)
-- **新补货** · CloudCone `SSD VPS 6`（美国）— **¥177.86/月** · [查看](https://vps0.cc/#overview?plan=cloudcone-ssd-vps-6)
+- **新补货** · Lamhosting `HiNet-A`（台湾）— **¥15.99/月** · [查看](https://vps0.cc/#overview?plan=lamhosting-hinet-a)
+- **新补货** · HostSailor `Mini sailor`（荷兰）— **¥33.28/月** · [查看](https://vps0.cc/#overview?plan=hostsailor-kvm-vps-mini-sailor)
+- **新补货** · Vultr `vc2-1c-1gb`（荷兰·Amsterdam）— **¥33.35/月** · [查看](https://vps0.cc/#overview?plan=vultr-ams-vc2-1c-1gb)
+- **新补货** · Vultr `vc2-1c-1gb`（英国·London）— **¥33.35/月** · [查看](https://vps0.cc/#overview?plan=vultr-lhr-vc2-1c-1gb)
+- **新补货** · Vultr `vc2-1c-1gb`（英国·Manchest…）— **¥33.35/月** · [查看](https://vps0.cc/#overview?plan=vultr-man-vc2-1c-1gb)
+- **新补货** · Vultr `vc2-1c-1gb`（波兰·Warsaw）— **¥33.35/月** · [查看](https://vps0.cc/#overview?plan=vultr-waw-vc2-1c-1gb)
+- **新补货** · HOSTAFRICA `Linux Cloud C3`（南非）— **¥57.41/月** · [查看](https://vps0.cc/#overview?plan=hostafrica-south-africa-c3)
+- **新补货** · HostSailor `Captain`（荷兰）— **¥146.40/月** · [查看](https://vps0.cc/#overview?plan=hostsailor-storage-vps-captain)
+- **新补货** · 丽萨主机 (LisaHost) `香港iCable双ISP原生住宅IP VPS - 特价年付版`（香港）— **¥58.25/月** · [查看](https://vps0.cc/#overview?plan=lisahost-188)
+- **新补货** · 丽萨主机 (LisaHost) `香港HGC双ISP原生住宅IP VPS - 特价年付版`（香港）— **¥66.58/月** · [查看](https://vps0.cc/#overview?plan=lisahost-127)
+- **新补货** · 轻云互联 `QiMax-巨牛型(香港)`（香港）— **¥140.00/月** · [查看](https://vps0.cc/#overview?plan=qingyunl-sku-200)
+- **新补货** · 干杯Cloud `CN2 GIA 线路机 · L`（美国·洛杉矶）— **¥230.00/月** · [查看](https://vps0.cc/#overview?plan=ganbeicloud-57)
+- **新补货** · AkileCloud `LAXPro-Ultra`（美国）— **¥324.99/月** · [查看](https://vps0.cc/#overview?plan=akile-plan-857)
 
 ## 当前官网特惠（Deals）
 
@@ -31,5 +42,5 @@
 | 16 | [Webdock](https://vps0.cc/providers/webdock) · [VPS Essential](https://vps0.cc/#overview?plan=webdock-vps-xeon-essential-2025-dk) | 丹麦 | 1C 2G 15G · 1 TB | — | **¥15.53**/月 (€2.15/月) |
 | 17 | [Cloudzy](https://vps0.cc/providers/cloudzy) · [Cloud VPS · 512 MB](https://vps0.cc/#overview?plan=cloudzy-cloud-vps-512mb) | 全球 | 1C 0.5G 20G · 1 TB | — | **¥16.54**/月 ($2.48/月) |
 | 18 | [Vultr](https://vps0.cc/providers/vultr) · [vc2-1c-0.5gb-v6](https://vps0.cc/#overview?plan=vultr-atl-vc2-1c-0.5gb-v6) | 美国·Atlanta | 1C 0.5G 10G · 512 GB | 仅 IPv6 | **¥16.67**/月 ($2.5/月) |
-| 19 | [DediOne](https://vps0.cc/providers/dedione) · [20260606-LAX.VPS.CMIN2.1C1G10…](https://vps0.cc/#overview?plan=store-dedione-ob3iwh) | 美国·洛杉矶 | 1G 10G · 5Mbps | CMIN2 · 143ms | **¥11.11**/月 ($19.99/年) |
-| 20 | [DediOne](https://vps0.cc/providers/dedione) · [LAX.VPS.CMIN2.1C1G10G-Annual](https://vps0.cc/#overview?plan=store-dedione-uxbi6z) | 美国·洛杉矶 | 1G 10G · 500GB | CMIN2 · 143ms | **¥16.67**/月 ($29.99/年) |
+| 19 | [DediOne](https://vps0.cc/providers/dedione) · [20260606-LAX.VPS.CMIN2.1C1G10…](https://vps0.cc/#overview?plan=store-dedione-ob3iwh) | 美国·洛杉矶 | 1G 10G · 5Mbps | CMIN2 · 166ms | **¥11.11**/月 ($19.99/年) |
+| 20 | [Lamhosting](https://vps0.cc/providers/lamhosting) · [HiNet-A](https://vps0.cc/#overview?plan=lamhosting-hinet-a) | 台湾 | 1C 1G 20G · 1T 单向 | HiNet · 动态 IP | **¥15.99**/月 |
