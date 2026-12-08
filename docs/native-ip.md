@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [vps0.cc](https://vps0.cc/) · [原生/家宽专题](https://vps0.cc/vps/native-ip) · [IP 纯净度查询](https://vps0.cc/ipcheck)
 
-> 更新：`2026-12-08 09:59`（UTC+8）｜ 收录 `30` 款
+> 更新：`2026-12-09 07:34`（UTC+8）｜ 收录 `30` 款
 
 自带原生 IP、双 ISP 或住宅家宽标签的在售套餐，下单后可用 [vps0.cc/ipcheck](https://vps0.cc/ipcheck) 复测纯净度。
 
@@ -22,19 +22,19 @@
 | 12 | [丽萨主机](https://vps0.cc/providers/lisahost) · [【特价年付】英国双ISP住宅IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-173) | 英国 | 1C 1G 10G · 2000GB | BGP · 住宅 / 家宽 | **¥38.83**/月 (¥466/年) |
 | 13 | [丽萨主机](https://vps0.cc/providers/lisahost) · [【特价年付】新加坡原生IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-172) | 新加坡 | 1C 1G 10G · 2000GB | BGP · 原生 IP | **¥38.83**/月 (¥466/年) |
 | 14 | [丽萨主机](https://vps0.cc/providers/lisahost) · [新加坡原生IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-75) | 新加坡 | 1C 1G 10G · 2000GB | BGP · 原生 IP | **¥38.83**/月 (¥466/年) |
-| 15 | [YINNET](https://vps0.cc/providers/yinnet) · [美國雙ISP\| VPS ①](https://vps0.cc/#overview?plan=store-yinnet-1w63jsf) | 美国 | 1C 1G 10G · 1000GB | 双 ISP · ISP IP | **¥40**/月 (起$6/月) |
+| 15 | [YINNET](https://vps0.cc/providers/yinnet) · [美國雙ISP\| VPS ①](https://vps0.cc/#overview?plan=store-yinnet-1w63jsf) | 美国 | 1C 1G 10G · 1000GB | 双 ISP · ISP IP | **¥40.03**/月 (起$6/月) |
 | 16 | [丽萨主机](https://vps0.cc/providers/lisahost) · [日本原生IP大带宽VPS - 大陆优化网络](https://vps0.cc/#overview?plan=lisahost-96) | 日本 | 1C 1G 10G · 600GB | 大陆优化 · 原生 IP | **¥41.58**/月 (¥499/年) |
-| 17 | [丽萨主机](https://vps0.cc/providers/lisahost) · [美国9929精品网络 - 双ISP家宽住宅美国原生IP](https://vps0.cc/#overview?plan=lisahost-61) | 美国·洛杉矶 | 1C 1G 10G · 600GB月 | AS9929 · 原生 IP | **¥41.58**/月 (¥499/年) |
-| 18 | [丽萨主机](https://vps0.cc/providers/lisahost) · [【特价年付】美国9929精品网络双ISP住宅IP VPS…](https://vps0.cc/#overview?plan=lisahost-168) | 美国·洛杉矶 | 1C 1G 10G · 600GB月 | AS9929 · 住宅 / 家宽 | **¥41.58**/月 (¥499/年) |
-| 19 | [丽萨主机](https://vps0.cc/providers/lisahost) · [【特价年付】日本原生IP大带宽VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-171) | 日本 | 1C 1G 10G · 600GB | 原生 IP | **¥41.58**/月 (¥499/年) |
-| 20 | [丽萨主机](https://vps0.cc/providers/lisahost) · [德国9929精品网络双栈双原生IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-223) | 德国·法兰克福 | 1C 1G 10G · 600GB月 | AS9929 · 原生 IP | **¥41.58**/月 (¥499/年) |
-| 21 | [丽萨主机](https://vps0.cc/providers/lisahost) · [德国9929精品网络双栈双原生IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-221) | 德国·法兰克福 | 1C 1G 10G · 600GB月 | AS9929 · 原生 IP | **¥41.58**/月 (¥499/年) |
+| 17 | [丽萨主机](https://vps0.cc/providers/lisahost) · [【特价年付】美国9929精品网络双ISP住宅IP VPS…](https://vps0.cc/#overview?plan=lisahost-168) | 美国·洛杉矶 | 1C 1G 10G · 600GB月 | AS9929 · 住宅 / 家宽 | **¥41.58**/月 (¥499/年) |
+| 18 | [丽萨主机](https://vps0.cc/providers/lisahost) · [美国9929精品网络 - 双ISP家宽住宅美国原生IP](https://vps0.cc/#overview?plan=lisahost-61) | 美国·洛杉矶 | 1C 1G 10G · 600GB月 | AS9929 · 原生 IP | **¥41.58**/月 (¥499/年) |
+| 19 | [丽萨主机](https://vps0.cc/providers/lisahost) · [德国9929精品网络双栈双原生IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-223) | 德国·法兰克福 | 1C 1G 10G · 600GB月 | AS9929 · 原生 IP | **¥41.58**/月 (¥499/年) |
+| 20 | [丽萨主机](https://vps0.cc/providers/lisahost) · [德国9929精品网络双栈双原生IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-221) | 德国·法兰克福 | 1C 1G 10G · 600GB月 | AS9929 · 原生 IP | **¥41.58**/月 (¥499/年) |
+| 21 | [丽萨主机](https://vps0.cc/providers/lisahost) · [【特价年付】日本原生IP大带宽VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-171) | 日本 | 1C 1G 10G · 600GB | 原生 IP | **¥41.58**/月 (¥499/年) |
 | 22 | [MHYIDC](https://vps0.cc/providers/mhyidc) · [TW-HKG - 2048M](https://vps0.cc/#overview?plan=store-mhyidc-1emj7nq) | 香港 | 2C 2G 40G | 原生 IP | **¥49.99**/月 |
 | 23 | [丽萨主机](https://vps0.cc/providers/lisahost) · [韩国双ISP家庭宽带静态住宅原生IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-134) | 韩国 | 1C 1G 10G · 1000GB | 固定 IP · 原生 IP | **¥58.25**/月 (¥699/年) |
 | 24 | [丽萨主机](https://vps0.cc/providers/lisahost) · [越南双ISP原生住宅家宽IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-196) | 越南 | 1C 1G 10G · 1000GB | 住宅 / 家宽 · 双 ISP | **¥58.25**/月 (¥699/年) |
 | 25 | [丽萨主机](https://vps0.cc/providers/lisahost) · [【特价年付】韩国双ISP家庭宽带静态住宅原生IP VPS…](https://vps0.cc/#overview?plan=lisahost-174) | 韩国 | 1C 1G 10G · 1000GB | 固定 IP · 原生 IP | **¥58.25**/月 (¥699/年) |
-| 26 | [丽萨主机](https://vps0.cc/providers/lisahost) · [越南双ISP原生住宅家宽IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-195) | 越南 | 1C 1G 10G · 1000GB | 住宅 / 家宽 · 双 ISP | **¥58.25**/月 (¥699/年) |
-| 27 | [丽萨主机](https://vps0.cc/providers/lisahost) · [香港iCable双ISP原生住宅IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-188) | 香港 | 1C 1G 10G · 1000GB | 住宅 / 家宽 · 双 ISP | **¥58.25**/月 (¥699/年) |
-| 28 | [丽萨主机](https://vps0.cc/providers/lisahost) · [香港iCable双ISP原生住宅IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-189) | 香港 | 1C 1G 10G · 1000GB | 住宅 / 家宽 · 双 ISP | **¥58.25**/月 (¥699/年) |
-| 29 | [星舰云](https://vps0.cc/providers/starship) · [Taiwan-ECO # 1 (Static IP)](https://vps0.cc/#overview?plan=starship-13) | 台湾 | 1C 1G 10G · 10 TB | 固定 IP · 原生 IP | **¥60**/月 |
-| 30 | [丽萨主机](https://vps0.cc/providers/lisahost) · [香港HGC双ISP原生住宅IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-127) | 香港 | 1C 1G 10G · 600GB | HGC · 住宅 / 家宽 | **¥66.58**/月 (¥799/年) |
+| 26 | [丽萨主机](https://vps0.cc/providers/lisahost) · [香港iCable双ISP原生住宅IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-188) | 香港 | 1C 1G 10G · 1000GB | 住宅 / 家宽 · 双 ISP | **¥58.25**/月 (¥699/年) |
+| 27 | [丽萨主机](https://vps0.cc/providers/lisahost) · [香港iCable双ISP原生住宅IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-189) | 香港 | 1C 1G 10G · 1000GB | 住宅 / 家宽 · 双 ISP | **¥58.25**/月 (¥699/年) |
+| 28 | [星舰云](https://vps0.cc/providers/starship) · [Taiwan-ECO # 1 (Static IP)](https://vps0.cc/#overview?plan=starship-13) | 台湾 | 1C 1G 10G · 10 TB | 固定 IP · 原生 IP | **¥60**/月 |
+| 29 | [丽萨主机](https://vps0.cc/providers/lisahost) · [香港HGC双ISP原生住宅IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-127) | 香港 | 1C 1G 10G · 600GB | HGC · 住宅 / 家宽 | **¥66.58**/月 (¥799/年) |
+| 30 | [就速台北](https://vps0.cc/providers/joyso) · [台灣 TFN Kbro 家寬固定 IP VPS（0.5 C…](https://vps0.cc/#overview?plan=store-joyso-1qx0mw8) | 台湾 | — | HiNet · 固定 IP | **¥66.66**/月 ($9.99/月) |
