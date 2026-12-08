@@ -5,8 +5,15 @@
   <subtitle>Automated in-stock VPS rankings, restocks, and price drops from VPS0.cc</subtitle>
   <link href="https://raw.githubusercontent.com/e-laniakea/awesome-vps-stock/main/feed.xml" rel="self"/>
   <link href="https://vps0.cc"/>
-  <updated>2026-12-07T08:10:21Z</updated>
+  <updated>2026-12-08T01:59:48Z</updated>
   <author><name>VPS0.cc</name></author>
+  <entry>
+    <id>urn:vps0:snapshot:2026-12-08-01</id>
+    <title>[VPS0] 2026-12-08 09:59 异动：降价 0 / 补货 15</title>
+    <link href="https://github.com/e-laniakea/awesome-vps-stock/blob/main/docs/daily-movers.md"/>
+    <updated>2026-12-08T01:59:48Z</updated>
+    <content type="html">&lt;h4&gt;新补货&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;Scaleway STARDUST1-S: ¥3.16/月&lt;/li&gt;&lt;li&gt;Akamai Cloud (Linode) Nanode 1GB: ¥33.33/月&lt;/li&gt;&lt;li&gt;Vultr vc2-1c-1gb: ¥33.33/月&lt;/li&gt;&lt;li&gt;Akamai Cloud (Linode) Nanode 1GB: ¥33.33/月&lt;/li&gt;&lt;li&gt;丽萨主机 (LisaHost) 德国9929精品网络双栈双原生IP VPS - 特价年付版: ¥41.58/月&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Top 3: DediOne 20250927-KC-Special-20.99 (¥11.66/月) | Scaleway STARDUST1-S (¥3.16/月) | SoftShellWeb LXC-Ryzen-1 (¥6.64/月)&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>urn:vps0:snapshot:2026-12-07-08</id>
     <title>[VPS0] 2026-12-07 16:10 异动：降价 0 / 补货 14</title>
