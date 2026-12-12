@@ -5,8 +5,15 @@
   <subtitle>Automated in-stock VPS rankings, restocks, and price drops from VPS0.cc</subtitle>
   <link href="https://raw.githubusercontent.com/e-laniakea/awesome-vps-stock/main/feed.xml" rel="self"/>
   <link href="https://vps0.cc"/>
-  <updated>2026-12-11T05:52:59Z</updated>
+  <updated>2026-12-12T05:54:18Z</updated>
   <author><name>VPS0.cc</name></author>
+  <entry>
+    <id>urn:vps0:snapshot:2026-12-12-05</id>
+    <title>[VPS0] 2026-12-12 13:54 异动：降价 0 / 补货 15</title>
+    <link href="https://github.com/e-laniakea/awesome-vps-stock/blob/main/docs/daily-movers.md"/>
+    <updated>2026-12-12T05:54:18Z</updated>
+    <content type="html">&lt;h4&gt;新补货&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;UQIDC KC-IPv6-1G: ¥5.00/月&lt;/li&gt;&lt;li&gt;VirMach Value+ LITE: ¥6.68/月&lt;/li&gt;&lt;li&gt;Nuyek VPS-1: ¥9.99/月&lt;/li&gt;&lt;li&gt;UQIDC KC-IPv6-2G: ¥10.00/月&lt;/li&gt;&lt;li&gt;UQIDC 洛杉矶DC1-1G: ¥10.42/月&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Top 3: 烟火云 德国9929云 | 2核-2G-1024M (¥30.00/月) | UQIDC KC-IPv6-1G (¥5.00/月) | SoftShellWeb LXC-Ryzen-1 (¥6.65/月)&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>urn:vps0:snapshot:2026-12-11-05</id>
     <title>[VPS0] 2026-12-11 13:52 异动：降价 0 / 补货 15</title>
