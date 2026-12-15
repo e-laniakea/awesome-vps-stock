@@ -2,14 +2,14 @@
 
 [返回首页](../README.md) · [vps0.cc](https://vps0.cc/) · [原生/家宽专题](https://vps0.cc/vps/native-ip) · [IP 纯净度查询](https://vps0.cc/ipcheck)
 
-> 更新：`2026-12-14 11:47`（UTC+8）｜ 收录 `30` 款
+> 更新：`2026-12-15 18:05`（UTC+8）｜ 收录 `30` 款
 
 自带原生 IP、双 ISP 或住宅家宽标签的在售套餐，下单后可用 [vps0.cc/ipcheck](https://vps0.cc/ipcheck) 复测纯净度。
 
 | # | 厂商 / 型号 | 地区 | 配置 | 线路 / IP | 折合月付 |
 | :---: | :--- | :--- | :--- | :--- | ---: |
 | 1 | [MHYIDC](https://vps0.cc/providers/mhyidc) · [TW-HKG - 512M](https://vps0.cc/#overview?plan=store-mhyidc-14t7xvz) | 香港 | 1C 0.5G 10G | 原生 IP | **¥12.99**/月 |
-| 2 | [MikuNetwork](https://vps0.cc/providers/mikunetwork) · [HKG Pro Special](https://vps0.cc/#overview?plan=expwh-mikunetwork-sku-42) | 香港 | 1C 0.5G 5G · 1Gbps | NAT · 原生 IP | **¥17.06**/月 (HK$60/季) |
+| 2 | [MikuNetwork](https://vps0.cc/providers/mikunetwork) · [HKG Pro Special](https://vps0.cc/#overview?plan=expwh-mikunetwork-sku-42) | 香港 | 1C 0.5G 5G · 1Gbps | NAT · 原生 IP | **¥17.08**/月 (HK$60/季) |
 | 3 | [丽萨主机](https://vps0.cc/providers/lisahost) · [美国9929精品网 - 美国原生ip](https://vps0.cc/#overview?plan=lisahost-66) | 美国·洛杉矶 | 1C 1G 10G · 400GB | AS9929 · 原生 IP | **¥24.92**/月 (¥299/年) |
 | 4 | [MHYIDC](https://vps0.cc/providers/mhyidc) · [TW-HKG - 1024M](https://vps0.cc/#overview?plan=store-mhyidc-vtmmox) | 香港 | 2C 1G 20G | 原生 IP | **¥25.99**/月 |
 | 5 | [Lamhosting](https://vps0.cc/providers/lamhosting) · [HiNet-B](https://vps0.cc/#overview?plan=lamhosting-hinet-b) | 台湾 | 2C 2G 20G · 2T 单向 | HiNet · 动态 IP | **¥29.99**/月 |
@@ -23,11 +23,11 @@
 | 13 | [桔子数据](https://vps0.cc/providers/95vps) · [德国双ISP住宅云主机◆2核 2GB 500Mbps](https://vps0.cc/#overview?plan=95vps-1rpkqsw) | 德国 | 2C 2G 40G · 500G | 住宅 / 家宽 · 双 ISP | **¥36**/月 |
 | 14 | [桔子数据](https://vps0.cc/providers/95vps) · [美国双ISP住宅云主机◆2核 2GB A型](https://vps0.cc/#overview?plan=95vps-l6j0xj) | 美国 | 2C 2G 40G · 不限 | 住宅 / 家宽 · 双 ISP | **¥38**/月 |
 | 15 | [OneTechCloud](https://vps0.cc/providers/onetechcloud) · [US4837 1C1G-双ISP](https://vps0.cc/#overview?plan=onetechcloud-1pvc521) | 美国 | 1C 1G 20G · 1000 GB | AS4837 · 双 ISP | **¥38**/月 |
-| 16 | [丽萨主机](https://vps0.cc/providers/lisahost) · [【特价年付】英国双ISP住宅IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-173) | 英国 | 1C 1G 10G · 2000GB | BGP · 住宅 / 家宽 | **¥38.83**/月 (¥466/年) |
-| 17 | [丽萨主机](https://vps0.cc/providers/lisahost) · [英国双ISP住宅IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-103) | 英国 | 1C 1G 10G · 2000GB | BGP · 住宅 / 家宽 | **¥38.83**/月 (¥466/年) |
+| 16 | [丽萨主机](https://vps0.cc/providers/lisahost) · [英国双ISP住宅IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-103) | 英国 | 1C 1G 10G · 2000GB | BGP · 住宅 / 家宽 | **¥38.83**/月 (¥466/年) |
+| 17 | [丽萨主机](https://vps0.cc/providers/lisahost) · [【特价年付】英国双ISP住宅IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-173) | 英国 | 1C 1G 10G · 2000GB | BGP · 住宅 / 家宽 | **¥38.83**/月 (¥466/年) |
 | 18 | [丽萨主机](https://vps0.cc/providers/lisahost) · [【特价年付】新加坡原生IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-172) | 新加坡 | 1C 1G 10G · 2000GB | BGP · 原生 IP | **¥38.83**/月 (¥466/年) |
 | 19 | [丽萨主机](https://vps0.cc/providers/lisahost) · [新加坡原生IP VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-75) | 新加坡 | 1C 1G 10G · 2000GB | BGP · 原生 IP | **¥38.83**/月 (¥466/年) |
-| 20 | [YINNET](https://vps0.cc/providers/yinnet) · [美國雙ISP\| VPS ①](https://vps0.cc/#overview?plan=store-yinnet-1w63jsf) | 美国 | 1C 1G 10G · 1000GB | 双 ISP · ISP IP | **¥40.08**/月 (起$6/月) |
+| 20 | [YINNET](https://vps0.cc/providers/yinnet) · [美國雙ISP\| VPS ①](https://vps0.cc/#overview?plan=store-yinnet-1w63jsf) | 美国 | 1C 1G 10G · 1000GB | 双 ISP · ISP IP | **¥40.15**/月 (起$6/月) |
 | 21 | [丽萨主机](https://vps0.cc/providers/lisahost) · [日本原生IP大带宽VPS - 大陆优化网络](https://vps0.cc/#overview?plan=lisahost-96) | 日本 | 1C 1G 10G · 600GB | 大陆优化 · 原生 IP | **¥41.58**/月 (¥499/年) |
 | 22 | [丽萨主机](https://vps0.cc/providers/lisahost) · [美国9929精品网络 - 双ISP家宽住宅美国原生IP](https://vps0.cc/#overview?plan=lisahost-61) | 美国·洛杉矶 | 1C 1G 10G · 600GB月 | AS9929 · 原生 IP | **¥41.58**/月 (¥499/年) |
 | 23 | [丽萨主机](https://vps0.cc/providers/lisahost) · [【特价年付】美国9929精品网络双ISP住宅IP VPS…](https://vps0.cc/#overview?plan=lisahost-168) | 美国·洛杉矶 | 1C 1G 10G · 600GB月 | AS9929 · 住宅 / 家宽 | **¥41.58**/月 (¥499/年) |
