@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [vps0.cc](https://vps0.cc/) · [捡漏区](https://vps0.cc/deals)
 
-> 更新：`2026-12-19 02:22`（UTC+8）
+> 更新：`2026-12-20 01:51`（UTC+8）
 
 ## 日本 Japan
 
@@ -60,13 +60,13 @@
 | 4 | [稳爱云](https://vps0.cc/providers/wenaiyun) · [美国9929高防【限时购】](https://vps0.cc/#overview?plan=wenaiyun-1na2xc5) | 美国 | 1C 1G 20G · 200G | AS9929 | **¥16.67**/月 (起¥200/年) |
 | 5 | [DediOne](https://vps0.cc/providers/dedione) · [20260705-LAX.VPS.CN2.1C1G10G-…](https://vps0.cc/#overview?plan=store-dedione-wcdzy9) | 美国·洛杉矶 | 1G 10G · 5Mbps | CN2 GIA · CN2 · 178ms | **¥19.9**/月 ($35.88/年) |
 | 6 | [丽萨主机](https://vps0.cc/providers/lisahost) · [美国9929精品网 - 美国原生ip](https://vps0.cc/#overview?plan=lisahost-66) | 美国·洛杉矶 | 1C 1G 10G · 400GB | AS9929 · 原生 IP | **¥24.92**/月 (¥299/年) |
-| 7 | [轻云互联](https://vps0.cc/providers/qingyunl) · [美国·晓](https://vps0.cc/#overview?plan=qingyunl-sku-209) | 美国·洛杉矶 | 0.5G 40G · 不限 | CN2 GIA · CN2 | **¥22**/月 |
-| 8 | [轻云互联](https://vps0.cc/providers/qingyunl) · [美国·御](https://vps0.cc/#overview?plan=qingyunl-sku-210) | 美国·洛杉矶 | 1G 70G · 不限 | CN2 GIA · CN2 | **¥29**/月 |
-| 9 | [DediOne](https://vps0.cc/providers/dedione) · [20261204-LAX.VPS.CMIN2.1C2G10…](https://vps0.cc/#overview?plan=store-dedione-sku-252) | 美国·洛杉矶 | 2G 10G · 10Mbps | CMIN2 | **¥22.18**/月 ($39.99/年) |
-| 10 | [泽御云](https://vps0.cc/providers/zeyuyun) · [美国9929·ISP·2核2G](https://vps0.cc/#overview?plan=zeyuyun-1nvrehg) | 美国 | 2C 2G 20G · 600G | AS9929 | **¥60**/月 |
-| 11 | [Skunkfactory](https://vps0.cc/providers/skunkfactory) · [Basic](https://vps0.cc/#overview?plan=expwh-skunkfactory-sku-22) | 美国 | 6C 4G 40G · 150Mbps | CN2 GIA · CN2 | **¥92.5**/月 (起$13.9/月) |
-| 12 | [Vultr](https://vps0.cc/providers/vultr) · [vc2-1c-0.5gb-v6](https://vps0.cc/#overview?plan=vultr-ewr-vc2-1c-0.5gb-v6) | 美国·New Jers… | 1C 0.5G 10G · 512 GB | 仅 IPv6 · 327ms | **¥16.64**/月 ($2.5/月) |
-| 13 | [泽御云](https://vps0.cc/providers/zeyuyun) · [美国9929·ISP·1核1G](https://vps0.cc/#overview?plan=zeyuyun-zlswj0) | 美国 | 1C 1G 10G · 400G | AS9929 | **¥40**/月 |
+| 7 | [泽御云](https://vps0.cc/providers/zeyuyun) · [美国9929·ISP·2核2G](https://vps0.cc/#overview?plan=zeyuyun-1nvrehg) | 美国 | 2C 2G 20G · 600G | AS9929 | **¥60**/月 |
+| 8 | [轻云互联](https://vps0.cc/providers/qingyunl) · [美国·晓](https://vps0.cc/#overview?plan=qingyunl-sku-209) | 美国·洛杉矶 | 0.5G 40G · 不限 | CN2 GIA · CN2 | **¥22**/月 |
+| 9 | [轻云互联](https://vps0.cc/providers/qingyunl) · [美国·御](https://vps0.cc/#overview?plan=qingyunl-sku-210) | 美国·洛杉矶 | 1G 70G · 不限 | CN2 GIA · CN2 | **¥29**/月 |
+| 10 | [泽御云](https://vps0.cc/providers/zeyuyun) · [美国9929·ISP·1核1G](https://vps0.cc/#overview?plan=zeyuyun-zlswj0) | 美国 | 1C 1G 10G · 400G | AS9929 | **¥40**/月 |
+| 11 | [DediOne](https://vps0.cc/providers/dedione) · [20261204-LAX.VPS.CMIN2.1C2G10…](https://vps0.cc/#overview?plan=store-dedione-sku-252) | 美国·洛杉矶 | 2G 10G · 10Mbps | CMIN2 | **¥22.18**/月 ($39.99/年) |
+| 12 | [Skunkfactory](https://vps0.cc/providers/skunkfactory) · [Basic](https://vps0.cc/#overview?plan=expwh-skunkfactory-sku-22) | 美国 | 6C 4G 40G · 150Mbps | CN2 GIA · CN2 | **¥92.5**/月 (起$13.9/月) |
+| 13 | [Vultr](https://vps0.cc/providers/vultr) · [vc2-1c-0.5gb-v6](https://vps0.cc/#overview?plan=vultr-ewr-vc2-1c-0.5gb-v6) | 美国·New Jers… | 1C 0.5G 10G · 512 GB | 仅 IPv6 · 327ms | **¥16.64**/月 ($2.5/月) |
 | 14 | [OneTechCloud](https://vps0.cc/providers/onetechcloud) · [US9929 4C4G-双ISP](https://vps0.cc/#overview?plan=onetechcloud-j2vq81) | 美国 | 4C 4G 60G · 4000 GB | AS9929 · 双 ISP | **¥118**/月 |
 | 15 | [烟火云](https://vps0.cc/providers/yanhuoidc) · [美国CN2云 \| 2核-2G-500M](https://vps0.cc/#overview?plan=yanhuoidc-1ttav56) | 美国 | 2C 2G 60G · 512G | CN2 · 297ms | **¥35**/月 |
 
@@ -90,4 +90,4 @@
 | 12 | [OVHcloud](https://vps0.cc/providers/ovhcloud) · [VPS-2 2027](https://vps0.cc/#overview?plan=ovhcloud-sgp-vps-2027-model2) | 新加坡 | 4C 8G 75G · 1000 Mbps | — | **¥63.92**/月 (CA$13.7/月) |
 | 13 | [UQIDC](https://vps0.cc/providers/uqidc) · [新加坡-1G](https://vps0.cc/#overview?plan=uqidc-15pvybx) | 新加坡 | 1C 1G 20G · 1TB | — | **¥25**/月 |
 | 14 | [OVHcloud](https://vps0.cc/providers/ovhcloud) · [VPS-3 2027](https://vps0.cc/#overview?plan=ovhcloud-sgp-vps-2027-model3) | 新加坡 | 6C 12G 100G · 2000 Mbps | — | **¥92.38**/月 (CA$19.8/月) |
-| 15 | [Akamai Cloud](https://vps0.cc/providers/linode) · [Nanode 1GB](https://vps0.cc/#overview?plan=linode-ap-south-g6-nanode-1) | 新加坡·Singapo… | 1C 1G 25G · 1000 GB | — | **¥33.27**/月 ($5/月) |
+| 15 | [TooServer](https://vps0.cc/providers/tooserver) · [新加坡 8vCore-EPYC VPS 16G/160G…](https://vps0.cc/#overview?plan=tooserver-singapore-vps-4776) | 新加坡 | 8C 16G 160G · 不限 | 独享 IP · 原生 IP · 126ms | **¥599**/月 |

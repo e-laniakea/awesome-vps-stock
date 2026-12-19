@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [vps0.cc](https://vps0.cc/) · [CN2 GIA](https://vps0.cc/vps/cn2-gia) · [AS9929](https://vps0.cc/vps/as9929) · [CMIN2](https://vps0.cc/vps/cmin2) · [台湾 HiNet](https://vps0.cc/vps/tw-hinet)
 
-> 更新：`2026-12-19 02:22`（UTC+8）｜ 收录 `30` 款
+> 更新：`2026-12-20 01:51`（UTC+8）｜ 收录 `30` 款
 
 中国大陆方向直连或回程优化且当前有货的套餐，含实测延迟。
 
@@ -25,16 +25,16 @@
 | 15 | [丽萨主机](https://vps0.cc/providers/lisahost) · [美国9929精品网 - 美国原生ip](https://vps0.cc/#overview?plan=lisahost-66) | 美国·洛杉矶 | 1C 1G 10G · 400GB | AS9929 · 原生 IP | **¥24.92**/月 (¥299/年) |
 | 16 | [彩豆云](https://vps0.cc/providers/caidouyun) · [香港CN2 GIA 弹性 [不限流]](https://vps0.cc/#overview?plan=caidouyun-14ictdr) | 香港 | 1C 1G 20G · 1-20M | CN2 GIA · CN2 | **¥30**/月 |
 | 17 | [丽萨主机](https://vps0.cc/providers/lisahost) · [日本原生IP大带宽VPS - 大陆优化网络](https://vps0.cc/#overview?plan=lisahost-96) | 日本 | 1C 1G 10G · 600GB | 大陆优化 · 原生 IP | **¥41.58**/月 (¥499/年) |
-| 18 | [轻云互联](https://vps0.cc/providers/qingyunl) · [美国·晓](https://vps0.cc/#overview?plan=qingyunl-sku-209) | 美国·洛杉矶 | 0.5G 40G · 不限 | CN2 GIA · CN2 | **¥22**/月 |
-| 19 | [LightNode](https://vps0.cc/providers/lightnode) · [Start · 1C2M50S](https://vps0.cc/#overview?plan=social-lightnode-cn-taiwan-2-1c2m50s) | 台湾·Taipei | 1C 2G 50G · 1 TB | HiNet · BGP | **¥131.16**/月 ($0.03/小时) |
-| 20 | [轻云互联](https://vps0.cc/providers/qingyunl) · [美国·御](https://vps0.cc/#overview?plan=qingyunl-sku-210) | 美国·洛杉矶 | 1G 70G · 不限 | CN2 GIA · CN2 | **¥29**/月 |
-| 21 | [慈云数据](https://vps0.cc/providers/zovps) · [日本-大陆优化【不限流宽】](https://vps0.cc/#overview?plan=zovps-1ja31sq) | 日本 | 1C 1G 20G · 不限 | 大陆优化 | **¥120**/月 |
-| 22 | [LightNode](https://vps0.cc/providers/lightnode) · [Agency · 2C4M50S](https://vps0.cc/#overview?plan=social-lightnode-cn-taiwan-2-2c4m50s) | 台湾·Taipei | 2C 4G 50G · 2 TB | HiNet · BGP | **¥252.61**/月 ($0.05/小时) |
-| 23 | [DediOne](https://vps0.cc/providers/dedione) · [20261204-LAX.VPS.CMIN2.1C2G10…](https://vps0.cc/#overview?plan=store-dedione-sku-252) | 美国·洛杉矶 | 2G 10G · 10Mbps | CMIN2 | **¥22.18**/月 ($39.99/年) |
-| 24 | [星舰云](https://vps0.cc/providers/starship) · [Taiwan-HiNet #1 (Static IP)](https://vps0.cc/#overview?plan=starship-tw-hinet-1) | 台湾 | 2C 2G 20G · 20 TB | HiNet · 固定 IP | **¥258**/月 |
-| 25 | [泽御云](https://vps0.cc/providers/zeyuyun) · [美国9929·ISP·2核2G](https://vps0.cc/#overview?plan=zeyuyun-1nvrehg) | 美国 | 2C 2G 20G · 600G | AS9929 | **¥60**/月 |
-| 26 | [ACEBGP](https://vps0.cc/providers/acebgp) · [HK-CN2GIA-Core](https://vps0.cc/#overview?plan=store-acebgp-sku-76) | 香港 | 1G 20G · 5Mbps | CN2 GIA · CN2 · 86ms | **¥49**/月 |
-| 27 | [ACEBGP](https://vps0.cc/providers/acebgp) · [UK-9929-Core](https://vps0.cc/#overview?plan=store-acebgp-sku-106) | 英国 | 1G 20G · 1TB | AS9929 · 227ms | **¥39.8**/月 |
-| 28 | [Skunkfactory](https://vps0.cc/providers/skunkfactory) · [Basic](https://vps0.cc/#overview?plan=expwh-skunkfactory-sku-22) | 美国 | 6C 4G 40G · 150Mbps | CN2 GIA · CN2 | **¥92.5**/月 (起$13.9/月) |
-| 29 | [泽御云](https://vps0.cc/providers/zeyuyun) · [美国9929·ISP·1核1G](https://vps0.cc/#overview?plan=zeyuyun-zlswj0) | 美国 | 1C 1G 10G · 400G | AS9929 | **¥40**/月 |
-| 30 | [烟火云](https://vps0.cc/providers/yanhuoidc) · [德国9929云 \| 4核-4G-1024M](https://vps0.cc/#overview?plan=yanhuoidc-i7h1ck) | 德国 | 4C 4G 80G · 1500G | AS9929 · 428ms | **¥60**/月 |
+| 18 | [泽御云](https://vps0.cc/providers/zeyuyun) · [美国9929·ISP·2核2G](https://vps0.cc/#overview?plan=zeyuyun-1nvrehg) | 美国 | 2C 2G 20G · 600G | AS9929 | **¥60**/月 |
+| 19 | [轻云互联](https://vps0.cc/providers/qingyunl) · [美国·晓](https://vps0.cc/#overview?plan=qingyunl-sku-209) | 美国·洛杉矶 | 0.5G 40G · 不限 | CN2 GIA · CN2 | **¥22**/月 |
+| 20 | [LightNode](https://vps0.cc/providers/lightnode) · [Start · 1C2M50S](https://vps0.cc/#overview?plan=social-lightnode-cn-taiwan-2-1c2m50s) | 台湾·Taipei | 1C 2G 50G · 1 TB | HiNet · BGP | **¥131.16**/月 ($0.03/小时) |
+| 21 | [轻云互联](https://vps0.cc/providers/qingyunl) · [美国·御](https://vps0.cc/#overview?plan=qingyunl-sku-210) | 美国·洛杉矶 | 1G 70G · 不限 | CN2 GIA · CN2 | **¥29**/月 |
+| 22 | [泽御云](https://vps0.cc/providers/zeyuyun) · [美国9929·ISP·1核1G](https://vps0.cc/#overview?plan=zeyuyun-zlswj0) | 美国 | 1C 1G 10G · 400G | AS9929 | **¥40**/月 |
+| 23 | [慈云数据](https://vps0.cc/providers/zovps) · [日本-大陆优化【不限流宽】](https://vps0.cc/#overview?plan=zovps-1ja31sq) | 日本 | 1C 1G 20G · 不限 | 大陆优化 | **¥120**/月 |
+| 24 | [LightNode](https://vps0.cc/providers/lightnode) · [Agency · 2C4M50S](https://vps0.cc/#overview?plan=social-lightnode-cn-taiwan-2-2c4m50s) | 台湾·Taipei | 2C 4G 50G · 2 TB | HiNet · BGP | **¥252.61**/月 ($0.05/小时) |
+| 25 | [DediOne](https://vps0.cc/providers/dedione) · [20261204-LAX.VPS.CMIN2.1C2G10…](https://vps0.cc/#overview?plan=store-dedione-sku-252) | 美国·洛杉矶 | 2G 10G · 10Mbps | CMIN2 | **¥22.18**/月 ($39.99/年) |
+| 26 | [星舰云](https://vps0.cc/providers/starship) · [Taiwan-HiNet #1 (Static IP)](https://vps0.cc/#overview?plan=starship-tw-hinet-1) | 台湾 | 2C 2G 20G · 20 TB | HiNet · 固定 IP | **¥258**/月 |
+| 27 | [ReCloud](https://vps0.cc/providers/recloud) · [台湾动态Hinet \| 4C4G](https://vps0.cc/#overview?plan=expwh-recloud-sku-43) | 台湾 | 4C 4G · 600Mbps | HiNet · 动态 IP | **¥349**/月 |
+| 28 | [ACEBGP](https://vps0.cc/providers/acebgp) · [HK-CN2GIA-Core](https://vps0.cc/#overview?plan=store-acebgp-sku-76) | 香港 | 1G 20G · 5Mbps | CN2 GIA · CN2 · 86ms | **¥49**/月 |
+| 29 | [ACEBGP](https://vps0.cc/providers/acebgp) · [UK-9929-Core](https://vps0.cc/#overview?plan=store-acebgp-sku-106) | 英国 | 1G 20G · 1TB | AS9929 · 227ms | **¥39.8**/月 |
+| 30 | [Skunkfactory](https://vps0.cc/providers/skunkfactory) · [Basic](https://vps0.cc/#overview?plan=expwh-skunkfactory-sku-22) | 美国 | 6C 4G 40G · 150Mbps | CN2 GIA · CN2 | **¥92.5**/月 (起$13.9/月) |
