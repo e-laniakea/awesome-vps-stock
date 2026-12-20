@@ -2,23 +2,11 @@
 
 [返回首页](../README.md) · [捡漏区](https://vps0.cc/deals) · [Atom RSS](../feed.xml)
 
-> 更新：`2026-12-20 01:51`（UTC+8）
+> 更新：`2026-12-20 15:02`（UTC+8）
 
 ## 新补货 & 降价机型
 
-- **新补货** · 彩豆云 `洛杉矶小弹性`（美国·洛杉矶）— **¥16.00/月** · [查看](https://vps0.cc/#overview?plan=caidouyun-18yzkex)
-- **新补货** · Cloudzy `Cloud VPS · 512 MB`（全球）— **¥16.50/月** · [查看](https://vps0.cc/#overview?plan=cloudzy-cloud-vps-512mb)
-- **新补货** · KAGOYA CLOUD VPS `NVMe 1GB`（日本）— **¥21.09/月** · [查看](https://vps0.cc/#overview?plan=kagoya-nvme-1gb)
-- **新补货** · Amazon Lightsail `Bundle:0.5GB_IPv6`（日本·东京）— **¥22.83/月** · [查看](https://vps0.cc/#overview?plan=awslightsail-ap-northeast-1-CHHNE2JDYHGKGP2B)
-- **新补货** · Servitro `Virtual-1`（德国·法兰克福）— **¥24.40/月** · [查看](https://vps0.cc/#overview?plan=expwh-servitro-sku-1)
-- **新补货** · UQIDC `考文垂-1G`（英国·考文垂）— **¥25.00/月** · [查看](https://vps0.cc/#overview?plan=uqidc-19he28k)
-- **新补货** · Servarica `V2 Shared SLIM Slice 2`（加拿大·蒙特利尔）— **¥26.62/月** · [查看](https://vps0.cc/#overview?plan=store-servarica-sku-698)
-- **新补货** · Microsoft Azure `Standard_B2pts_v2 · Linux · centralin…`（印度）— **¥27.20/月** · [查看](https://vps0.cc/#overview?plan=azure-centralindia-Standard_B2pts_v2)
-- **新补货** · 烟火云 `美国精品云 \| 2核-2G-1024M`（美国）— **¥28.00/月** · [查看](https://vps0.cc/#overview?plan=yanhuoidc-1w7g8dh)
-- **新补货** · 烟火云 `美国轻量云 \| 4核-4G-40M`（美国）— **¥32.00/月** · [查看](https://vps0.cc/#overview?plan=yanhuoidc-1dz5p34)
-- **新补货** · HuaHost `香港BGP ECS彈性雲端服務器`（香港）— **¥16.15/月** · [查看](https://vps0.cc/#overview?plan=huahost-jtmw9i)
-- **新补货** · ReCloud `台湾动态Hinet \| 4C4G`（台湾）— **¥349.00/月** · [查看](https://vps0.cc/#overview?plan=expwh-recloud-sku-43)
-- **新补货** · TooServer `新加坡 8vCore-EPYC VPS 16G/160G SSD 国际带宽…`（新加坡）— **¥599.00/月** · [查看](https://vps0.cc/#overview?plan=tooserver-singapore-vps-4776)
+_本次对比上一轮快照暂无新增补货或 ≥5% 降价机型。_
 
 ## 当前官网特惠（Deals）
 

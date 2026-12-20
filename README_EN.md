@@ -6,9 +6,9 @@
 ![Providers](https://img.shields.io/badge/Providers-541-1d4ed8?style=flat-square)
 ![Plans](https://img.shields.io/badge/Plans-13731-0f766e?style=flat-square)
 ![In Stock](https://img.shields.io/badge/In%20Stock-10736-15803d?style=flat-square)
-![Updated](https://img.shields.io/badge/Updated-2026--12--19%2017%3A51-475569?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--20%2007%3A02-475569?style=flat-square)
 
-Twice-daily snapshot of verified `in-stock` VPS plans across **541 providers / 13731 plans** (10736 in stock as of `2026-12-19 17:51` UTC), normalized to monthly CNY.
+Twice-daily snapshot of verified `in-stock` VPS plans across **541 providers / 13731 plans** (10736 in stock as of `2026-12-20 07:02` UTC), normalized to monthly CNY.
 
 For live filtering, price history, and restock alerts use **[vps0.cc](https://vps0.cc/)** directly. This repo keeps daily diffs, JSON snapshots, and a CLI IP check script.
 
@@ -18,11 +18,11 @@ For live filtering, price history, and restock alerts use **[vps0.cc](https://vp
 
 > Full log: [docs/daily-movers.md](./docs/daily-movers.md) · RSS: `https://raw.githubusercontent.com/e-laniakea/awesome-vps-stock/main/feed.xml`
 
-- **Restock** · 彩豆云 `洛杉矶小弹性` (US) — **¥16.00/mo** · [View](https://vps0.cc/#overview?plan=caidouyun-18yzkex)
-- **Restock** · Cloudzy `Cloud VPS · 512 MB` (Global) — **¥16.50/mo** · [View](https://vps0.cc/#overview?plan=cloudzy-cloud-vps-512mb)
-- **Restock** · KAGOYA CLOUD VPS `NVMe 1GB` (JP) — **¥21.09/mo** · [View](https://vps0.cc/#overview?plan=kagoya-nvme-1gb)
-- **Restock** · Amazon Lightsail `Bundle:0.5GB_IPv6` (JP) — **¥22.83/mo** · [View](https://vps0.cc/#overview?plan=awslightsail-ap-northeast-1-CHHNE2JDYHGKGP2B)
-- **Restock** · Servitro `Virtual-1` (DE) — **¥24.40/mo** · [View](https://vps0.cc/#overview?plan=expwh-servitro-sku-1)
+- **Deal** · RackNerd `1 GB KVM VPS` — **¥12.19/mo** ($21.99/yr) · [Deal](https://vps0.cc/deals?q=RackNerd)
+- **Deal** · LuraHosting `VPS Starter` — **¥75.55/mo** (BRL 54.4) · [Deal](https://vps0.cc/deals?q=LuraHosting)
+- **Deal** · HOSTAFRICA `Linux Cloud C1` — **¥47.71/mo** (R65) · [Deal](https://vps0.cc/deals?q=HOSTAFRICA)
+- **Deal** · Scaleway `STARDUST1-S` — **¥3.18/mo** (€0/hr) · [Deal](https://vps0.cc/deals?q=Scaleway)
+- **Deal** · UQIDC `KC-IPv6-1G` — **¥5.00/mo** (¥5/mo) · [Deal](https://vps0.cc/deals?q=UQIDC)
 
 ---
 

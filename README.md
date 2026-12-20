@@ -6,9 +6,9 @@
 ![Providers](https://img.shields.io/badge/Providers-541-1d4ed8?style=flat-square)
 ![Plans](https://img.shields.io/badge/Plans-13731-0f766e?style=flat-square)
 ![In Stock](https://img.shields.io/badge/In%20Stock-10736-15803d?style=flat-square)
-![Updated](https://img.shields.io/badge/Updated-2026--12--20%2001%3A51-475569?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--20%2015%3A02-475569?style=flat-square)
 
-每 12 小时同步全球 **541 家厂商 / 13731 款套餐**（当前有货 **10736** 款），统一折算成月付人民币（`2026-12-20 01:51` UTC+8）。
+每 12 小时同步全球 **541 家厂商 / 13731 款套餐**（当前有货 **10736** 款），统一折算成月付人民币（`2026-12-20 15:02` UTC+8）。
 
 交互筛选、历史价格与补货提醒直接用主站 **[vps0.cc](https://vps0.cc/)**；本仓库放精简榜单、异动记录、JSON 快照和终端查 IP 脚本。
 
@@ -18,11 +18,11 @@
 
 > 完整记录：[docs/daily-movers.md](./docs/daily-movers.md) · RSS：`https://raw.githubusercontent.com/e-laniakea/awesome-vps-stock/main/feed.xml`
 
-- **新补货** · 彩豆云 `洛杉矶小弹性`（美国·洛杉矶）— **¥16.00/月** · [查看](https://vps0.cc/#overview?plan=caidouyun-18yzkex)
-- **新补货** · Cloudzy `Cloud VPS · 512 MB`（全球）— **¥16.50/月** · [查看](https://vps0.cc/#overview?plan=cloudzy-cloud-vps-512mb)
-- **新补货** · KAGOYA CLOUD VPS `NVMe 1GB`（日本）— **¥21.09/月** · [查看](https://vps0.cc/#overview?plan=kagoya-nvme-1gb)
-- **新补货** · Amazon Lightsail `Bundle:0.5GB_IPv6`（日本·东京）— **¥22.83/月** · [查看](https://vps0.cc/#overview?plan=awslightsail-ap-northeast-1-CHHNE2JDYHGKGP2B)
-- **新补货** · Servitro `Virtual-1`（德国·法兰克福）— **¥24.40/月** · [查看](https://vps0.cc/#overview?plan=expwh-servitro-sku-1)
+- **特惠** · RackNerd `1 GB KVM VPS` — **¥12.19/月**（$21.99/年）· [查看](https://vps0.cc/deals?q=RackNerd)
+- **特惠** · LuraHosting `VPS Starter` — **¥75.55/月**（BRL 54.4）· [查看](https://vps0.cc/deals?q=LuraHosting)
+- **特惠** · HOSTAFRICA `Linux Cloud C1` — **¥47.71/月**（R65）· [查看](https://vps0.cc/deals?q=HOSTAFRICA)
+- **特惠** · Scaleway `STARDUST1-S` — **¥3.18/月**（€0/小时）· [查看](https://vps0.cc/deals?q=Scaleway)
+- **特惠** · UQIDC `KC-IPv6-1G` — **¥5.00/月**（¥5/月）· [查看](https://vps0.cc/deals?q=UQIDC)
 
 ---
 
