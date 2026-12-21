@@ -2,25 +2,11 @@
 
 [中文总榜](../README_ZH.md) · [English](../README.md) · [捡漏区](https://vps0.cc/deals) · [Atom RSS](../feed.xml)
 
-> 更新：`2026-12-21 20:37`（UTC+8）
+> 更新：`2026-12-21 20:45`（UTC+8）
 
 ## 新补货 & 降价机型
 
-- **新补货** · HostEONS `Gigabit KVM VPS 1`（全球）— **¥11.65/月** · [查看](https://vps0.cc/#overview?plan=expwh-hosteons-sku-77)
-- **新补货** · OrangeVPS `BF26-1`（全球）— **¥12.11/月** · [查看](https://vps0.cc/#overview?plan=store-orangevps-klvsk3)
-- **新补货** · HostEONS `RYZEN 512 MB`（美国）— **¥13.31/月** · [查看](https://vps0.cc/#overview?plan=expwh-hosteons-sku-119)
-- **新补货** · 烟火云 `日本轻量云 | 2核-2G-10M`（日本）— **¥24.00/月** · [查看](https://vps0.cc/#overview?plan=yanhuoidc-at7ytw)
-- **新补货** · AkileCloud `SGLite-Mini`（新加坡）— **¥24.99/月** · [查看](https://vps0.cc/#overview?plan=akilecloud-sg-lite-mini)
-- **新补货** · AkileCloud `JPHyper-Mini`（日本）— **¥25.99/月** · [查看](https://vps0.cc/#overview?plan=akile-plan-944)
-- **新补货** · 梦云互联 `国庆年费特惠【8-8】`（全球）— **¥27.75/月** · [查看](https://vps0.cc/#overview?plan=mengyun-1e9dhm5)
-- **新补货** · 烟火云 `美国CN2云 | 2核-2G-15M`（美国）— **¥30.00/月** · [查看](https://vps0.cc/#overview?plan=yanhuoidc-1hp9naf)
-- **新补货** · Akamai Cloud (Linode) `Nanode 1GB`（新加坡·Singapo…）— **¥33.27/月** · [查看](https://vps0.cc/#overview?plan=linode-ap-south-g6-nanode-1)
-- **新补货** · Vultr `vc2-1c-1gb`（新加坡·Singapo…）— **¥33.27/月** · [查看](https://vps0.cc/#overview?plan=vultr-sgp-vc2-1c-1gb)
-- **新补货** · OneTechCloud `US9929 1C1G`（美国）— **¥35.00/月** · [查看](https://vps0.cc/#overview?plan=onetechcloud-1stjcdv)
-- **新补货** · Zenyx `Cloud 4`（法国·巴黎）— **¥36.25/月** · [查看](https://vps0.cc/#overview?plan=zenyx-cloud-4)
-- **新补货** · OneTechCloud `UK 1C1G-双ISP`（英国）— **¥38.00/月** · [查看](https://vps0.cc/#overview?plan=onetechcloud-128taqw)
-- **新补货** · AkileCloud `JPHyper-Starter`（日本）— **¥49.99/月** · [查看](https://vps0.cc/#overview?plan=akile-plan-945)
-- **新补货** · Zenyx `Cloud 8`（法国·巴黎）— **¥58.04/月** · [查看](https://vps0.cc/#overview?plan=zenyx-cloud-8)
+_本次对比上一轮快照暂无新增补货或 ≥5% 降价机型。_
 
 ## 当前官网特惠（Deals）
 

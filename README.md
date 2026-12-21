@@ -6,9 +6,9 @@
 ![Providers](https://img.shields.io/badge/Providers-542-1d4ed8?style=flat-square)
 ![Plans](https://img.shields.io/badge/Plans-13688-0f766e?style=flat-square)
 ![In Stock](https://img.shields.io/badge/In%20Stock-10787-15803d?style=flat-square)
-![Updated](https://img.shields.io/badge/Updated-2026--12--21%2012%3A37-475569?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--21%2012%3A45-475569?style=flat-square)
 
-Twice-daily verified `in-stock` VPS index across **542 providers / 13688 plans** (**10787** in stock as of `2026-12-21 12:37` UTC), normalized to monthly cost — plus a one-line SSH IP purity checker and a free GitHub Actions stock watcher.
+Twice-daily verified `in-stock` VPS index across **542 providers / 13688 plans** (**10787** in stock as of `2026-12-21 12:45` UTC), normalized to monthly cost — plus a one-line SSH IP purity checker and a free GitHub Actions stock watcher.
 
 For live filtering, price history, and provider reviews, use **[vps0.cc](https://vps0.cc/)**.
 
@@ -150,11 +150,11 @@ Standard IPv4 plans only, capped at 2 plans per provider. Full live catalog & pr
 
 > Full log: [docs/daily-movers.md](./docs/daily-movers.md) · RSS: `https://raw.githubusercontent.com/e-laniakea/awesome-vps-stock/main/feed.xml`
 
-- **Restock** · HostEONS `Gigabit KVM VPS 1` (Global) — **¥11.65/mo** · [View](https://vps0.cc/#overview?plan=expwh-hosteons-sku-77)
-- **Restock** · OrangeVPS `BF26-1` (Global) — **¥12.11/mo** · [View](https://vps0.cc/#overview?plan=store-orangevps-klvsk3)
-- **Restock** · HostEONS `RYZEN 512 MB` (US) — **¥13.31/mo** · [View](https://vps0.cc/#overview?plan=expwh-hosteons-sku-119)
-- **Restock** · 烟火云 `日本轻量云 | 2核-2G-10M` (JP) — **¥24.00/mo** · [View](https://vps0.cc/#overview?plan=yanhuoidc-at7ytw)
-- **Restock** · AkileCloud `SGLite-Mini` (SG) — **¥24.99/mo** · [View](https://vps0.cc/#overview?plan=akilecloud-sg-lite-mini)
+- **Deal** · RackNerd `1 GB KVM VPS` — **¥12.19/mo** ($21.99/yr) · [Deal](https://vps0.cc/deals?q=RackNerd)
+- **Deal** · LuraHosting `VPS Starter` — **¥75.55/mo** (BRL 54.4/mo promo) · [Deal](https://vps0.cc/deals?q=LuraHosting)
+- **Deal** · HOSTAFRICA `Linux Cloud C1` — **¥47.71/mo** (R65/mo promo) · [Deal](https://vps0.cc/deals?q=HOSTAFRICA)
+- **Deal** · Zenyx `Cloud 4` — **¥34.43/mo** (€3.99/mo promo) · [Deal](https://vps0.cc/deals?q=Zenyx)
+- **Deal** · RackNerd `2 GB KVM VPS` — **¥19.96/mo** ($35.99/yr) · [Deal](https://vps0.cc/deals?q=RackNerd)
 
 ---
 
