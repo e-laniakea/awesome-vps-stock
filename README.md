@@ -34,7 +34,7 @@ Windows PowerShell: `irm vps0.cc/ip` · Script flags: `bash <(curl -sL vps0.cc/i
 │ Type       Native · Hosting
 │ Risk       ██░░░░░░░░  18/100 · Low
 │ Blocklist  ✓ Clean (0/2 checked)
-│ AI Access  ✓ Claude   ✓ OpenAI
+│ AI Access  ✓ Claude   ✓ OpenAI   ✓ Gemini
 │ Report     https://vps0.cc/ipcheck?ip=1.1.1.1
 ╰────────────────────────────────────────────────────────────
 ```

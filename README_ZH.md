@@ -34,7 +34,7 @@ Windows PowerShell 请用 `irm vps0.cc/ip` · 脚本传参：`bash <(curl -sL vp
 │ Type       Native · Hosting
 │ Risk       ██░░░░░░░░  18/100 · Low
 │ Blocklist  ✓ Clean (0/2 checked)
-│ AI Access  ✓ Claude   ✓ OpenAI
+│ AI Access  ✓ Claude   ✓ OpenAI   ✓ Gemini
 │ Report     https://vps0.cc/ipcheck?ip=1.1.1.1
 ╰────────────────────────────────────────────────────────────
 ```
