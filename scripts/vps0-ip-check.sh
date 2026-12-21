@@ -9,14 +9,16 @@ set -euo pipefail
 
 TARGET=""
 FMT="text"
+EXTRA=""
 
 for arg in "$@"; do
   case "$arg" in
     --md|--markdown) FMT="md" ;;
     --json) FMT="json" ;;
+    --plain|--no-color) EXTRA="&plain=1" ;;
     -h|--help)
-      printf 'Usage: curl vps0.cc/ip[/IP|domain|ASN][?md=1|json=1]\n'
-      printf '   or: bash <(curl -sL vps0.cc/ip.sh) [IP|domain|ASN] [--md|--json]\n'
+      printf 'Usage: curl vps0.cc/ip[/IP|domain|ASN][?md=1|json=1|plain=1]\n'
+      printf '   or: bash <(curl -sL vps0.cc/ip.sh) [IP|domain|ASN] [--md|--json|--plain]\n'
       exit 0
       ;;
     *)
@@ -28,9 +30,9 @@ for arg in "$@"; do
 done
 
 if [ -n "$TARGET" ]; then
-  URL="https://vps0.cc/ip/${TARGET}?format=${FMT}"
+  URL="https://vps0.cc/ip/${TARGET}?format=${FMT}${EXTRA}"
 else
-  URL="https://vps0.cc/ip?format=${FMT}"
+  URL="https://vps0.cc/ip?format=${FMT}${EXTRA}"
 fi
 
-exec curl -fsSL -A "vps0-ip-cli/1.2" "$URL"
+exec curl -fsSL -A "vps0-ip-cli/1.3" "$URL"

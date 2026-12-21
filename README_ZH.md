@@ -21,21 +21,22 @@
 ```bash
 curl vps0.cc/ip                  # 查本机出口 IP 纯净度
 curl vps0.cc/ip/1.1.1.1          # 查任意 IP / 域名 / ASN（如 AS13335）
-curl "vps0.cc/ip?md=1"           # 输出论坛 Markdown 表格（或 ?json=1）
+curl "vps0.cc/ip?md=1"           # 输出论坛 Markdown 表格（另支持 ?json=1 / ?plain=1）
 ```
 
-也支持脚本传参：`bash <(curl -sL vps0.cc/ip.sh) [IP|域名|ASN] [--md|--json]` · 网页版带 5 节点实时 Ping：[vps0.cc/ipcheck](https://vps0.cc/ipcheck)。
+Windows PowerShell 请用 `irm vps0.cc/ip` · 脚本传参：`bash <(curl -sL vps0.cc/ip.sh) [IP|域名|ASN] [--md|--json|--plain]` · 网页版带 5 节点实时 Ping：[vps0.cc/ipcheck](https://vps0.cc/ipcheck)。
 
 ```text
-=== VPS0.cc IP Purity Report ===
-IP / Family   : 1.1.1.1 (IPv4)
-Location      : AU · Queensland · Brisbane
-ASN / Org     : AS13335 | Cloudflare, Inc.
-Risk Score    : 12/100 (low)
-Origin / Type : native | hosting
-Blocklists    : Clean (0 hits)
-AI Region     : Claude=true, OpenAI=true
-Full Report   : https://vps0.cc/ipcheck?ip=1.1.1.1
+╭─ VPS0.cc · IP Purity Report ──────────────────────────────
+│ IP         1.1.1.1 (IPv4)
+│ Location   AU · Queensland · Brisbane
+│ ASN / Org  AS13335 · Cloudflare, Inc.
+│ Type       Native · Hosting
+│ Risk       ██░░░░░░░░  18/100 · Low
+│ Blocklist  ✓ Clean (0/2 checked)
+│ AI Access  ✓ Claude   ✓ OpenAI
+│ Report     https://vps0.cc/ipcheck?ip=1.1.1.1
+╰────────────────────────────────────────────────────────────
 ```
 
 ---

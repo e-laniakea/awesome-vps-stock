@@ -21,21 +21,22 @@ Run on any Linux / macOS / Windows terminal (pure `curl`, no local script execut
 ```bash
 curl vps0.cc/ip                  # check your current exit IP
 curl vps0.cc/ip/1.1.1.1          # check any IP, domain, or ASN (e.g. AS13335)
-curl "vps0.cc/ip?md=1"           # forum-ready Markdown table (or ?json=1)
+curl "vps0.cc/ip?md=1"           # forum-ready Markdown table (or ?json=1 / ?plain=1)
 ```
 
-Prefer flags? `bash <(curl -sL vps0.cc/ip.sh) [ip|domain|asn] [--md|--json]` · Web report with 5-region live ping: [vps0.cc/ipcheck](https://vps0.cc/ipcheck).
+Windows PowerShell: `irm vps0.cc/ip` · Script flags: `bash <(curl -sL vps0.cc/ip.sh) [ip|domain|asn] [--md|--json|--plain]` · Web UI with 5-region ping: [vps0.cc/ipcheck](https://vps0.cc/ipcheck).
 
 ```text
-=== VPS0.cc IP Purity Report ===
-IP / Family   : 1.1.1.1 (IPv4)
-Location      : AU · Queensland · Brisbane
-ASN / Org     : AS13335 | Cloudflare, Inc.
-Risk Score    : 12/100 (low)
-Origin / Type : native | hosting
-Blocklists    : Clean (0 hits)
-AI Region     : Claude=true, OpenAI=true
-Full Report   : https://vps0.cc/ipcheck?ip=1.1.1.1
+╭─ VPS0.cc · IP Purity Report ──────────────────────────────
+│ IP         1.1.1.1 (IPv4)
+│ Location   AU · Queensland · Brisbane
+│ ASN / Org  AS13335 · Cloudflare, Inc.
+│ Type       Native · Hosting
+│ Risk       ██░░░░░░░░  18/100 · Low
+│ Blocklist  ✓ Clean (0/2 checked)
+│ AI Access  ✓ Claude   ✓ OpenAI
+│ Report     https://vps0.cc/ipcheck?ip=1.1.1.1
+╰────────────────────────────────────────────────────────────
 ```
 
 ---
