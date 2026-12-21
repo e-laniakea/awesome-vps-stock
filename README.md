@@ -6,9 +6,9 @@
 ![Providers](https://img.shields.io/badge/Providers-541-1d4ed8?style=flat-square)
 ![Plans](https://img.shields.io/badge/Plans-13731-0f766e?style=flat-square)
 ![In Stock](https://img.shields.io/badge/In%20Stock-10736-15803d?style=flat-square)
-![Updated](https://img.shields.io/badge/Updated-2026--12--21%2001%3A55-475569?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--21%2015%3A50-475569?style=flat-square)
 
-每 12 小时同步全球 **541 家厂商 / 13731 款套餐**（当前有货 **10736** 款），统一折算成月付人民币（`2026-12-21 01:55` UTC+8）。
+每 12 小时同步全球 **541 家厂商 / 13731 款套餐**（当前有货 **10736** 款），统一折算成月付人民币（`2026-12-21 15:50` UTC+8）。
 
 交互筛选、历史价格与补货提醒直接用主站 **[vps0.cc](https://vps0.cc/)**；本仓库放精简榜单、异动记录、JSON 快照和终端查 IP 脚本。
 
