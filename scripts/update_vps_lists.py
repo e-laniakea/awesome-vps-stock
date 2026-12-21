@@ -70,6 +70,11 @@ def md_escape(text: object) -> str:
     return " ".join(s.split()).replace("|", "\\|")
 
 
+def code_safe(text: object, limit: int = 38) -> str:
+    s = " ".join(str(text if text is not None else "").replace("\r", " ").replace("\n", " ").split())
+    return truncate(s.replace("`", "'"), limit)
+
+
 def truncate(text: str, limit: int) -> str:
     s = text.strip()
     if len(s) <= limit:
@@ -132,6 +137,7 @@ def clean_net(val: str, lang: str = "zh") -> str:
         s = (
             s.replace("不限流量", "Unl.")
             .replace("不限制", "Unl.")
+            .replace("不限", "Unl.")
             .replace("单向", "1-way")
             .replace("双向", "2-way")
             .replace("/月", "/mo")
@@ -198,15 +204,30 @@ def fmt_price(item: dict, lang: str = "zh") -> str:
     price = item.get("price") if item.get("price") is not None else item.get("amount")
     currency = (item.get("currency") or "").upper()
     period = item.get("period") or ""
-    if not period and item.get("term"):
-        period = {"annual": "年", "monthly": "月", "quarterly": "季", "semiannual": "半年"}.get(item["term"], "")
+    term = item.get("term") or ""
+    if not period and term:
+        period = {
+            "annual": "年",
+            "monthly": "月",
+            "quarterly": "季",
+            "semiannual": "半年",
+            "recurring": "月",
+            "intro": "月(首期)",
+        }.get(term, "")
     if price is None:
         return "—"
     sym = CURRENCY_SYM.get(currency, f"{currency} " if currency else "")
-    p_str = f"{float(price):.2f}".rstrip("0").rstrip(".")
+    val = float(price)
+    if 0 < val < 0.01:
+        p_str = f"{val:.4f}".rstrip("0").rstrip(".")
+        if not p_str or p_str == "0":
+            p_str = f"{val:.6f}".rstrip("0").rstrip(".")
+    else:
+        p_str = f"{val:.2f}".rstrip("0").rstrip(".")
     prefix = "from " if (lang == "en" and item.get("priceFrom")) else ("起" if item.get("priceFrom") else "")
     if lang == "en":
-        return f"{prefix}{sym}{p_str}{PERIOD_EN.get(period, f'/{period}' if period else '')}"
+        en_period = "/mo promo" if period == "月(首期)" else PERIOD_EN.get(period, f"/{period}" if period else "")
+        return f"{prefix}{sym}{p_str}{en_period}"
     return f"{prefix}{sym}{p_str}{f'/{period}' if period else ''}"
 
 
@@ -218,8 +239,16 @@ def fmt_price_compact(item: dict, lang: str = "zh") -> str:
     suffix = "/mo" if lang == "en" else "/月"
     currency = (item.get("currency") or "").upper()
     period = item.get("period") or ""
-    if not period and item.get("term"):
-        period = {"annual": "年", "monthly": "月", "quarterly": "季", "semiannual": "半年"}.get(item["term"], "")
+    term = item.get("term") or ""
+    if not period and term:
+        period = {
+            "annual": "年",
+            "monthly": "月",
+            "quarterly": "季",
+            "semiannual": "半年",
+            "recurring": "月",
+            "intro": "月(首期)",
+        }.get(term, "")
     if currency in ("CNY", "RMB") and period == "月":
         return f"**¥{m_str}**{suffix}"
     orig = fmt_price(item, lang)
@@ -249,6 +278,17 @@ def provider_plan_cell(item: dict) -> str:
     return f"{provider_link(item)} · [{plan_name}]({plan_href(item)})"
 
 
+NICHE_IP_RE = re.compile(r"(?:ipv6|v6[\s_-]*only|纯\s*v6|仅\s*v6|v4nat|\bnat\b)", re.IGNORECASE)
+
+
+def is_niche_ip(item: dict) -> bool:
+    tags = set(item.get("ipTags") or [])
+    if tags & {"仅 IPv6", "NAT", "共享 IP"}:
+        return True
+    name = str(item.get("name") or "")
+    return bool(NICHE_IP_RE.search(name))
+
+
 def select_top50(candidates: list[dict], max_monthly_cny: float = 120.0) -> list[dict]:
     dedup: dict[str, dict] = {}
     for item in candidates:
@@ -261,13 +301,17 @@ def select_top50(candidates: list[dict], max_monthly_cny: float = 120.0) -> list
         dedup[pid] = item
 
     def sort_key(x: dict) -> tuple:
-        ipv6_only = 1 if "仅 IPv6" in (x.get("ipTags") or []) else 0
+        niche = 1 if is_niche_ip(x) else 0
         m = float(x.get("monthlyCny") or 999999)
         price_tier = 0 if m <= 35 else (1 if m <= 80 else 2)
         top_val = 0 if x.get("isTopValue") else 1
         pct_bucket = -int((x.get("peerPercentile") or 0) // 10)
-        has_rtt = 0 if isinstance(x.get("bestRtt"), (int, float)) else 1
-        return (ipv6_only, price_tier, top_val, pct_bucket, has_rtt, m)
+        rtt = x.get("bestRtt")
+        good_rtt = 0 if (isinstance(rtt, (int, float)) and rtt <= 220) else 1
+        ram = x.get("ram")
+        ram_unit = (x.get("ramUnit") or "GB").upper()
+        tiny_ram = 1 if (isinstance(ram, (int, float)) and ram_unit.startswith("G") and ram < 0.5) else 0
+        return (niche, tiny_ram, price_tier, top_val, pct_bucket, good_rtt, m)
 
     ordered = sorted(dedup.values(), key=sort_key)
 
@@ -276,12 +320,12 @@ def select_top50(candidates: list[dict], max_monthly_cny: float = 120.0) -> list
     seen_specs: set[tuple] = set()
     counts: dict[str, int] = {}
 
-    for max_per_provider in (2, 3):
+    for max_per_provider, allow_niche in ((2, False), (3, False), (3, True)):
         for item in ordered:
             pid = item["id"]
             if pid in seen_ids:
                 continue
-            if "仅 IPv6" in (item.get("ipTags") or []) and max_per_provider < 3:
+            if not allow_niche and is_niche_ip(item):
                 continue
             prov = item.get("provider") or ""
             spec_sig = (prov, item.get("cpu"), item.get("ram"), round(float(item.get("monthlyCny") or 0), 2))
@@ -348,7 +392,7 @@ def build_movers_block(
             prev_m = item.get("_prevMonthlyCny")
             curr_m = item.get("monthlyCny")
             pct = item.get("_dropPct", 0)
-            name = md_escape(truncate(str(item.get("name") or ""), 38))
+            name = code_safe(item.get("name"), 38)
             pid = urllib.parse.quote(str(item.get("id") or ""), safe="")
             loc = md_escape(fmt_location(item, lang))
             if lang == "en":
@@ -361,7 +405,7 @@ def build_movers_block(
             prov = str(item.get("providerName") or item.get("provider") or "")
             if not can_take(prov):
                 continue
-            name = md_escape(truncate(str(item.get("name") or ""), 38))
+            name = code_safe(item.get("name"), 38)
             pid = urllib.parse.quote(str(item.get("id") or ""), safe="")
             loc = md_escape(fmt_location(item, lang))
             curr_m = item.get("monthlyCny")
@@ -376,7 +420,7 @@ def build_movers_block(
             brand = str(d.get("brand") or d.get("provider") or "")
             if not can_take(brand):
                 continue
-            name = md_escape(truncate(str(d.get("name") or ""), 38))
+            name = code_safe(d.get("name"), 38)
             m = d.get("monthlyCny")
             price_txt = f"¥{m:.2f}/{'mo' if lang == 'en' else '月'}" if isinstance(m, (int, float)) else fmt_price(d, lang)
             q = urllib.parse.quote(str(d.get("brand") or d.get("name") or ""), safe="")
@@ -399,13 +443,13 @@ def render_zh_readme(
     drops: list[dict],
     deals: list[dict],
 ) -> str:
-    providers = summary.get("providers", 144)
-    plans = summary.get("plans", 8400)
+    providers = summary.get("providers", 542)
+    plans = summary.get("plans", 13600)
     available = summary.get("available", len(top50))
 
     return f"""# Awesome VPS Stock
 
-[English](./README_EN.md) · [vps0.cc](https://vps0.cc/) · [捡漏区](https://vps0.cc/deals) · [IP 纯净度](https://vps0.cc/ipcheck) · [线路测评](https://vps0.cc/reviews) · [Atom RSS](./feed.xml)
+**[English](./README.md)** · [vps0.cc](https://vps0.cc/) · [厂商档案](https://vps0.cc/providers) · [捡漏区](https://vps0.cc/deals) · [IP 纯净度](https://vps0.cc/ipcheck) · [线路测评](https://vps0.cc/reviews) · [Atom RSS](./feed.xml)
 
 [![Auto Update]({REPO_URL}/actions/workflows/update-vps-stock.yml/badge.svg)]({REPO_URL}/actions/workflows/update-vps-stock.yml)
 ![Providers](https://img.shields.io/badge/Providers-{providers}-1d4ed8?style=flat-square)
@@ -413,32 +457,45 @@ def render_zh_readme(
 ![In Stock](https://img.shields.io/badge/In%20Stock-{available}-15803d?style=flat-square)
 ![Updated](https://img.shields.io/badge/Updated-{urllib.parse.quote(updated_bj.replace('-', '--'))}-475569?style=flat-square)
 
-每 12 小时同步全球 **{providers} 家厂商 / {plans} 款套餐**（当前有货 **{available}** 款），统一折算成月付人民币（`{updated_bj}` UTC+8）。
+每 12 小时自动同步全球 **{providers} 家厂商 / {plans} 款套餐**（当前有货 **{available}** 款），统一折算为月付人民币（`{updated_bj}` UTC+8）；附带一行 SSH 查 IP 纯净度脚本与免费 GitHub Actions 补货盯盘模板。
 
-交互筛选、历史价格与补货提醒直接用主站 **[vps0.cc](https://vps0.cc/)**；本仓库放精简榜单、异动记录、JSON 快照和终端查 IP 脚本。
-
----
-
-## 近期补货 / 降价
-
-> 完整记录：[docs/daily-movers.md](./docs/daily-movers.md) · RSS：`{FEED_URL}`
-
-{build_movers_block(restocks, drops, deals, "zh", limit=5, max_per_provider=2)}
+交互筛选、历史价格与厂商点评直接用主站 **[vps0.cc](https://vps0.cc/)**。
 
 ---
 
-## 有货性价比榜（月付 ≤ ¥120）
+## 一行命令查 IP 纯净度
 
-只列当前有货的常规配置，每家厂商最多取 2 款。高配独服去 [vps0.cc](https://vps0.cc/) 按配置筛。
+任意 Linux / macOS / Windows 终端直接执行（纯 `curl`，无需本地执行脚本、零依赖）：
 
-{build_table(top50[:10], "zh", start_rank=1)}
+```bash
+curl vps0.cc/ip                  # 查本机出口 IP 纯净度
+curl vps0.cc/ip/1.1.1.1          # 查任意 IP / 域名 / ASN（如 AS13335）
+curl "vps0.cc/ip?md=1"           # 输出论坛 Markdown 表格（或 ?json=1）
+```
 
-<details>
-<summary>展开查看 #11 – #50（共 50 款 · <a href="./docs/top50.md">独立完整页</a>）</summary>
+也支持脚本传参：`bash <(curl -sL vps0.cc/ip.sh) [IP|域名|ASN] [--md|--json]` · 网页版带 5 节点实时 Ping：[vps0.cc/ipcheck](https://vps0.cc/ipcheck)。
 
-{build_table(top50[10:50], "zh", start_rank=11)}
+```text
+=== VPS0.cc IP Purity Report ===
+IP / Family   : 1.1.1.1 (IPv4)
+Location      : AU · Queensland · Brisbane
+ASN / Org     : AS13335 | Cloudflare, Inc.
+Risk Score    : 12/100 (low)
+Origin / Type : native | hosting
+Blocklists    : Clean (0 hits)
+AI Region     : Claude=true, OpenAI=true
+Full Report   : https://vps0.cc/ipcheck?ip=1.1.1.1
+```
 
-</details>
+---
+
+## 免费自建补货盯盘（Fork 即用）
+
+无需服务器：Fork 本仓库，取消 [`.github/workflows/watch-my-vps.yml`](./.github/workflows/watch-my-vps.yml) 中的 `schedule` 注释即可每小时自动盯盘：
+
+- **Variables** 配筛选：`WATCH_REGION`（如 `JP`）、`WATCH_MAX_CNY`（如 `35`）、`WATCH_ROUTE`（如 `CN2 GIA`）、`WATCH_QUERY`
+- **Secrets** 配推送：`WEBHOOK_URL`（飞书 / 钉钉 / Discord / Bark / Server酱）或 `TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID`
+- **开放数据源**：[`data/snapshot.json`](./data/snapshot.json)（12 小时结构化快照）· [`feed.xml`](./feed.xml)（Atom RSS）
 
 ---
 
@@ -467,33 +524,35 @@ def render_zh_readme(
 
 ---
 
-## 终端查 IP 纯净度
+## 有货性价比榜（月付 ≤ ¥120）
 
-连上新机器直接跑一行，看风险分、原生/广播和黑名单命中（网页版带 5 节点 Ping：[vps0.cc/ipcheck](https://vps0.cc/ipcheck)）：
+只列当前有货的独立 IPv4 常规配置，每家厂商最多取 2 款。高配独服或 IPv6/NAT 机型去 [vps0.cc](https://vps0.cc/) 按条件筛。
 
-```bash
-bash <(curl -fsSL {SCRIPT_RAW_URL})
-```
+{build_table(top50[:10], "zh", start_rank=1)}
 
-支持 `[IP|域名|ASN]`、`--md`（导出论坛表格）、`--json`。
+<details>
+<summary>展开查看 #11 – #50（共 50 款 · <a href="./docs/top50.md">独立完整页</a>）</summary>
 
----
+{build_table(top50[10:50], "zh", start_rank=11)}
 
-## 用 GitHub Actions 自建盯盘
-
-不用买服务器：Fork 本仓库，在 [`.github/workflows/watch-my-vps.yml`](./.github/workflows/watch-my-vps.yml) 取消注释 `schedule`：
-
-1. **Variables** 配条件：`WATCH_REGION`（如 `JP`）、`WATCH_MAX_CNY`（如 `35`）、`WATCH_ROUTE`（如 `CN2 GIA`）、`WATCH_QUERY`。
-2. **Secrets** 配通知：`WEBHOOK_URL`（飞书 / 钉钉 / Discord / Bark / Server酱等）或 `TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID`。
+</details>
 
 ---
 
-## 其他
+## 近期补货 / 降价
 
-- 数据快照：[`data/snapshot.json`](./data/snapshot.json) · Atom 订阅：[`feed.xml`](./feed.xml)
-- 补录厂商：[Submit Provider]({REPO_URL}/issues/new?template=submit-provider.yml) · 投递实测：[Benchmark Report]({REPO_URL}/issues/new?template=benchmark-report.yml) · [Discussions]({REPO_URL}/discussions)
+> 完整记录：[docs/daily-movers.md](./docs/daily-movers.md) · RSS：`{FEED_URL}`
 
-数据来自 [vps0.cc](https://vps0.cc/)，下单前请以厂商结账页为准。
+{build_movers_block(restocks, drops, deals, "zh", limit=5, max_per_provider=2)}
+
+---
+
+## 厂商接入与社区
+
+- 欢迎厂商或用户提交公开定价页 / JSON 源（已通过 Issue 接入 TovaHub、Zenyx 等官方目录）：[Submit Provider]({REPO_URL}/issues/new?template=submit-provider.yml)
+- 投递线路或 IP 实测：[Benchmark Report]({REPO_URL}/issues/new?template=benchmark-report.yml) · [Discussions]({REPO_URL}/discussions) · [Telegram 群](https://t.me/+EPmM0bqTmSJkNDk1)
+
+数据同步自 [vps0.cc](https://vps0.cc/)，下单前请以厂商结账页为准。
 """
 
 
@@ -506,13 +565,13 @@ def render_en_readme(
     drops: list[dict],
     deals: list[dict],
 ) -> str:
-    providers = summary.get("providers", 144)
-    plans = summary.get("plans", 8400)
+    providers = summary.get("providers", 542)
+    plans = summary.get("plans", 13600)
     available = summary.get("available", len(top50))
 
     return f"""# Awesome VPS Stock
 
-[中文](./README.md) · [vps0.cc](https://vps0.cc/) · [Deals](https://vps0.cc/deals) · [IP Check](https://vps0.cc/ipcheck) · [Reviews](https://vps0.cc/reviews) · [Atom RSS](./feed.xml)
+**[简体中文](./README_ZH.md)** · [vps0.cc](https://vps0.cc/) · [Providers](https://vps0.cc/providers) · [Deals](https://vps0.cc/deals) · [IP Check](https://vps0.cc/ipcheck) · [Reviews](https://vps0.cc/reviews) · [Atom RSS](./feed.xml)
 
 [![Auto Update]({REPO_URL}/actions/workflows/update-vps-stock.yml/badge.svg)]({REPO_URL}/actions/workflows/update-vps-stock.yml)
 ![Providers](https://img.shields.io/badge/Providers-{providers}-1d4ed8?style=flat-square)
@@ -520,32 +579,45 @@ def render_en_readme(
 ![In Stock](https://img.shields.io/badge/In%20Stock-{available}-15803d?style=flat-square)
 ![Updated](https://img.shields.io/badge/Updated-{urllib.parse.quote(updated_utc.replace('-', '--'))}-475569?style=flat-square)
 
-Twice-daily snapshot of verified `in-stock` VPS plans across **{providers} providers / {plans} plans** ({available} in stock as of `{updated_utc}` UTC), normalized to monthly CNY.
+Twice-daily verified `in-stock` VPS index across **{providers} providers / {plans} plans** (**{available}** in stock as of `{updated_utc}` UTC), normalized to monthly cost — plus a one-line SSH IP purity checker and a free GitHub Actions stock watcher.
 
-For live filtering, price history, and restock alerts use **[vps0.cc](https://vps0.cc/)** directly. This repo keeps daily diffs, JSON snapshots, and a CLI IP check script.
-
----
-
-## Daily Movers
-
-> Full log: [docs/daily-movers.md](./docs/daily-movers.md) · RSS: `{FEED_URL}`
-
-{build_movers_block(restocks, drops, deals, "en", limit=5, max_per_provider=2)}
+For live filtering, price history, and provider reviews, use **[vps0.cc](https://vps0.cc/)**.
 
 ---
 
-## Best-Value In-Stock Plans (<= ¥120/mo)
+## One-Line IP Purity Check
 
-Capped at 2 plans per provider. Full live catalog at [vps0.cc](https://vps0.cc/).
+Run on any Linux / macOS / Windows terminal (pure `curl`, no local script execution required):
 
-{build_table(top50[:10], "en", start_rank=1)}
+```bash
+curl vps0.cc/ip                  # check your current exit IP
+curl vps0.cc/ip/1.1.1.1          # check any IP, domain, or ASN (e.g. AS13335)
+curl "vps0.cc/ip?md=1"           # forum-ready Markdown table (or ?json=1)
+```
 
-<details>
-<summary>Show #11 – #50 (50 plans total · <a href="./docs/top50.md">Full Page</a>)</summary>
+Prefer flags? `bash <(curl -sL vps0.cc/ip.sh) [ip|domain|asn] [--md|--json]` · Web report with 5-region live ping: [vps0.cc/ipcheck](https://vps0.cc/ipcheck).
 
-{build_table(top50[10:50], "en", start_rank=11)}
+```text
+=== VPS0.cc IP Purity Report ===
+IP / Family   : 1.1.1.1 (IPv4)
+Location      : AU · Queensland · Brisbane
+ASN / Org     : AS13335 | Cloudflare, Inc.
+Risk Score    : 12/100 (low)
+Origin / Type : native | hosting
+Blocklists    : Clean (0 hits)
+AI Region     : Claude=true, OpenAI=true
+Full Report   : https://vps0.cc/ipcheck?ip=1.1.1.1
+```
 
-</details>
+---
+
+## Free Stock Watcher (Fork & Run)
+
+No server required — fork this repo and uncomment `schedule` in [`.github/workflows/watch-my-vps.yml`](./.github/workflows/watch-my-vps.yml) to poll `vps0.cc` hourly:
+
+- **Variables**: `WATCH_REGION` (e.g. `JP`), `WATCH_MAX_CNY` (e.g. `35`), `WATCH_ROUTE` (e.g. `CN2 GIA`), `WATCH_QUERY`
+- **Secrets**: `WEBHOOK_URL` (Discord / Feishu / DingTalk / Bark / generic) or `TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID`
+- **Open feeds**: [`data/snapshot.json`](./data/snapshot.json) (12h JSON snapshot) · [`feed.xml`](./feed.xml) (Atom RSS)
 
 ---
 
@@ -567,35 +639,42 @@ Capped at 2 plans per provider. Full live catalog at [vps0.cc](https://vps0.cc/)
 
 ---
 
-## CLI IP Purity Check
+## Top 50 Best-Value In-Stock Plans (<= ¥120/mo)
 
-Run on any Linux server to check IP risk score, native/broadcast status, RBL hits, and AI region availability (web version with 5-node ping: [vps0.cc/ipcheck](https://vps0.cc/ipcheck)):
+Standard IPv4 plans only, capped at 2 plans per provider. Full live catalog & provider reviews at [vps0.cc](https://vps0.cc/).
 
-```bash
-bash <(curl -fsSL {SCRIPT_RAW_URL})
-```
+{build_table(top50[:10], "en", start_rank=1)}
 
-Supports `[ip|domain|asn]`, `--md`, and `--json`.
+<details>
+<summary>Show #11 – #50 (50 plans total · <a href="./docs/top50.md">Full Page</a>)</summary>
 
----
+{build_table(top50[10:50], "en", start_rank=11)}
 
-## Forkable Stock Watcher
-
-Fork this repo, uncomment `schedule` in [`.github/workflows/watch-my-vps.yml`](./.github/workflows/watch-my-vps.yml), set `WATCH_REGION` / `WATCH_MAX_CNY` / `WATCH_QUERY` variables, and add `WEBHOOK_URL` (or `TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID`) secret.
+</details>
 
 ---
 
-## Links
+## Recent Movers
 
-- Data: [`data/snapshot.json`](./data/snapshot.json) · RSS: [`feed.xml`](./feed.xml)
-- [Submit Missing Provider]({REPO_URL}/issues/new?template=submit-provider.yml) · [Benchmark Report]({REPO_URL}/issues/new?template=benchmark-report.yml) · [Discussions]({REPO_URL}/discussions) · [Telegram](https://t.me/+EPmM0bqTmSJkNDk1)
+> Full log: [docs/daily-movers.md](./docs/daily-movers.md) · RSS: `{FEED_URL}`
+
+{build_movers_block(restocks, drops, deals, "en", limit=5, max_per_provider=2)}
+
+---
+
+## Providers & Community
+
+- Hosting providers can submit public pricing pages or JSON feeds via [Submit Provider]({REPO_URL}/issues/new?template=submit-provider.yml) (already integrated via Issues: TovaHub, Zenyx, and {providers}+ providers).
+- Share benchmarks / IP reports: [Benchmark Report]({REPO_URL}/issues/new?template=benchmark-report.yml) · [Discussions]({REPO_URL}/discussions) · [Telegram](https://t.me/+EPmM0bqTmSJkNDk1)
+
+Data synced from [vps0.cc](https://vps0.cc/); always verify final pricing and stock at checkout.
 """
 
 
 def render_subpage(title: str, subtitle: str, live_links: str, items: list[dict], updated_bj: str) -> str:
     return f"""# {title}
 
-[返回首页](../README.md) · [vps0.cc](https://vps0.cc/) · {live_links}
+[中文总榜](../README_ZH.md) · [English](../README.md) · [vps0.cc](https://vps0.cc/) · {live_links}
 
 > 更新：`{updated_bj}`（UTC+8）｜ 收录 `{len(items)}` 款
 
@@ -609,7 +688,7 @@ def render_movers_page(restocks: list[dict], drops: list[dict], deals: list[dict
     parts = [
         "# 今日库存与价格异动",
         "",
-        "[返回首页](../README.md) · [捡漏区](https://vps0.cc/deals) · [Atom RSS](../feed.xml)",
+        "[中文总榜](../README_ZH.md) · [English](../README.md) · [捡漏区](https://vps0.cc/deals) · [Atom RSS](../feed.xml)",
         "",
         f"> 更新：`{updated_bj}`（UTC+8）",
         "",
@@ -641,7 +720,7 @@ def render_regions_page(regions_map: dict[str, list[dict]], updated_bj: str) -> 
     body = "\n".join(sections)
     return f"""# 热门地区有货 VPS 精选（JP / HK / US / SG）
 
-[返回首页](../README.md) · [vps0.cc](https://vps0.cc/) · [捡漏区](https://vps0.cc/deals)
+[中文总榜](../README_ZH.md) · [English](../README.md) · [vps0.cc](https://vps0.cc/) · [捡漏区](https://vps0.cc/deals)
 
 > 更新：`{updated_bj}`（UTC+8）
 
@@ -767,7 +846,7 @@ def main() -> int:
     for idx, url in enumerate(primary_urls):
         if idx > 0:
             time.sleep(REQUEST_GAP_SECONDS)
-        data = fetch_json(url, required=True)
+        data = fetch_json(url, required=False)
         if data:
             summary = data.get("summary") or summary
             candidates.extend(data.get("items") or [])
@@ -858,11 +937,11 @@ def main() -> int:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
 
     (ROOT / "README.md").write_text(
-        render_zh_readme(summary, updated_bj, top50, cn_opt, budget, restocks, drops, deals),
+        render_en_readme(summary, updated_utc, top50, native_ip, restocks, drops, deals),
         encoding="utf-8",
     )
-    (ROOT / "README_EN.md").write_text(
-        render_en_readme(summary, updated_utc, top50, native_ip, restocks, drops, deals),
+    (ROOT / "README_ZH.md").write_text(
+        render_zh_readme(summary, updated_bj, top50, cn_opt, budget, restocks, drops, deals),
         encoding="utf-8",
     )
     (DOCS_DIR / "top50.md").write_text(
