@@ -2,7 +2,7 @@
 
 [中文总榜](../README_ZH.md) · [English](../README.md) · [捡漏区](https://vps0.cc/deals) · [Atom RSS](../feed.xml)
 
-> 更新：`2026-12-22 05:49`（UTC+8）
+> 更新：`2026-12-22 15:55`（UTC+8）
 
 ## 新补货 & 降价机型
 
