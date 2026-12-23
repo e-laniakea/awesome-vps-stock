@@ -6,9 +6,9 @@
 ![Providers](https://img.shields.io/badge/Providers-542-1d4ed8?style=flat-square)
 ![Plans](https://img.shields.io/badge/Plans-13688-0f766e?style=flat-square)
 ![In Stock](https://img.shields.io/badge/In%20Stock-10787-15803d?style=flat-square)
-![Updated](https://img.shields.io/badge/Updated-2026--12--22%2020%3A00-475569?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--23%2007%3A48-475569?style=flat-square)
 
-Twice-daily verified `in-stock` VPS index across **542 providers / 13688 plans** (**10787** in stock as of `2026-12-22 20:00` UTC), normalized to monthly cost — plus a one-line SSH IP purity checker and a free GitHub Actions stock watcher.
+Twice-daily verified `in-stock` VPS index across **542 providers / 13688 plans** (**10787** in stock as of `2026-12-23 07:48` UTC), normalized to monthly cost — plus a one-line SSH IP purity checker and a free GitHub Actions stock watcher.
 
 For live filtering, price history, and provider reviews, use **[vps0.cc](https://vps0.cc/)**.
 
