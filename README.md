@@ -3,12 +3,12 @@
 **[简体中文](./README_ZH.md)** · [vps0.cc](https://vps0.cc/) · [Providers](https://vps0.cc/providers) · [Deals](https://vps0.cc/deals) · [IP Check](https://vps0.cc/ipcheck) · [Reviews](https://vps0.cc/reviews) · [Atom RSS](./feed.xml)
 
 [![Auto Update](https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml/badge.svg)](https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml)
-![Providers](https://img.shields.io/badge/Providers-542-1d4ed8?style=flat-square)
-![Plans](https://img.shields.io/badge/Plans-13688-0f766e?style=flat-square)
-![In Stock](https://img.shields.io/badge/In%20Stock-10787-15803d?style=flat-square)
-![Updated](https://img.shields.io/badge/Updated-2026--12--25%2008%3A03-475569?style=flat-square)
+![Providers](https://img.shields.io/badge/Providers-543-1d4ed8?style=flat-square)
+![Plans](https://img.shields.io/badge/Plans-15052-0f766e?style=flat-square)
+![In Stock](https://img.shields.io/badge/In%20Stock-12230-15803d?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--25%2019%3A26-475569?style=flat-square)
 
-Twice-daily verified `in-stock` VPS index across **542 providers / 13688 plans** (**10787** in stock as of `2026-12-25 08:03` UTC), normalized to monthly cost — plus a one-line SSH IP purity checker and a free GitHub Actions stock watcher.
+Twice-daily verified `in-stock` VPS index across **543 providers / 15052 plans** (**12230** in stock as of `2026-12-25 19:26` UTC), normalized to monthly cost — plus a one-line SSH IP purity checker and a free GitHub Actions stock watcher.
 
 For live filtering, price history, and provider reviews, use **[vps0.cc](https://vps0.cc/)**.
 
@@ -66,15 +66,15 @@ No server required — fork this repo and uncomment `schedule` in [`.github/work
 | # | Provider / Plan | Region | Specs | Network / IP | Monthly |
 | :---: | :--- | :--- | :--- | :--- | ---: |
 | 1 | [MHYIDC](https://vps0.cc/providers/mhyidc) · [TW-HKG - 512M](https://vps0.cc/#overview?plan=store-mhyidc-14t7xvz) | HK | 1C 0.5G 10G | Native IP | **¥12.99**/mo |
-| 2 | [Lamhosting](https://vps0.cc/providers/lamhosting) · [HiNet-A](https://vps0.cc/#overview?plan=lamhosting-hinet-a) | TW | 1C 1G 20G · 1T 1-way | HiNet · Dynamic IP | **¥15.99**/mo |
-| 3 | [MikuNetwork](https://vps0.cc/providers/mikunetwork) · [HKG Pro Special](https://vps0.cc/#overview?plan=expwh-mikunetwork-sku-42) | HK | 1C 0.5G 5G · 1Gbps | NAT · Native IP | **¥17**/mo (HK$60/qtr) |
-| 4 | [MikuNetwork](https://vps0.cc/providers/mikunetwork) · [TWN Lite Small](https://vps0.cc/#overview?plan=expwh-mikunetwork-sku-118) | TW | 1G 10G · 1Gbps | NAT · Native IP | **¥21.07**/mo (HK$24.8/mo) |
-| 5 | [丽萨主机](https://vps0.cc/providers/lisahost) · [美国9929精品网 - 美国原生ip](https://vps0.cc/#overview?plan=lisahost-66) | US | 1C 1G 10G · 400GB | AS9929 · Native IP | **¥24.92**/mo (¥299/yr) |
-| 6 | [MHYIDC](https://vps0.cc/providers/mhyidc) · [TW-HKG - 1024M](https://vps0.cc/#overview?plan=store-mhyidc-vtmmox) | HK | 2C 1G 20G | Native IP | **¥25.99**/mo |
-| 7 | [Lamhosting](https://vps0.cc/providers/lamhosting) · [HiNet-B](https://vps0.cc/#overview?plan=lamhosting-hinet-b) | TW | 2C 2G 20G · 2T 1-way | HiNet · Dynamic IP | **¥29.99**/mo |
-| 8 | [丽萨主机](https://vps0.cc/providers/lisahost) · [美国4837三网大陆回程优化 - 双ISP家宽住宅美国原生…](https://vps0.cc/#overview?plan=lisahost-52) | US | 1C 1G 10G · 600GB | AS4837 · CN Opt | **¥33.25**/mo (¥399/yr) |
-| 9 | [丽萨主机](https://vps0.cc/providers/lisahost) · [【特价年付】美国芝加哥双isp家宽住宅原生VPS - 特价…](https://vps0.cc/#overview?plan=lisahost-176) | US | 1C 1G 10G · 600GB | Residential · Dual-ISP | **¥33.25**/mo (¥399/yr) |
-| 10 | [丽萨主机](https://vps0.cc/providers/lisahost) · [美国纽约双isp家宽住宅原生VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-155) | US | 1C 1G 10G · 600GB | Residential · Dual-ISP | **¥33.25**/mo (¥399/yr) |
+| 2 | [MikuNetwork](https://vps0.cc/providers/mikunetwork) · [TWN Lite Small](https://vps0.cc/#overview?plan=expwh-mikunetwork-sku-118) | TW | 1G 10G · 1Gbps | NAT · Native IP | **¥21.07**/mo (HK$24.8/mo) |
+| 3 | [丽萨主机](https://vps0.cc/providers/lisahost) · [美国9929精品网 - 美国原生ip](https://vps0.cc/#overview?plan=lisahost-66) | US | 1C 1G 10G · 400GB | AS9929 · Native IP | **¥24.92**/mo (¥299/yr) |
+| 4 | [MHYIDC](https://vps0.cc/providers/mhyidc) · [TW-HKG - 1024M](https://vps0.cc/#overview?plan=store-mhyidc-vtmmox) | HK | 2C 1G 20G | Native IP | **¥25.99**/mo |
+| 5 | [Lamhosting](https://vps0.cc/providers/lamhosting) · [HiNet-B](https://vps0.cc/#overview?plan=lamhosting-hinet-b) | TW | 2C 2G 20G · 2T 1-way | HiNet · Dynamic IP | **¥29.99**/mo |
+| 6 | [丽萨主机](https://vps0.cc/providers/lisahost) · [美国4837三网大陆回程优化 - 双ISP家宽住宅美国原生…](https://vps0.cc/#overview?plan=lisahost-52) | US | 1C 1G 10G · 600GB | AS4837 · CN Opt | **¥33.25**/mo (¥399/yr) |
+| 7 | [丽萨主机](https://vps0.cc/providers/lisahost) · [【特价年付】美国芝加哥双isp家宽住宅原生VPS - 特价…](https://vps0.cc/#overview?plan=lisahost-176) | US | 1C 1G 10G · 600GB | Residential · Dual-ISP | **¥33.25**/mo (¥399/yr) |
+| 8 | [丽萨主机](https://vps0.cc/providers/lisahost) · [美国纽约双isp家宽住宅原生VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-155) | US | 1C 1G 10G · 600GB | Residential · Dual-ISP | **¥33.25**/mo (¥399/yr) |
+| 9 | [丽萨主机](https://vps0.cc/providers/lisahost) · [美国芝加哥双isp家宽住宅原生VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-161) | US | 1C 1G 10G · 600GB | Residential · Dual-ISP | **¥33.25**/mo (¥399/yr) |
+| 10 | [丽萨主机](https://vps0.cc/providers/lisahost) · [【特价年付】美国纽约双isp家宽住宅原生VPS - 特价年…](https://vps0.cc/#overview?plan=lisahost-170) | US | 1C 1G 10G · 600GB | Residential · Dual-ISP | **¥33.25**/mo (¥399/yr) |
 
 </details>
 
@@ -87,43 +87,43 @@ Standard IPv4 plans only, capped at 2 plans per provider. Full live catalog & pr
 | # | Provider / Plan | Region | Specs | Network / IP | Monthly |
 | :---: | :--- | :--- | :--- | :--- | ---: |
 | 1 | [Servitro](https://vps0.cc/providers/servitro) · [$1 Server](https://vps0.cc/#overview?plan=expwh-servitro-sku-53) | DE | 1C 1G 10G · 1 TB | — | **¥6.65**/mo ($12/yr) |
-| 2 | [梦云互联](https://vps0.cc/providers/mengyun) · [新用户年费特惠【2-2】](https://vps0.cc/#overview?plan=mengyun-1cb74j7) | Global | 2C 2G 40G · Unl. | — | **¥8.25**/mo (from ¥99/yr) |
-| 3 | [TNAHosting](https://vps0.cc/providers/tnahosting) · [SSD KVM 1GB](https://vps0.cc/#overview?plan=sheet-tnahosting-ssd-kvm-1gb-2-1-30-yr) | Global | 2C 1G 30G · 15 TB | — | **¥8.87**/mo ($16/yr) |
-| 4 | [ITLDC](https://vps0.cc/providers/itldc) · [SOF HD VDS 100G](https://vps0.cc/#overview?plan=sheet-itldc-sof-hd-vds-100g-eu2-sof-1-0-5-100-mo) | BG · Sofia | 1C 0.5G 100G | 400ms | **¥9.66**/mo (€1.33/mo) |
-| 5 | [SoftShellWeb](https://vps0.cc/providers/softshellweb) · [LXC - One](https://vps0.cc/#overview?plan=store-softshellweb-jfebw5) | US | 1C 1G 20G · 1500 GB | Ded. IP | **¥9.95**/mo (from $17.95/yr) |
-| 6 | [UpNet](https://vps0.cc/providers/upnet) · [VIETNAM SSD 1](https://vps0.cc/#overview?plan=sheet-upnet-vietnam-ssd-1-1-1-20-mo) | VN | 1C 1G 20G · 2 TB | — | **¥13.31**/mo ($2/mo) |
-| 7 | [稳爱云](https://vps0.cc/providers/wenaiyun) · [美国4837 [限时购]](https://vps0.cc/#overview?plan=wenaiyun-1m54l2t) | US | 1C 1G 20G · 200G | AS4837 | **¥13.33**/mo (from ¥160/yr) |
-| 8 | [SoftShellWeb](https://vps0.cc/providers/softshellweb) · [LXC - Two](https://vps0.cc/#overview?plan=store-softshellweb-h3kg9r) | US | 2C 2G 30G · 2500 GB | Ded. IP | **¥13.84**/mo (from $24.95/yr) |
-| 9 | [CloudCone](https://vps0.cc/providers/cloudcone) · [SSD VPS 1](https://vps0.cc/#overview?plan=cloudcone-ssd-vps-1) | US | 2C 1G 30G · 4 TB | — | **¥14.42**/mo (from $26/yr) |
-| 10 | [Webdock](https://vps0.cc/providers/webdock) · [VPS Essential](https://vps0.cc/#overview?plan=webdock-vps-xeon-essential-2025-dk) | DK | 1C 2G 15G · 1 TB | — | **¥15.62**/mo (€2.15/mo) |
+| 2 | [TNAHosting](https://vps0.cc/providers/tnahosting) · [SSD KVM 1GB](https://vps0.cc/#overview?plan=sheet-tnahosting-ssd-kvm-1gb-2-1-30-yr) | Global | 2C 1G 30G · 15 TB | — | **¥8.87**/mo ($16/yr) |
+| 3 | [ITLDC](https://vps0.cc/providers/itldc) · [SOF HD VDS 100G](https://vps0.cc/#overview?plan=sheet-itldc-sof-hd-vds-100g-eu2-sof-1-0-5-100-mo) | BG · Sofia | 1C 0.5G 100G | 400ms | **¥9.66**/mo (€1.33/mo) |
+| 4 | [SoftShellWeb](https://vps0.cc/providers/softshellweb) · [LXC - One](https://vps0.cc/#overview?plan=store-softshellweb-jfebw5) | US | 1C 1G 20G · 1500 GB | Ded. IP | **¥9.95**/mo (from $17.95/yr) |
+| 5 | [Adapt Cloud](https://vps0.cc/providers/adaptcloud) · [VPS A1 · EPYC (20% vCPU)](https://vps0.cc/#overview?plan=adaptcloud-vps-loc3-epyc-20-a1) | PL | 1C 1G 20G · 2 TB/mo | — | **¥10.05**/mo ($1.51/mo) |
+| 6 | [Adapt Cloud](https://vps0.cc/providers/adaptcloud) · [VPS A1 · EPYC (20% vCPU)](https://vps0.cc/#overview?plan=adaptcloud-vps-loc4-epyc-20-a1) | DE | 1C 1G 20G · 2 TB/mo | NTT | **¥10.98**/mo ($1.65/mo) |
+| 7 | [UpNet](https://vps0.cc/providers/upnet) · [VIETNAM SSD 1](https://vps0.cc/#overview?plan=sheet-upnet-vietnam-ssd-1-1-1-20-mo) | VN | 1C 1G 20G · 2 TB | — | **¥13.31**/mo ($2/mo) |
+| 8 | [稳爱云](https://vps0.cc/providers/wenaiyun) · [美国4837 [限时购]](https://vps0.cc/#overview?plan=wenaiyun-1m54l2t) | US | 1C 1G 20G · 200G | AS4837 | **¥13.33**/mo (from ¥160/yr) |
+| 9 | [SoftShellWeb](https://vps0.cc/providers/softshellweb) · [LXC - Two](https://vps0.cc/#overview?plan=store-softshellweb-h3kg9r) | US | 2C 2G 30G · 2500 GB | Ded. IP | **¥13.84**/mo (from $24.95/yr) |
+| 10 | [CloudCone](https://vps0.cc/providers/cloudcone) · [SSD VPS 1](https://vps0.cc/#overview?plan=cloudcone-ssd-vps-1) | US | 2C 1G 30G · 4 TB | — | **¥14.42**/mo (from $26/yr) |
 
 <details>
 <summary>Show #11 – #50 (50 plans total · <a href="./docs/top50.md">Full Page</a>)</summary>
 
 | # | Provider / Plan | Region | Specs | Network / IP | Monthly |
 | :---: | :--- | :--- | :--- | :--- | ---: |
-| 11 | [Chunkserve](https://vps0.cc/providers/chunkserve) · [Xeon Standard 2](https://vps0.cc/#overview?plan=expwh-chunkserve-sku-13) | NL | 2C 2G 25G · 5TB | — | **¥18.09**/mo (from €2.49/mo) |
-| 12 | [KhanWebHost](https://vps0.cc/providers/khanwebhost) · [CA-V4 xmas](https://vps0.cc/#overview?plan=store-khanwebhost-17hvkpl) | CA | 4G 50G · 2 TB | — | **¥19.96**/mo (from $3/mo) |
-| 13 | [Infomaniak](https://vps0.cc/providers/infomaniak) · [VPS Lite · 1 vCPU / 2 GB / 20…](https://vps0.cc/#overview?plan=infomaniak-lite-1cpu-2gb-20gb) | CH | 1C 2G 20G · 500 Mbit/s | — | **¥21.41**/mo (CHF 32.4/yr) |
-| 14 | [FreakHosting](https://vps0.cc/providers/freakhosting) · [BVPS-2](https://vps0.cc/#overview?plan=sheet-freakhosting-bvps-2-frankfurt-2-2-50-mo) | DE · Frankfurt | 2C 2G 50G · 10Gbps | — | **¥21.72**/mo (€2.99/mo) |
+| 11 | [Webdock](https://vps0.cc/providers/webdock) · [VPS Essential](https://vps0.cc/#overview?plan=webdock-vps-xeon-essential-2025-dk) | DK | 1C 2G 15G · 1 TB | — | **¥15.62**/mo (€2.15/mo) |
+| 12 | [梦云互联](https://vps0.cc/providers/mengyun) · [年费特惠【4-4】](https://vps0.cc/#overview?plan=mengyun-1jr5qlo) | Global | 4C 4G 50G · Unl. | — | **¥16.58**/mo (from ¥199/yr) |
+| 13 | [Chunkserve](https://vps0.cc/providers/chunkserve) · [Xeon Standard 2](https://vps0.cc/#overview?plan=expwh-chunkserve-sku-13) | NL | 2C 2G 25G · 5TB | — | **¥18.09**/mo (from €2.49/mo) |
+| 14 | [KhanWebHost](https://vps0.cc/providers/khanwebhost) · [CA-V4 xmas](https://vps0.cc/#overview?plan=store-khanwebhost-17hvkpl) | CA | 4G 50G · 2 TB | — | **¥19.96**/mo (from $3/mo) |
 | 15 | [Cherry Servers](https://vps0.cc/providers/cherryservers) · [Cloud VPS 1 (Gen 2)](https://vps0.cc/#overview?plan=social-cherryservers-899-1) | LT | 1C 1G 20G · 1TB | — | **¥21.79**/mo (from €3/mo) |
-| 16 | [HOSTAFRICA](https://vps0.cc/providers/hostafrica) · [Linux Cloud C1](https://vps0.cc/#overview?plan=hostafrica-south-africa-c1) | ZA | 1C 1G 20G · Unl. | — | **¥24.89**/mo (R65/mo) |
-| 17 | [HostDZire](https://vps0.cc/providers/hostdzire) · [IN Cloud VPS #1](https://vps0.cc/#overview?plan=sheet-hostdzire-in-cloud-vps-1-in-cloud-1-2-25-mo) | IN · Mumbai | 1C 2G 25G · 1TB | — | **¥25.09**/mo (₹349/mo) |
-| 18 | [KAGOYA CLOUD VPS](https://vps0.cc/providers/kagoya) · [NVMe 2GB](https://vps0.cc/#overview?plan=kagoya-nvme-2gb) | JP | 2C 2G 200G | — | **¥29.8**/mo (JP¥8580/yr) |
-| 19 | [烟火云](https://vps0.cc/providers/yanhuoidc) · [德国9929云 \| 2核-2G-1024M](https://vps0.cc/#overview?plan=yanhuoidc-1moeseo) | DE | 2C 2G 60G · 500G | AS9929 · 428ms | **¥30**/mo |
-| 20 | [稳爱云](https://vps0.cc/providers/wenaiyun) · [香港CN2 GIA 弹性 [大宽带] 2区](https://vps0.cc/#overview?plan=wenaiyun-dwozge) | HK | 1C 1G 20G · 10-20M | CN2 GIA · CN2 | **¥30**/mo |
-| 21 | [Vultr](https://vps0.cc/providers/vultr) · [vc2-1c-1gb](https://vps0.cc/#overview?plan=vultr-mex-vc2-1c-1gb) | MX · Mexico City | 1C 1G 25G · 1024 GB | — | **¥33.27**/mo ($5/mo) |
-| 22 | [不二云](https://vps0.cc/providers/cb2) · [ECS·日本精品.大带宽](https://vps0.cc/#overview?plan=cb2-1r5np74) | JP | 1C 1G 500G · 500G | — | **¥35**/mo |
-| 23 | [烟火云](https://vps0.cc/providers/yanhuoidc) · [日本轻量云 \| 2核-2G-10M](https://vps0.cc/#overview?plan=yanhuoidc-at7ytw) | JP | 2C 2G 40G · 10M | 118ms | **¥24**/mo |
-| 24 | [BackWaves](https://vps0.cc/providers/backwaves) · [TKY \| BGP \| IIJ 01](https://vps0.cc/#overview?plan=expwh-backwaves-sku-7) | JP | 2C 2G 15G · 1000 Mbps | IIJ · BGP · 71ms | **¥33.91**/mo (from HK$39.9/mo) |
-| 25 | [Innova Communicat…](https://vps0.cc/providers/innovacommunications) · [1GB-1C](https://vps0.cc/#overview?plan=store-innovacommunications-66ok0r) | Global | 1C 1G 10G · 150mbps | — | **¥8.7**/mo (£1/mo) |
+| 16 | [宝乐云](https://vps0.cc/providers/baoleyun) · [新加坡金牌云—2核2G](https://vps0.cc/#overview?plan=baoleyun-18di56u) | SG | 2C 2G | — | **¥22**/mo |
+| 17 | [CloudCone](https://vps0.cc/providers/cloudcone) · [SSD VPS 2](https://vps0.cc/#overview?plan=cloudcone-ssd-vps-2) | US | 4C 2G 60G · 7 TB | — | **¥24.4**/mo (from $44/yr) |
+| 18 | [HOSTAFRICA](https://vps0.cc/providers/hostafrica) · [Linux Cloud C1](https://vps0.cc/#overview?plan=hostafrica-south-africa-c1) | ZA | 1C 1G 20G · Unl. | — | **¥24.89**/mo (R65/mo) |
+| 19 | [慈云数据](https://vps0.cc/providers/zovps) · [美国9929普防专线](https://vps0.cc/#overview?plan=zovps-zac9j1) | US | 1C 1G 50G · Unl. | AS9929 | **¥25**/mo |
+| 20 | [KAGOYA CLOUD VPS](https://vps0.cc/providers/kagoya) · [NVMe 2GB](https://vps0.cc/#overview?plan=kagoya-nvme-2gb) | JP | 2C 2G 200G | — | **¥29.8**/mo (JP¥8580/yr) |
+| 21 | [烟火云](https://vps0.cc/providers/yanhuoidc) · [德国9929云 \| 2核-2G-1024M](https://vps0.cc/#overview?plan=yanhuoidc-1moeseo) | DE | 2C 2G 60G · 500G | AS9929 · 428ms | **¥30**/mo |
+| 22 | [轻云互联](https://vps0.cc/providers/qingyunl) · [QiSuper-建站型(香港)](https://vps0.cc/#overview?plan=qingyunl-sku-195) | HK | 2C 1G 60G · Unl. | CN2 GIA · CN2 | **¥30**/mo |
+| 23 | [Vultr](https://vps0.cc/providers/vultr) · [vc2-1c-1gb](https://vps0.cc/#overview?plan=vultr-mex-vc2-1c-1gb) | MX · Mexico City | 1C 1G 25G · 1024 GB | — | **¥33.27**/mo ($5/mo) |
+| 24 | [稳爱云](https://vps0.cc/providers/wenaiyun) · [韩国.首尔.LCS](https://vps0.cc/#overview?plan=wenaiyun-i5i2v9) | KR | 1C 1G 40G · 4096GB | — | **¥34**/mo |
+| 25 | [不二云](https://vps0.cc/providers/cb2) · [ECS·日本精品.大带宽](https://vps0.cc/#overview?plan=cb2-1r5np74) | JP | 1C 1G 500G · 500G | — | **¥35**/mo |
 | 26 | [UQIDC](https://vps0.cc/providers/uqidc) · [Platinum 8259CL](https://vps0.cc/#overview?plan=uqidc-1y45evk) | Global | 1C 1G 20G | — | **¥9**/mo |
-| 27 | [UQIDC](https://vps0.cc/providers/uqidc) · [洛杉矶DC1-1G](https://vps0.cc/#overview?plan=uqidc-17xszd2) | US | 1C 1G 10G · 1TB | — | **¥10.42**/mo (from ¥125/yr) |
-| 28 | [Hostodo](https://vps0.cc/providers/hostodo) · [EPYC-1G1C16GN](https://vps0.cc/#overview?plan=sheet-hostodo-epyc-1g1c16gn-1-1-20-yr) | Global | 1C 1G 20G · 3072GB | — | **¥11.09**/mo ($20/yr) |
-| 29 | [DediOne](https://vps0.cc/providers/dedione) · [20250927-KC-Special-20.99](https://vps0.cc/#overview?plan=store-dedione-1t0dfig) | US | 2G 40G · 4TB | — | **¥11.64**/mo ($20.99/yr) |
-| 30 | [HostEONS](https://vps0.cc/providers/hosteons) · [Gigabit KVM VPS 1](https://vps0.cc/#overview?plan=expwh-hosteons-sku-77) | Global | 1C 1G 10G · 1 TB | — | **¥11.65**/mo (from $21/yr) |
-| 31 | [HostFactor](https://vps0.cc/providers/hostfactor) · [NVMe SSD 10 GB](https://vps0.cc/#overview?plan=sheet-hostfactor-nvme-ssd-10-gb-1-1-10-mo) | Global | 1C 1G 10G · 1 TB | — | **¥12.06**/mo (€1.66/mo) |
-| 32 | [OrangeVPS](https://vps0.cc/providers/orangevps) · [BF26-1](https://vps0.cc/#overview?plan=store-orangevps-klvsk3) | Global | 1C 2G 20G · 1 TB | — | **¥12.11**/mo (from $1.82/mo) |
+| 27 | [Innova Communicat…](https://vps0.cc/providers/innovacommunications) · [1GB-1C](https://vps0.cc/#overview?plan=store-innovacommunications-66ok0r) | Global | 1C 1G 10G · 150mbps | — | **¥9.57**/mo (£1.1/mo) |
+| 28 | [UQIDC](https://vps0.cc/providers/uqidc) · [洛杉矶DC1-1G](https://vps0.cc/#overview?plan=uqidc-17xszd2) | US | 1C 1G 10G · 1TB | — | **¥10.42**/mo (from ¥125/yr) |
+| 29 | [Hostodo](https://vps0.cc/providers/hostodo) · [EPYC-1G1C16GN](https://vps0.cc/#overview?plan=sheet-hostodo-epyc-1g1c16gn-1-1-20-yr) | Global | 1C 1G 20G · 3072GB | — | **¥11.09**/mo ($20/yr) |
+| 30 | [DediOne](https://vps0.cc/providers/dedione) · [20250927-KC-Special-20.99](https://vps0.cc/#overview?plan=store-dedione-1t0dfig) | US | 2G 40G · 4TB | — | **¥11.64**/mo ($20.99/yr) |
+| 31 | [HostEONS](https://vps0.cc/providers/hosteons) · [Gigabit KVM VPS 1](https://vps0.cc/#overview?plan=expwh-hosteons-sku-77) | Global | 1C 1G 10G · 1 TB | — | **¥11.65**/mo (from $21/yr) |
+| 32 | [HostFactor](https://vps0.cc/providers/hostfactor) · [NVMe SSD 10 GB](https://vps0.cc/#overview?plan=sheet-hostfactor-nvme-ssd-10-gb-1-1-10-mo) | Global | 1C 1G 10G · 1 TB | — | **¥12.06**/mo (€1.66/mo) |
 | 33 | [Caliber Node](https://vps0.cc/providers/calibernode) · [VPS 1](https://vps0.cc/#overview?plan=sheet-calibernode-vps-1-1-1-10-qtr) | Global | 1C 1G 10G · 1 TB | — | **¥12.64**/mo ($5.7/qtr) |
 | 34 | [MHYIDC](https://vps0.cc/providers/mhyidc) · [TW-HKG - 512M](https://vps0.cc/#overview?plan=store-mhyidc-14t7xvz) | HK | 1C 0.5G 10G | Native IP | **¥12.99**/mo |
 | 35 | [Lamhosting](https://vps0.cc/providers/lamhosting) · [HKLR-Zero](https://vps0.cc/#overview?plan=store-lamhosting-pqq8tv) | HK | 1C 0.5G 10G · 512G 1-way | — | **¥12.99**/mo |
@@ -131,17 +131,17 @@ Standard IPv4 plans only, capped at 2 plans per provider. Full live catalog & pr
 | 37 | [HostEONS](https://vps0.cc/providers/hosteons) · [RYZEN 512 MB](https://vps0.cc/#overview?plan=expwh-hosteons-sku-119) | US | 1C 0.5G 10G · 500 GB | — | **¥13.31**/mo (from $24/yr) |
 | 38 | [DediOne](https://vps0.cc/providers/dedione) · [20260520-LAX.VPS.CN.2C2G40G-S…](https://vps0.cc/#overview?plan=store-dedione-1g705go) | US | 2G 40G · 200Mbps | 258ms | **¥14.41**/mo ($25.99/yr) |
 | 39 | [Lycheen](https://vps0.cc/providers/lycheen) · [US-SLC Lite V1 Tall](https://vps0.cc/#overview?plan=expwh-lycheen-sku-45) | US | 1C 1G 10G · 1 Gbps | BGP · 309ms | **¥14.8**/mo |
-| 40 | [NoSLA Cloud](https://vps0.cc/providers/noslacloud) · [洛杉矶-26冬-小杯](https://vps0.cc/#overview?plan=noslacloud-x267c7) | US | 1C 0.75G 7G · 300 GB | — | **¥14.92**/mo (¥179/yr) |
-| 41 | [RackNerd](https://vps0.cc/providers/racknerd) · [KVM · 512 MB RAM](https://vps0.cc/#overview?plan=racknerd-kvm-512mb) | Global | 1C 0.5G 30G · 500 GB | — | **¥14.97**/mo ($26.99/yr) |
-| 42 | [Bumboohost](https://vps0.cc/providers/bumboohost) · [BUMBOO#1-1](https://vps0.cc/#overview?plan=store-bumboohost-vqpogp) | Global | 1C 1G 20G · 200Mbps | — | **¥15.45**/mo (VND 60000/mo) |
-| 43 | [彩豆云](https://vps0.cc/providers/caidouyun) · [洛杉矶小弹性](https://vps0.cc/#overview?plan=caidouyun-18yzkex) | US | 1C 1G 60G · 100-200Mbps | — | **¥16**/mo |
-| 44 | [彩豆云](https://vps0.cc/providers/caidouyun) · [洛杉矶2H2G](https://vps0.cc/#overview?plan=caidouyun-1qvfred) | US | 2C 2G 60G · 100Mbps | — | **¥20**/mo |
-| 45 | [KAGOYA CLOUD VPS](https://vps0.cc/providers/kagoya) · [NVMe 1GB](https://vps0.cc/#overview?plan=kagoya-nvme-1gb) | JP | 1C 1G 100G | — | **¥21.09**/mo (JP¥6072/yr) |
-| 46 | [轻云互联](https://vps0.cc/providers/qingyunl) · [美国·晓](https://vps0.cc/#overview?plan=qingyunl-sku-209) | US | 0.5G 40G · Unl. | CN2 GIA · CN2 | **¥22**/mo |
-| 47 | [LunaNode](https://vps0.cc/providers/lunanode) · [m.1s](https://vps0.cc/#overview?plan=sheet-lunanode-m-1s-toronto-1-1-15-mo) | CA · Toronto | 1C 1G 15G · 1000 GB | 334ms | **¥23.29**/mo ($3.5/mo) |
-| 48 | [CloudCone](https://vps0.cc/providers/cloudcone) · [SSD VPS 2](https://vps0.cc/#overview?plan=cloudcone-ssd-vps-2) | US | 4C 2G 60G · 7 TB | — | **¥24.4**/mo (from $44/yr) |
-| 49 | [Servitro](https://vps0.cc/providers/servitro) · [Virtual-1](https://vps0.cc/#overview?plan=expwh-servitro-sku-1) | DE | 1C 4G 25G · 1 TB | — | **¥24.4**/mo ($44/yr) |
-| 50 | [丽萨主机](https://vps0.cc/providers/lisahost) · [美国9929精品网 - 美国原生ip](https://vps0.cc/#overview?plan=lisahost-66) | US | 1C 1G 10G · 400GB | AS9929 · Native IP | **¥24.92**/mo (¥299/yr) |
+| 40 | [烟火云](https://vps0.cc/providers/yanhuoidc) · [美国轻量云 \| 2核-2G-20M](https://vps0.cc/#overview?plan=yanhuoidc-1s23a0i) | US | 2C 2G 40G · 20M | 239ms | **¥16**/mo |
+| 41 | [彩豆云](https://vps0.cc/providers/caidouyun) · [洛杉矶小弹性](https://vps0.cc/#overview?plan=caidouyun-18yzkex) | US | 1C 1G 60G · 100-200Mbps | — | **¥16**/mo |
+| 42 | [LunaNode](https://vps0.cc/providers/lunanode) · [m.1s](https://vps0.cc/#overview?plan=sheet-lunanode-m-1s-toronto-1-1-15-mo) | CA · Toronto | 1C 1G 15G · 1000 GB | 334ms | **¥23.29**/mo ($3.5/mo) |
+| 43 | [丽萨主机](https://vps0.cc/providers/lisahost) · [美国9929精品网 - 美国原生ip](https://vps0.cc/#overview?plan=lisahost-66) | US | 1C 1G 10G · 400GB | AS9929 · Native IP | **¥24.92**/mo (¥299/yr) |
+| 44 | [轻云互联](https://vps0.cc/providers/qingyunl) · [QiMini-轻量级(香港)](https://vps0.cc/#overview?plan=qingyunl-sku-194) | HK | 1C 0.5G 40G · Unl. | CN2 GIA · CN2 | **¥25**/mo |
+| 45 | [AkileCloud](https://vps0.cc/providers/akilecloud) · [JPHyper-Mini](https://vps0.cc/#overview?plan=akile-plan-944) | JP | 2C 2G 10G · 2500GB/mo | GSL · PCCW | **¥25.99**/mo |
+| 46 | [丽萨主机](https://vps0.cc/providers/lisahost) · [美国4837三网大陆回程优化 - 双ISP家宽住宅美国原生…](https://vps0.cc/#overview?plan=lisahost-52) | US | 1C 1G 10G · 600GB | AS4837 · CN Opt | **¥33.25**/mo (¥399/yr) |
+| 47 | [彩豆云](https://vps0.cc/providers/caidouyun) · [香港CN2 GIA 弹性 [大宽带]](https://vps0.cc/#overview?plan=caidouyun-y9x9gx) | HK | 1C 1G 20G · 10-20M | CN2 GIA · CN2 | **¥30**/mo |
+| 48 | [Lycheen](https://vps0.cc/providers/lycheen) · [HK v1 Lite Micro](https://vps0.cc/#overview?plan=expwh-lycheen-sku-70) | HK | 1G 5G · 1 Gbps | BGP · 238ms | **¥14.8**/mo |
+| 49 | [速科云](https://vps0.cc/providers/sukeyun) · [内蒙铂金高性能8核8G A型](https://vps0.cc/#overview?plan=sukeyun-12eo6zo) | CN | 8C 8G 40G | — | **¥39**/mo |
+| 50 | [Akamai Cloud](https://vps0.cc/providers/linode) · [Nanode 1GB](https://vps0.cc/#overview?plan=linode-id-cgk-g6-nanode-1) | ID · Jakarta | 1C 1G 25G · 1000 GB | — | **¥39.93**/mo ($6/mo) |
 
 </details>
 
@@ -151,17 +151,14 @@ Standard IPv4 plans only, capped at 2 plans per provider. Full live catalog & pr
 
 > Full log: [docs/daily-movers.md](./docs/daily-movers.md) · RSS: `https://raw.githubusercontent.com/e-laniakea/awesome-vps-stock/main/feed.xml`
 
-- **Deal** · RackNerd `1 GB KVM VPS` — **¥12.19/mo** ($21.99/yr) · [Deal](https://vps0.cc/deals?q=RackNerd)
-- **Deal** · LuraHosting `VPS Starter` — **¥75.55/mo** (BRL 54.4/mo promo) · [Deal](https://vps0.cc/deals?q=LuraHosting)
-- **Deal** · HOSTAFRICA `Linux Cloud C1` — **¥47.71/mo** (R65/mo promo) · [Deal](https://vps0.cc/deals?q=HOSTAFRICA)
-- **Deal** · Zenyx `Cloud 4` — **¥34.43/mo** (€3.99/mo promo) · [Deal](https://vps0.cc/deals?q=Zenyx)
-- **Deal** · RackNerd `2 GB KVM VPS` — **¥19.96/mo** ($35.99/yr) · [Deal](https://vps0.cc/deals?q=RackNerd)
+- **Restock** · Adapt Cloud `VPS A1 · EPYC (20% vCPU)` (PL) — **¥10.05/mo** · [View](https://vps0.cc/#overview?plan=adaptcloud-vps-loc3-epyc-20-a1)
+- **Restock** · Adapt Cloud `VPS A1 · EPYC (20% vCPU)` (DE) — **¥10.98/mo** · [View](https://vps0.cc/#overview?plan=adaptcloud-vps-loc4-epyc-20-a1)
 
 ---
 
 ## Providers & Community
 
-- Hosting providers can submit public pricing pages or JSON feeds via [Submit Provider](https://github.com/e-laniakea/awesome-vps-stock/issues/new?template=submit-provider.yml) (already integrated via Issues: TovaHub, Zenyx, and 542+ providers).
+- Hosting providers can submit public pricing pages or JSON feeds via [Submit Provider](https://github.com/e-laniakea/awesome-vps-stock/issues/new?template=submit-provider.yml) (already integrated via Issues: TovaHub, Zenyx, and 543+ providers).
 - Share benchmarks / IP reports: [Benchmark Report](https://github.com/e-laniakea/awesome-vps-stock/issues/new?template=benchmark-report.yml) · [Discussions](https://github.com/e-laniakea/awesome-vps-stock/discussions) · [Telegram](https://t.me/+EPmM0bqTmSJkNDk1)
 
 Data synced from [vps0.cc](https://vps0.cc/); always verify final pricing and stock at checkout.
