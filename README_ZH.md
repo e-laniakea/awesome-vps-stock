@@ -6,9 +6,9 @@
 ![Providers](https://img.shields.io/badge/Providers-542-1d4ed8?style=flat-square)
 ![Plans](https://img.shields.io/badge/Plans-13688-0f766e?style=flat-square)
 ![In Stock](https://img.shields.io/badge/In%20Stock-10787-15803d?style=flat-square)
-![Updated](https://img.shields.io/badge/Updated-2026--12--25%2003%3A39-475569?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--25%2016%3A03-475569?style=flat-square)
 
-每 12 小时自动同步全球 **542 家厂商 / 13688 款套餐**（当前有货 **10787** 款），统一折算为月付人民币（`2026-12-25 03:39` UTC+8）；附带一行 SSH 查 IP 纯净度脚本与免费 GitHub Actions 补货盯盘模板。
+每 12 小时自动同步全球 **542 家厂商 / 13688 款套餐**（当前有货 **10787** 款），统一折算为月付人民币（`2026-12-25 16:03` UTC+8）；附带一行 SSH 查 IP 纯净度脚本与免费 GitHub Actions 补货盯盘模板。
 
 交互筛选、历史价格与厂商点评直接用主站 **[vps0.cc](https://vps0.cc/)**。
 
