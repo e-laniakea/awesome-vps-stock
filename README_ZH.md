@@ -6,9 +6,9 @@
 ![Providers](https://img.shields.io/badge/Providers-543-1d4ed8?style=flat-square)
 ![Plans](https://img.shields.io/badge/Plans-15052-0f766e?style=flat-square)
 ![In Stock](https://img.shields.io/badge/In%20Stock-12230-15803d?style=flat-square)
-![Updated](https://img.shields.io/badge/Updated-2026--12--26%2003%3A26-475569?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--26%2015%3A47-475569?style=flat-square)
 
-每 12 小时自动同步全球 **543 家厂商 / 15052 款套餐**（当前有货 **12230** 款），统一折算为月付人民币（`2026-12-26 03:26` UTC+8）；附带一行 SSH 查 IP 纯净度脚本与免费 GitHub Actions 补货盯盘模板。
+每 12 小时自动同步全球 **543 家厂商 / 15052 款套餐**（当前有货 **12230** 款），统一折算为月付人民币（`2026-12-26 15:47` UTC+8）；附带一行 SSH 查 IP 纯净度脚本与免费 GitHub Actions 补货盯盘模板。
 
 交互筛选、历史价格与厂商点评直接用主站 **[vps0.cc](https://vps0.cc/)**。
 
@@ -169,8 +169,11 @@ Windows PowerShell 请用 `irm vps0.cc/ip` · 脚本传参：`bash <(curl -sL vp
 
 > 完整记录：[docs/daily-movers.md](./docs/daily-movers.md) · RSS：`https://raw.githubusercontent.com/e-laniakea/awesome-vps-stock/main/feed.xml`
 
-- **新补货** · Adapt Cloud `VPS A1 · EPYC (20% vCPU)`（波兰·格但斯克）— **¥10.05/月** · [查看](https://vps0.cc/#overview?plan=adaptcloud-vps-loc3-epyc-20-a1)
-- **新补货** · Adapt Cloud `VPS A1 · EPYC (20% vCPU)`（德国·法兰克福）— **¥10.98/月** · [查看](https://vps0.cc/#overview?plan=adaptcloud-vps-loc4-epyc-20-a1)
+- **特惠** · RackNerd `1 GB KVM VPS` — **¥12.19/月**（$21.99/年）· [查看](https://vps0.cc/deals?q=RackNerd)
+- **特惠** · LuraHosting `VPS Starter` — **¥75.55/月**（BRL 54.4/月(首期)）· [查看](https://vps0.cc/deals?q=LuraHosting)
+- **特惠** · HOSTAFRICA `Linux Cloud C1` — **¥47.71/月**（R65/月(首期)）· [查看](https://vps0.cc/deals?q=HOSTAFRICA)
+- **特惠** · Zenyx `Cloud 4` — **¥34.43/月**（€3.99/月(首期)）· [查看](https://vps0.cc/deals?q=Zenyx)
+- **特惠** · RackNerd `2 GB KVM VPS` — **¥19.96/月**（$35.99/年）· [查看](https://vps0.cc/deals?q=RackNerd)
 
 ---
 

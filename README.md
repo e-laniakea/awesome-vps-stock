@@ -6,9 +6,9 @@
 ![Providers](https://img.shields.io/badge/Providers-543-1d4ed8?style=flat-square)
 ![Plans](https://img.shields.io/badge/Plans-15052-0f766e?style=flat-square)
 ![In Stock](https://img.shields.io/badge/In%20Stock-12230-15803d?style=flat-square)
-![Updated](https://img.shields.io/badge/Updated-2026--12--25%2019%3A26-475569?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--26%2007%3A47-475569?style=flat-square)
 
-Twice-daily verified `in-stock` VPS index across **543 providers / 15052 plans** (**12230** in stock as of `2026-12-25 19:26` UTC), normalized to monthly cost — plus a one-line SSH IP purity checker and a free GitHub Actions stock watcher.
+Twice-daily verified `in-stock` VPS index across **543 providers / 15052 plans** (**12230** in stock as of `2026-12-26 07:47` UTC), normalized to monthly cost — plus a one-line SSH IP purity checker and a free GitHub Actions stock watcher.
 
 For live filtering, price history, and provider reviews, use **[vps0.cc](https://vps0.cc/)**.
 
@@ -151,8 +151,11 @@ Standard IPv4 plans only, capped at 2 plans per provider. Full live catalog & pr
 
 > Full log: [docs/daily-movers.md](./docs/daily-movers.md) · RSS: `https://raw.githubusercontent.com/e-laniakea/awesome-vps-stock/main/feed.xml`
 
-- **Restock** · Adapt Cloud `VPS A1 · EPYC (20% vCPU)` (PL) — **¥10.05/mo** · [View](https://vps0.cc/#overview?plan=adaptcloud-vps-loc3-epyc-20-a1)
-- **Restock** · Adapt Cloud `VPS A1 · EPYC (20% vCPU)` (DE) — **¥10.98/mo** · [View](https://vps0.cc/#overview?plan=adaptcloud-vps-loc4-epyc-20-a1)
+- **Deal** · RackNerd `1 GB KVM VPS` — **¥12.19/mo** ($21.99/yr) · [Deal](https://vps0.cc/deals?q=RackNerd)
+- **Deal** · LuraHosting `VPS Starter` — **¥75.55/mo** (BRL 54.4/mo promo) · [Deal](https://vps0.cc/deals?q=LuraHosting)
+- **Deal** · HOSTAFRICA `Linux Cloud C1` — **¥47.71/mo** (R65/mo promo) · [Deal](https://vps0.cc/deals?q=HOSTAFRICA)
+- **Deal** · Zenyx `Cloud 4` — **¥34.43/mo** (€3.99/mo promo) · [Deal](https://vps0.cc/deals?q=Zenyx)
+- **Deal** · RackNerd `2 GB KVM VPS` — **¥19.96/mo** ($35.99/yr) · [Deal](https://vps0.cc/deals?q=RackNerd)
 
 ---
 

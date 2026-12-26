@@ -2,14 +2,11 @@
 
 [中文总榜](../README_ZH.md) · [English](../README.md) · [捡漏区](https://vps0.cc/deals) · [Atom RSS](../feed.xml)
 
-> 更新：`2026-12-26 03:26`（UTC+8）
+> 更新：`2026-12-26 15:47`（UTC+8）
 
 ## 新补货 & 降价机型
 
-- **新补货** · Adapt Cloud `VPS A1 · EPYC (20% vCPU)`（波兰·格但斯克）— **¥10.05/月** · [查看](https://vps0.cc/#overview?plan=adaptcloud-vps-loc3-epyc-20-a1)
-- **新补货** · Adapt Cloud `VPS A1 · EPYC (20% vCPU)`（德国·法兰克福）— **¥10.98/月** · [查看](https://vps0.cc/#overview?plan=adaptcloud-vps-loc4-epyc-20-a1)
-- **新补货** · Adapt Cloud `VPS A1 · EPYC (40% vCPU)`（波兰·格但斯克）— **¥11.25/月** · [查看](https://vps0.cc/#overview?plan=adaptcloud-vps-loc3-epyc-40-a1)
-- **新补货** · Adapt Cloud `VPS A1 · EPYC (60% vCPU)`（波兰·格但斯克）— **¥11.78/月** · [查看](https://vps0.cc/#overview?plan=adaptcloud-vps-loc3-epyc-60-a1)
+_本次对比上一轮快照暂无新增补货或 ≥5% 降价机型。_
 
 ## 当前官网特惠（Deals）
 
