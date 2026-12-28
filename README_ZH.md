@@ -5,10 +5,10 @@
 [![Auto Update](https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml/badge.svg)](https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml)
 ![Providers](https://img.shields.io/badge/Providers-491-1d4ed8?style=flat-square)
 ![Plans](https://img.shields.io/badge/Plans-15203-0f766e?style=flat-square)
-![In Stock](https://img.shields.io/badge/In%20Stock-12411-15803d?style=flat-square)
-![Updated](https://img.shields.io/badge/Updated-2026--12--28%2002%3A35-475569?style=flat-square)
+![In Stock](https://img.shields.io/badge/In%20Stock-12384-15803d?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--28%2016%3A48-475569?style=flat-square)
 
-每 12 小时自动同步全球 **491 家厂商 / 15203 款套餐**（当前有货 **12411** 款），统一折算为月付人民币（`2026-12-28 02:35` UTC+8）；附带一行 SSH 查 IP 纯净度脚本与免费 GitHub Actions 补货盯盘模板。
+每 12 小时自动同步全球 **491 家厂商 / 15203 款套餐**（当前有货 **12384** 款），统一折算为月付人民币（`2026-12-28 16:48` UTC+8）；附带一行 SSH 查 IP 纯净度脚本与免费 GitHub Actions 补货盯盘模板。
 
 交互筛选、历史价格与厂商点评直接用主站 **[vps0.cc](https://vps0.cc/)**。
 
@@ -68,13 +68,13 @@ Windows PowerShell 请用 `irm vps0.cc/ip` · 脚本传参：`bash <(curl -sL vp
 | 1 | [烟火云](https://vps0.cc/providers/yanhuoidc) · [德国9929云 \| 2核-2G-1024M](https://vps0.cc/#overview?plan=yanhuoidc-1moeseo) | 德国 | 2C 2G 60G · 500G | AS9929 · 428ms | **¥30**/月 |
 | 2 | [烟火云](https://vps0.cc/providers/yanhuoidc) · [德国9929云 \| 2核-4G-1024M](https://vps0.cc/#overview?plan=yanhuoidc-68tfvu) | 德国 | 2C 4G 70G · 1000G | AS9929 · 428ms | **¥45**/月 |
 | 3 | [Lamhosting](https://vps0.cc/providers/lamhosting) · [HiNet-B](https://vps0.cc/#overview?plan=lamhosting-hinet-b) | 台湾 | 2C 2G 20G · 2T 单向 | HiNet · 动态 IP | **¥29.99**/月 |
-| 4 | [OneTechCloud](https://vps0.cc/providers/onetechcloud) · [US9929 2C2G-双ISP](https://vps0.cc/#overview?plan=onetechcloud-c75het) | 美国 | 2C 2G 40G · 2000 GB | AS9929 · 双 ISP | **¥68**/月 |
-| 5 | [慈云数据](https://vps0.cc/providers/zovps) · [美国9929高防专线](https://vps0.cc/#overview?plan=zovps-b27847) | 美国 | 1C 1G 50G · 不限 | AS9929 · 191ms | **¥55**/月 |
-| 6 | [OneTechCloud](https://vps0.cc/providers/onetechcloud) · [US9929 1C1G-双ISP](https://vps0.cc/#overview?plan=onetechcloud-1v50ai1) | 美国 | 1C 1G 20G · 1000 GB | AS9929 · 双 ISP | **¥48**/月 |
-| 7 | [稳爱云](https://vps0.cc/providers/wenaiyun) · [香港CN2 GIA 弹性 [大宽带] 2区](https://vps0.cc/#overview?plan=wenaiyun-dwozge) | 香港 | 1C 1G 20G · 10-20M | CN2 GIA · CN2 | **¥30**/月 |
-| 8 | [BandwagonHost](https://vps0.cc/providers/bandwagonhost) · [SPECIAL 40G KVM PROMO V5 - CN…](https://vps0.cc/#overview?plan=social-bandwagonhost-88-cabc-1) | 加拿大·Vancouv… | 3C 2G 40G · 2000 GB | CN2 GIA · CN2 | **¥200.45**/月 ($89.99/季) |
-| 9 | [BandwagonHost](https://vps0.cc/providers/bandwagonhost) · [SPECIAL 40G KVM PROMO V5 - CN…](https://vps0.cc/#overview?plan=social-bandwagonhost-88-aedxb-1) | 阿联酋·Dubai | 3C 2G 40G · 2000 GB | CN2 GIA · CN2 | **¥200.45**/月 ($89.99/季) |
-| 10 | [TooServer](https://vps0.cc/providers/tooserver) · [轻量型 40M](https://vps0.cc/#overview?plan=tooserver-tch-40) | 台湾·台中 | 2C 2G 20G · 不限 | HiNet · 中华电信 · 105ms | **¥350**/月 |
+| 4 | [慈云数据](https://vps0.cc/providers/zovps) · [美国9929高防专线](https://vps0.cc/#overview?plan=zovps-b27847) | 美国 | 1C 1G 50G · 不限 | AS9929 · 191ms | **¥55**/月 |
+| 5 | [OneTechCloud](https://vps0.cc/providers/onetechcloud) · [US9929 1C1G-双ISP](https://vps0.cc/#overview?plan=onetechcloud-1v50ai1) | 美国 | 1C 1G 20G · 1000 GB | AS9929 · 双 ISP | **¥48**/月 |
+| 6 | [稳爱云](https://vps0.cc/providers/wenaiyun) · [香港CN2 GIA 弹性 [大宽带] 2区](https://vps0.cc/#overview?plan=wenaiyun-dwozge) | 香港 | 1C 1G 20G · 10-20M | CN2 GIA · CN2 | **¥30**/月 |
+| 7 | [BandwagonHost](https://vps0.cc/providers/bandwagonhost) · [SPECIAL 40G KVM PROMO V5 - CN…](https://vps0.cc/#overview?plan=social-bandwagonhost-88-cabc-1) | 加拿大·Vancouv… | 3C 2G 40G · 2000 GB | CN2 GIA · CN2 | **¥200.45**/月 ($89.99/季) |
+| 8 | [BandwagonHost](https://vps0.cc/providers/bandwagonhost) · [SPECIAL 40G KVM PROMO V5 - CN…](https://vps0.cc/#overview?plan=social-bandwagonhost-88-aedxb-1) | 阿联酋·Dubai | 3C 2G 40G · 2000 GB | CN2 GIA · CN2 | **¥200.45**/月 ($89.99/季) |
+| 9 | [TooServer](https://vps0.cc/providers/tooserver) · [轻量型 40M](https://vps0.cc/#overview?plan=tooserver-tch-40) | 台湾·台中 | 2C 2G 20G · 不限 | HiNet · 中华电信 · 105ms | **¥350**/月 |
+| 10 | [稳爱云](https://vps0.cc/providers/wenaiyun) · [美国9929高防【限时购】](https://vps0.cc/#overview?plan=wenaiyun-1na2xc5) | 美国 | 1C 1G 20G · 200G | AS9929 | **¥16.67**/月 (起¥200/年) |
 
 </details>
 
@@ -169,11 +169,11 @@ Windows PowerShell 请用 `irm vps0.cc/ip` · 脚本传参：`bash <(curl -sL vp
 
 > 完整记录：[docs/daily-movers.md](./docs/daily-movers.md) · RSS：`https://raw.githubusercontent.com/e-laniakea/awesome-vps-stock/main/feed.xml`
 
-- **新补货** · UQIDC `KCMO-1G`（美国·堪萨斯城）— **¥10.42/月** · [查看](https://vps0.cc/#overview?plan=uqidc-18ec0qf)
-- **新补货** · UQIDC `达拉斯-1G`（美国·达拉斯）— **¥10.42/月** · [查看](https://vps0.cc/#overview?plan=uqidc-1uk77x3)
-- **新补货** · RackNerd `KVM · 512 MB RAM`（全球）— **¥15.03/月** · [查看](https://vps0.cc/#overview?plan=racknerd-kvm-512mb)
-- **新补货** · Bumboohost `BUMBOO#1-1`（全球）— **¥15.45/月** · [查看](https://vps0.cc/#overview?plan=store-bumboohost-vqpogp)
-- **新补货** · BackWaves `LAX | BGP | Global 01`（美国·洛杉矶）— **¥17.81/月** · [查看](https://vps0.cc/#overview?plan=expwh-backwaves-sku-15)
+- **新补货** · Vultr `vhp-1c-1gb-amd`（新加坡·Singapo…）— **¥40.09/月** · [查看](https://vps0.cc/#overview?plan=vultr-sgp-vhp-1c-1gb-amd)
+- **新补货** · OneTechCloud `US9929 2C4G`（美国）— **¥80.00/月** · [查看](https://vps0.cc/#overview?plan=onetechcloud-wpwf4l)
+- **新补货** · TovaHub `Core 6`（新加坡）— **¥149.02/月** · [查看](https://vps0.cc/#overview?plan=tovahub-v154-sin)
+- **新补货** · 慈云数据 `香港CN2+CTG精品九区`（香港）— **¥35.00/月** · [查看](https://vps0.cc/#overview?plan=zovps-18digo4)
+- **新补货** · GreenCloud `KVMSG1-1`（新加坡）— **¥40.09/月** · [查看](https://vps0.cc/#overview?plan=store-greencloud-1fe5tb4)
 
 ---
 

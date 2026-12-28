@@ -2,7 +2,7 @@
 
 [中文总榜](../README_ZH.md) · [English](../README.md) · [vps0.cc](https://vps0.cc/) · [捡漏区](https://vps0.cc/deals)
 
-> 更新：`2026-12-28 02:35`（UTC+8）｜ 收录 `30` 款
+> 更新：`2026-12-28 16:48`（UTC+8）｜ 收录 `30` 款
 
 全周期折算等效月付不超过 ¥35 的有货套餐。
 
@@ -27,14 +27,14 @@
 | 17 | [Adapt Cloud](https://vps0.cc/providers/adaptcloud) · [VPS A1 · EPYC (20% vCPU)](https://vps0.cc/#overview?plan=adaptcloud-vps-loc5-epyc-20-a1) | 保加利亚·索菲亚 | 1C 1G 20G · 2 TB/月 | — | **¥13.36**/月 ($2/月) |
 | 18 | [烟火云](https://vps0.cc/providers/yanhuoidc) · [美国CN2云 \| 2核-2G-500M](https://vps0.cc/#overview?plan=yanhuoidc-1ttav56) | 美国 | 2C 2G 60G · 512G | CN2 · 297ms | **¥35**/月 |
 | 19 | [稳爱云](https://vps0.cc/providers/wenaiyun) · [美国4837 [限时购]](https://vps0.cc/#overview?plan=wenaiyun-1m54l2t) | 美国 | 1C 1G 20G · 200G | AS4837 | **¥13.33**/月 (起¥160/年) |
-| 20 | [烟火云](https://vps0.cc/providers/yanhuoidc) · [日本轻量云 \| 2核-2G-10M](https://vps0.cc/#overview?plan=yanhuoidc-at7ytw) | 日本 | 2C 2G 40G · 10M | 118ms | **¥24**/月 |
-| 21 | [烟火云](https://vps0.cc/providers/yanhuoidc) · [美国CN2云 \| 2核-2G-15M](https://vps0.cc/#overview?plan=yanhuoidc-1hp9naf) | 美国 | 2C 2G 60G · 15M | CN2 | **¥30**/月 |
-| 22 | [BackWaves](https://vps0.cc/providers/backwaves) · [SG \| SIN \| Global 01](https://vps0.cc/#overview?plan=expwh-backwaves-sku-60) | 新加坡 | 1C 1G 8G · 1000 Mbps | BGP · 固定 IP · 124ms | **¥25.49**/月 (起HK$29.9/月) |
-| 23 | [DediOne](https://vps0.cc/providers/dedione) · [LAX.VPS.CMIN2.2C2G20G-Annual](https://vps0.cc/#overview?plan=store-dedione-1ny8ba8) | 美国·洛杉矶 | 2G 20G · 1TB | CMIN2 · 211ms | **¥33.41**/月 ($59.99/年) |
-| 24 | [桔子数据](https://vps0.cc/providers/95vps) · [德国双ISP住宅云主机◆2核 2GB A型](https://vps0.cc/#overview?plan=95vps-8xjyty) | 德国 | 2C 2G 40G · 不限 | 住宅 / 家宽 · 双 ISP | **¥30**/月 |
-| 25 | [BackWaves](https://vps0.cc/providers/backwaves) · [LAX \| BGP \| Global 01](https://vps0.cc/#overview?plan=expwh-backwaves-sku-15) | 美国·洛杉矶 | 2C 2G 15G · 1000 Mbps | BGP · 固定 IP · 321ms | **¥17.81**/月 (起HK$20.9/月) |
-| 26 | [慈云数据](https://vps0.cc/providers/zovps) · [香港CTG—B型【年付】](https://vps0.cc/#overview?plan=zovps-1m68nsc) | 香港 | 2C 2G 30G · 无限 | 101ms | **¥32.33**/月 (起¥388/年) |
-| 27 | [烟火云](https://vps0.cc/providers/yanhuoidc) · [美国精品云 \| 2核-2G-1024M](https://vps0.cc/#overview?plan=yanhuoidc-1w7g8dh) | 美国 | 2C 2G 60G · 500G | 238ms | **¥28**/月 |
-| 28 | [BackWaves](https://vps0.cc/providers/backwaves) · [JP \| TKY \| Global 01](https://vps0.cc/#overview?plan=expwh-backwaves-sku-54) | 日本 | 1C 1G 10G · 1500 Mbps | BGP · 固定 IP · 377ms | **¥21.22**/月 (起HK$24.9/月) |
-| 29 | [慈云数据](https://vps0.cc/providers/zovps) · [香港CTG—A型【年付】](https://vps0.cc/#overview?plan=zovps-rh44b) | 香港 | 1C 1G 30G · 无限 | 101ms | **¥24.92**/月 (起¥299/年) |
-| 30 | [桔子数据](https://vps0.cc/providers/95vps) · [香港精品CN2云-A型](https://vps0.cc/#overview?plan=95vps-1d0sbmq) | 香港 | 2C 2G 30G · 5Mbps | CN2 | **¥25**/月 |
+| 20 | [烟火云](https://vps0.cc/providers/yanhuoidc) · [美国CN2云 \| 2核-2G-15M](https://vps0.cc/#overview?plan=yanhuoidc-1hp9naf) | 美国 | 2C 2G 60G · 15M | CN2 | **¥30**/月 |
+| 21 | [BackWaves](https://vps0.cc/providers/backwaves) · [SG \| SIN \| Global 01](https://vps0.cc/#overview?plan=expwh-backwaves-sku-60) | 新加坡 | 1C 1G 8G · 1000 Mbps | BGP · 固定 IP · 124ms | **¥25.49**/月 (起HK$29.9/月) |
+| 22 | [DediOne](https://vps0.cc/providers/dedione) · [LAX.VPS.CMIN2.2C2G20G-Annual](https://vps0.cc/#overview?plan=store-dedione-1ny8ba8) | 美国·洛杉矶 | 2G 20G · 1TB | CMIN2 · 211ms | **¥33.41**/月 ($59.99/年) |
+| 23 | [桔子数据](https://vps0.cc/providers/95vps) · [德国双ISP住宅云主机◆2核 2GB A型](https://vps0.cc/#overview?plan=95vps-8xjyty) | 德国 | 2C 2G 40G · 不限 | 住宅 / 家宽 · 双 ISP | **¥30**/月 |
+| 24 | [BackWaves](https://vps0.cc/providers/backwaves) · [LAX \| BGP \| Global 01](https://vps0.cc/#overview?plan=expwh-backwaves-sku-15) | 美国·洛杉矶 | 2C 2G 15G · 1000 Mbps | BGP · 固定 IP · 321ms | **¥17.81**/月 (起HK$20.9/月) |
+| 25 | [慈云数据](https://vps0.cc/providers/zovps) · [香港CTG—B型【年付】](https://vps0.cc/#overview?plan=zovps-1m68nsc) | 香港 | 2C 2G 30G · 无限 | 101ms | **¥32.33**/月 (起¥388/年) |
+| 26 | [烟火云](https://vps0.cc/providers/yanhuoidc) · [美国精品云 \| 2核-2G-1024M](https://vps0.cc/#overview?plan=yanhuoidc-1w7g8dh) | 美国 | 2C 2G 60G · 500G | 238ms | **¥28**/月 |
+| 27 | [BackWaves](https://vps0.cc/providers/backwaves) · [JP \| TKY \| Global 01](https://vps0.cc/#overview?plan=expwh-backwaves-sku-54) | 日本 | 1C 1G 10G · 1500 Mbps | BGP · 固定 IP · 377ms | **¥21.22**/月 (起HK$24.9/月) |
+| 28 | [慈云数据](https://vps0.cc/providers/zovps) · [香港CTG—A型【年付】](https://vps0.cc/#overview?plan=zovps-rh44b) | 香港 | 1C 1G 30G · 无限 | 101ms | **¥24.92**/月 (起¥299/年) |
+| 29 | [桔子数据](https://vps0.cc/providers/95vps) · [香港精品CN2云-A型](https://vps0.cc/#overview?plan=95vps-1d0sbmq) | 香港 | 2C 2G 30G · 5Mbps | CN2 | **¥25**/月 |
+| 30 | [慈云数据](https://vps0.cc/providers/zovps) · [香港CN2+CTG精品九区](https://vps0.cc/#overview?plan=zovps-18digo4) | 香港 | 1C 1G 50G · 不限 | CN2 | **¥35**/月 |

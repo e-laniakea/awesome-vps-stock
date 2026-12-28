@@ -5,10 +5,10 @@
 [![Auto Update](https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml/badge.svg)](https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml)
 ![Providers](https://img.shields.io/badge/Providers-491-1d4ed8?style=flat-square)
 ![Plans](https://img.shields.io/badge/Plans-15203-0f766e?style=flat-square)
-![In Stock](https://img.shields.io/badge/In%20Stock-12411-15803d?style=flat-square)
-![Updated](https://img.shields.io/badge/Updated-2026--12--27%2018%3A35-475569?style=flat-square)
+![In Stock](https://img.shields.io/badge/In%20Stock-12384-15803d?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--28%2008%3A48-475569?style=flat-square)
 
-Twice-daily verified `in-stock` VPS index across **491 providers / 15203 plans** (**12411** in stock as of `2026-12-27 18:35` UTC), normalized to monthly cost — plus a one-line SSH IP purity checker and a free GitHub Actions stock watcher.
+Twice-daily verified `in-stock` VPS index across **491 providers / 15203 plans** (**12384** in stock as of `2026-12-28 08:48` UTC), normalized to monthly cost — plus a one-line SSH IP purity checker and a free GitHub Actions stock watcher.
 
 For live filtering, price history, and provider reviews, use **[vps0.cc](https://vps0.cc/)**.
 
@@ -151,11 +151,11 @@ Standard IPv4 plans only, capped at 2 plans per provider. Full live catalog & pr
 
 > Full log: [docs/daily-movers.md](./docs/daily-movers.md) · RSS: `https://raw.githubusercontent.com/e-laniakea/awesome-vps-stock/main/feed.xml`
 
-- **Restock** · UQIDC `KCMO-1G` (US) — **¥10.42/mo** · [View](https://vps0.cc/#overview?plan=uqidc-18ec0qf)
-- **Restock** · UQIDC `达拉斯-1G` (US) — **¥10.42/mo** · [View](https://vps0.cc/#overview?plan=uqidc-1uk77x3)
-- **Restock** · RackNerd `KVM · 512 MB RAM` (Global) — **¥15.03/mo** · [View](https://vps0.cc/#overview?plan=racknerd-kvm-512mb)
-- **Restock** · Bumboohost `BUMBOO#1-1` (Global) — **¥15.45/mo** · [View](https://vps0.cc/#overview?plan=store-bumboohost-vqpogp)
-- **Restock** · BackWaves `LAX | BGP | Global 01` (US) — **¥17.81/mo** · [View](https://vps0.cc/#overview?plan=expwh-backwaves-sku-15)
+- **Restock** · Vultr `vhp-1c-1gb-amd` (SG · Singapore) — **¥40.09/mo** · [View](https://vps0.cc/#overview?plan=vultr-sgp-vhp-1c-1gb-amd)
+- **Restock** · OneTechCloud `US9929 2C4G` (US) — **¥80.00/mo** · [View](https://vps0.cc/#overview?plan=onetechcloud-wpwf4l)
+- **Restock** · TovaHub `Core 6` (SG) — **¥149.02/mo** · [View](https://vps0.cc/#overview?plan=tovahub-v154-sin)
+- **Restock** · 慈云数据 `香港CN2+CTG精品九区` (HK) — **¥35.00/mo** · [View](https://vps0.cc/#overview?plan=zovps-18digo4)
+- **Restock** · GreenCloud `KVMSG1-1` (SG) — **¥40.09/mo** · [View](https://vps0.cc/#overview?plan=store-greencloud-1fe5tb4)
 
 ---
 
