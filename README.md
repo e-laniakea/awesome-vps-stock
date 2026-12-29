@@ -5,10 +5,10 @@
 [![Auto Update](https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml/badge.svg)](https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml)
 ![Providers](https://img.shields.io/badge/Providers-491-1d4ed8?style=flat-square)
 ![Plans](https://img.shields.io/badge/Plans-15203-0f766e?style=flat-square)
-![In Stock](https://img.shields.io/badge/In%20Stock-12388-15803d?style=flat-square)
-![Updated](https://img.shields.io/badge/Updated-2026--12--28%2023%3A30-475569?style=flat-square)
+![In Stock](https://img.shields.io/badge/In%20Stock-12381-15803d?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--29%2008%3A48-475569?style=flat-square)
 
-Twice-daily verified `in-stock` VPS index across **491 providers / 15203 plans** (**12388** in stock as of `2026-12-28 23:30` UTC), normalized to monthly cost — plus a one-line SSH IP purity checker and a free GitHub Actions stock watcher.
+Twice-daily verified `in-stock` VPS index across **491 providers / 15203 plans** (**12381** in stock as of `2026-12-29 08:48` UTC), normalized to monthly cost — plus a one-line SSH IP purity checker and a free GitHub Actions stock watcher.
 
 For live filtering, price history, and provider reviews, use **[vps0.cc](https://vps0.cc/)**.
 
@@ -151,11 +151,8 @@ Standard IPv4 plans only, capped at 2 plans per provider. Full live catalog & pr
 
 > Full log: [docs/daily-movers.md](./docs/daily-movers.md) · RSS: `https://raw.githubusercontent.com/e-laniakea/awesome-vps-stock/main/feed.xml`
 
-- **Restock** · Vultr `vhp-1c-1gb-intel` (SG · Singapore) — **¥40.11/mo** · [View](https://vps0.cc/#overview?plan=vultr-sgp-vhp-1c-1gb-intel)
-- **Restock** · MikuNetwork `HKG Pro Special` (HK) — **¥17.06/mo** · [View](https://vps0.cc/#overview?plan=expwh-mikunetwork-sku-42)
-- **Restock** · 慈云数据 `香港CN2+CTG精品一区` (HK) — **¥35.00/mo** · [View](https://vps0.cc/#overview?plan=zovps-193dvyd)
-- **Restock** · OneTechCloud `US9929 1C2G` (US) — **¥50.00/mo** · [View](https://vps0.cc/#overview?plan=onetechcloud-1jxswos)
-- **Restock** · OneTechCloud `US9929 2C2G-双ISP` (US) — **¥68.00/mo** · [View](https://vps0.cc/#overview?plan=onetechcloud-c75het)
+- **Restock** · 烟火云 `日本轻量云 | 2核-2G-10M` (JP) — **¥24.00/mo** · [View](https://vps0.cc/#overview?plan=yanhuoidc-at7ytw)
+- **Restock** · 烟火云 `美国精品云 | 2核-2G-1024M` (US) — **¥28.00/mo** · [View](https://vps0.cc/#overview?plan=yanhuoidc-1w7g8dh)
 
 ---
 

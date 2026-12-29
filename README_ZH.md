@@ -5,10 +5,10 @@
 [![Auto Update](https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml/badge.svg)](https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml)
 ![Providers](https://img.shields.io/badge/Providers-491-1d4ed8?style=flat-square)
 ![Plans](https://img.shields.io/badge/Plans-15203-0f766e?style=flat-square)
-![In Stock](https://img.shields.io/badge/In%20Stock-12388-15803d?style=flat-square)
-![Updated](https://img.shields.io/badge/Updated-2026--12--29%2007%3A30-475569?style=flat-square)
+![In Stock](https://img.shields.io/badge/In%20Stock-12381-15803d?style=flat-square)
+![Updated](https://img.shields.io/badge/Updated-2026--12--29%2016%3A48-475569?style=flat-square)
 
-每 12 小时自动同步全球 **491 家厂商 / 15203 款套餐**（当前有货 **12388** 款），统一折算为月付人民币（`2026-12-29 07:30` UTC+8）；附带一行 SSH 查 IP 纯净度脚本与免费 GitHub Actions 补货盯盘模板。
+每 12 小时自动同步全球 **491 家厂商 / 15203 款套餐**（当前有货 **12381** 款），统一折算为月付人民币（`2026-12-29 16:48` UTC+8）；附带一行 SSH 查 IP 纯净度脚本与免费 GitHub Actions 补货盯盘模板。
 
 交互筛选、历史价格与厂商点评直接用主站 **[vps0.cc](https://vps0.cc/)**。
 
@@ -169,11 +169,8 @@ Windows PowerShell 请用 `irm vps0.cc/ip` · 脚本传参：`bash <(curl -sL vp
 
 > 完整记录：[docs/daily-movers.md](./docs/daily-movers.md) · RSS：`https://raw.githubusercontent.com/e-laniakea/awesome-vps-stock/main/feed.xml`
 
-- **新补货** · Vultr `vhp-1c-1gb-intel`（新加坡·Singapo…）— **¥40.11/月** · [查看](https://vps0.cc/#overview?plan=vultr-sgp-vhp-1c-1gb-intel)
-- **新补货** · MikuNetwork `HKG Pro Special`（香港）— **¥17.06/月** · [查看](https://vps0.cc/#overview?plan=expwh-mikunetwork-sku-42)
-- **新补货** · 慈云数据 `香港CN2+CTG精品一区`（香港）— **¥35.00/月** · [查看](https://vps0.cc/#overview?plan=zovps-193dvyd)
-- **新补货** · OneTechCloud `US9929 1C2G`（美国）— **¥50.00/月** · [查看](https://vps0.cc/#overview?plan=onetechcloud-1jxswos)
-- **新补货** · OneTechCloud `US9929 2C2G-双ISP`（美国）— **¥68.00/月** · [查看](https://vps0.cc/#overview?plan=onetechcloud-c75het)
+- **新补货** · 烟火云 `日本轻量云 | 2核-2G-10M`（日本）— **¥24.00/月** · [查看](https://vps0.cc/#overview?plan=yanhuoidc-at7ytw)
+- **新补货** · 烟火云 `美国精品云 | 2核-2G-1024M`（美国）— **¥28.00/月** · [查看](https://vps0.cc/#overview?plan=yanhuoidc-1w7g8dh)
 
 ---
 

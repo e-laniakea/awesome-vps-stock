@@ -2,7 +2,7 @@
 
 [中文总榜](../README_ZH.md) · [English](../README.md) · [vps0.cc](https://vps0.cc/) · [捡漏区](https://vps0.cc/deals)
 
-> 更新：`2026-12-29 07:30`（UTC+8）
+> 更新：`2026-12-29 16:48`（UTC+8）
 
 ## 日本 Japan
 
@@ -17,14 +17,14 @@
 | 5 | [稳爱云](https://vps0.cc/providers/wenaiyun) · [日本-大陆优化【不限流宽】](https://vps0.cc/#overview?plan=wenaiyun-582ktv) | 日本 | 1C 1G 20G · 不限 | 大陆优化 | **¥100**/月 |
 | 6 | [彩豆云](https://vps0.cc/providers/caidouyun) · [日本-大陆优化【不限流宽】](https://vps0.cc/#overview?plan=caidouyun-uxb9si) | 日本 | 1C 1G 20G · 不限 | 大陆优化 | **¥100**/月 |
 | 7 | [BandwagonHost](https://vps0.cc/providers/bandwagonhost) · [SPECIAL 40G KVM PROMO V5 - CN…](https://vps0.cc/#overview?plan=social-bandwagonhost-88-jpty-1) | 日本·Tokyo | 3C 2G 40G · 2000 GB | CN2 GIA · CN2 | **¥200.52**/月 ($89.99/季) |
-| 8 | [BandwagonHost](https://vps0.cc/providers/bandwagonhost) · [SPECIAL 40G KVM PROMO V5 - CN…](https://vps0.cc/#overview?plan=social-bandwagonhost-88-jpos-1) | 日本·Osaka | 3C 2G 40G · 2000 GB | CN2 GIA · CN2 | **¥200.52**/月 ($89.99/季) |
-| 9 | [AkileCloud](https://vps0.cc/providers/akilecloud) · [JPHyper-Starter](https://vps0.cc/#overview?plan=akile-plan-945) | 日本 | 2C 2G 10G · 5000GB/月 | GSL · PCCW | **¥49.99**/月 |
-| 10 | [BackWaves](https://vps0.cc/providers/backwaves) · [JP \| TKY \| Global 01](https://vps0.cc/#overview?plan=expwh-backwaves-sku-54) | 日本 | 1C 1G 10G · 1500 Mbps | BGP · 固定 IP · 377ms | **¥21.24**/月 (起HK$24.9/月) |
-| 11 | [BackWaves](https://vps0.cc/providers/backwaves) · [JP \| TKY \| Global 02](https://vps0.cc/#overview?plan=expwh-backwaves-sku-55) | 日本 | 2C 2G 10G · 2500 Mbps | BGP · 固定 IP · 377ms | **¥42.56**/月 (起HK$49.9/月) |
-| 12 | [丽萨主机](https://vps0.cc/providers/lisahost) · [日本原生IP大带宽VPS - IIJ国际线路优化](https://vps0.cc/#overview?plan=lisahost-96) | 日本 | 1C 1G 10G · 600GB | IIJ · 原生 IP | **¥41.58**/月 (¥499/年) |
-| 13 | [丽萨主机](https://vps0.cc/providers/lisahost) · [【特价年付】日本原生IP大带宽VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-171) | 日本 | 1C 1G 10G · 600GB | IIJ · 原生 IP | **¥41.58**/月 (¥499/年) |
-| 14 | [BackWaves](https://vps0.cc/providers/backwaves) · [TKY \| BGP \| IIJ 04](https://vps0.cc/#overview?plan=expwh-backwaves-sku-14) | 日本·东京 | 4C 4G 20G · 1500 Mbps | IIJ · BGP · 71ms | **¥255.76**/月 (起HK$299.9/月) |
-| 15 | [GreenCloud](https://vps0.cc/providers/greencloud) · [KVMJP-2 (IIJ)](https://vps0.cc/#overview?plan=store-greencloud-no33xd) | 日本·东京 | 1C 2G 15G · 1TB | IIJ · 110ms | **¥66.85**/月 ($10/月) |
+| 8 | [烟火云](https://vps0.cc/providers/yanhuoidc) · [日本轻量云 \| 2核-2G-10M](https://vps0.cc/#overview?plan=yanhuoidc-at7ytw) | 日本 | 2C 2G 40G · 10M | 118ms | **¥24**/月 |
+| 9 | [BandwagonHost](https://vps0.cc/providers/bandwagonhost) · [SPECIAL 40G KVM PROMO V5 - CN…](https://vps0.cc/#overview?plan=social-bandwagonhost-88-jpos-1) | 日本·Osaka | 3C 2G 40G · 2000 GB | CN2 GIA · CN2 | **¥200.52**/月 ($89.99/季) |
+| 10 | [AkileCloud](https://vps0.cc/providers/akilecloud) · [JPHyper-Starter](https://vps0.cc/#overview?plan=akile-plan-945) | 日本 | 2C 2G 10G · 5000GB/月 | GSL · PCCW | **¥49.99**/月 |
+| 11 | [BackWaves](https://vps0.cc/providers/backwaves) · [JP \| TKY \| Global 01](https://vps0.cc/#overview?plan=expwh-backwaves-sku-54) | 日本 | 1C 1G 10G · 1500 Mbps | BGP · 固定 IP · 377ms | **¥21.24**/月 (起HK$24.9/月) |
+| 12 | [BackWaves](https://vps0.cc/providers/backwaves) · [JP \| TKY \| Global 02](https://vps0.cc/#overview?plan=expwh-backwaves-sku-55) | 日本 | 2C 2G 10G · 2500 Mbps | BGP · 固定 IP · 377ms | **¥42.56**/月 (起HK$49.9/月) |
+| 13 | [丽萨主机](https://vps0.cc/providers/lisahost) · [日本原生IP大带宽VPS - IIJ国际线路优化](https://vps0.cc/#overview?plan=lisahost-96) | 日本 | 1C 1G 10G · 600GB | IIJ · 原生 IP | **¥41.58**/月 (¥499/年) |
+| 14 | [丽萨主机](https://vps0.cc/providers/lisahost) · [【特价年付】日本原生IP大带宽VPS - 特价年付版](https://vps0.cc/#overview?plan=lisahost-171) | 日本 | 1C 1G 10G · 600GB | IIJ · 原生 IP | **¥41.58**/月 (¥499/年) |
+| 15 | [BackWaves](https://vps0.cc/providers/backwaves) · [TKY \| BGP \| IIJ 04](https://vps0.cc/#overview?plan=expwh-backwaves-sku-14) | 日本·东京 | 4C 4G 20G · 1500 Mbps | IIJ · BGP · 71ms | **¥255.76**/月 (起HK$299.9/月) |
 
 ## 香港 Hong Kong
 
@@ -42,11 +42,11 @@
 | 8 | [稳爱云](https://vps0.cc/providers/wenaiyun) · [香港CN2 GIA 弹性 [不限流]2区](https://vps0.cc/#overview?plan=wenaiyun-asl86s) | 香港 | 1C 1G 20G · 1-20M | CN2 GIA · CN2 | **¥36**/月 |
 | 9 | [慈云数据](https://vps0.cc/providers/zovps) · [香港CN2+CTG精品六区](https://vps0.cc/#overview?plan=zovps-u0sh3o) | 香港 | 2C 2G 50G · 不限 | CN2 | **¥36**/月 |
 | 10 | [慈云数据](https://vps0.cc/providers/zovps) · [香港CN2+CTG精品七区](https://vps0.cc/#overview?plan=zovps-18j9na2) | 香港 | 2C 2G 50G · 不限 | CN2 | **¥36**/月 |
-| 11 | [桔子数据](https://vps0.cc/providers/95vps) · [香港优化CN2云-C型](https://vps0.cc/#overview?plan=95vps-1rkjcy4) | 香港 | 4C 4G 60G · 14Mbps | CN2 · 73ms | **¥60**/月 |
-| 12 | [慈云数据](https://vps0.cc/providers/zovps) · [香港CTG—B型【年付】](https://vps0.cc/#overview?plan=zovps-1m68nsc) | 香港 | 2C 2G 30G · 无限 | 101ms | **¥32.33**/月 (起¥388/年) |
-| 13 | [慈云数据](https://vps0.cc/providers/zovps) · [香港CN2-HKG精品五区](https://vps0.cc/#overview?plan=zovps-tnpuid) | 香港 | 2C 2G 50G · 不限 | CN2 | **¥45**/月 |
-| 14 | [慈云数据](https://vps0.cc/providers/zovps) · [香港CTG—A型【年付】](https://vps0.cc/#overview?plan=zovps-rh44b) | 香港 | 1C 1G 30G · 无限 | 101ms | **¥24.92**/月 (起¥299/年) |
-| 15 | [桔子数据](https://vps0.cc/providers/95vps) · [香港精品CN2云-A型](https://vps0.cc/#overview?plan=95vps-1d0sbmq) | 香港 | 2C 2G 30G · 5Mbps | CN2 | **¥25**/月 |
+| 11 | [烟火云](https://vps0.cc/providers/yanhuoidc) · [香港精品CN2云 \| 2核-4G-25M](https://vps0.cc/#overview?plan=yanhuoidc-e93irz) | 香港 | 2C 4G 70G · 500G | CN2 | **¥55**/月 |
+| 12 | [桔子数据](https://vps0.cc/providers/95vps) · [香港优化CN2云-C型](https://vps0.cc/#overview?plan=95vps-1rkjcy4) | 香港 | 4C 4G 60G · 14Mbps | CN2 · 73ms | **¥60**/月 |
+| 13 | [慈云数据](https://vps0.cc/providers/zovps) · [香港CTG—B型【年付】](https://vps0.cc/#overview?plan=zovps-1m68nsc) | 香港 | 2C 2G 30G · 无限 | 101ms | **¥32.33**/月 (起¥388/年) |
+| 14 | [慈云数据](https://vps0.cc/providers/zovps) · [香港CN2-HKG精品五区](https://vps0.cc/#overview?plan=zovps-tnpuid) | 香港 | 2C 2G 50G · 不限 | CN2 | **¥45**/月 |
+| 15 | [慈云数据](https://vps0.cc/providers/zovps) · [香港CTG—A型【年付】](https://vps0.cc/#overview?plan=zovps-rh44b) | 香港 | 1C 1G 30G · 无限 | 101ms | **¥24.92**/月 (起¥299/年) |
 
 ## 美国 United States
 
