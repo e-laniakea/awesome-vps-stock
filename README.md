@@ -7,7 +7,7 @@
 <h1 align="center">Awesome VPS Stock</h1>
 
 <p align="center">
-  Twice-daily verified <code>in-stock</code> VPS index across <strong>491 providers / 15203 plans</strong> (<strong>12408</strong> in stock as of <code>2026-12-30 02:25</code> UTC) — plus a one-line <code>curl vps0.cc/ip</code> purity checker and a free GitHub Actions stock watcher.
+  Twice-daily verified <code>in-stock</code> VPS index across <strong>491 providers / 15203 plans</strong> (<strong>12407</strong> in stock as of <code>2026-12-30 02:37</code> UTC) — plus a one-line <code>curl vps0.cc/ip</code> purity checker and a free GitHub Actions stock watcher.
 </p>
 
 <p align="center">
@@ -25,8 +25,8 @@
   <a href="https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml"><img src="https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml/badge.svg" alt="Auto Update"></a>
   <img src="https://img.shields.io/badge/Providers-491-1d4ed8?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Plans-15203-0f766e?style=flat-square" alt="Plans">
-  <img src="https://img.shields.io/badge/In%20Stock-12408-15803d?style=flat-square" alt="In Stock">
-  <img src="https://img.shields.io/badge/Updated-2026--12--30%2002%3A25-475569?style=flat-square" alt="Updated">
+  <img src="https://img.shields.io/badge/In%20Stock-12407-15803d?style=flat-square" alt="In Stock">
+  <img src="https://img.shields.io/badge/Updated-2026--12--30%2002%3A37-475569?style=flat-square" alt="Updated">
 </p>
 
 ---
@@ -168,11 +168,7 @@ Standard IPv4 plans only, capped at 2 plans per provider. Full live catalog & pr
 
 > Full log: [docs/daily-movers.md](./docs/daily-movers.md) · RSS: `https://raw.githubusercontent.com/e-laniakea/awesome-vps-stock/main/feed.xml`
 
-- **Restock** · 桔子数据 `德国双ISP住宅云主机◆4核 4GB C型` (DE) — **¥54.00/mo** · [View](https://vps0.cc/plan/95vps-148pj20)
-- **Restock** · 慈云数据 `香港CN2+CTG精品九区` (HK) — **¥35.00/mo** · [View](https://vps0.cc/plan/zovps-18digo4)
-- **Restock** · 慈云数据 `香港CN2+CTG精品一区` (HK) — **¥35.00/mo** · [View](https://vps0.cc/plan/zovps-193dvyd)
-- **Restock** · MHYIDC `TW-HKG - 2048M` (HK) — **¥49.99/mo** · [View](https://vps0.cc/plan/store-mhyidc-1emj7nq)
-- **Restock** · OneTechCloud `US4837 2C2G-双ISP` (US) — **¥54.00/mo** · [View](https://vps0.cc/plan/onetechcloud-6bmvp)
+- **Restock** · 桔子数据 `美国双ISP住宅云主机◆2核 2GB A型` (US) — **¥38.00/mo** · [View](https://vps0.cc/plan/95vps-l6j0xj)
 
 ---
 

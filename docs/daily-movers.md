@@ -2,19 +2,11 @@
 
 [中文总榜](../README_ZH.md) · [English](../README.md) · [捡漏区](https://vps0.cc/deals) · [Atom RSS](../feed.xml)
 
-> 更新：`2026-12-30 10:25`（UTC+8）
+> 更新：`2026-12-30 10:37`（UTC+8）
 
 ## 新补货 & 降价机型
 
-- **新补货** · 桔子数据 `德国双ISP住宅云主机◆4核 4GB C型`（德国）— **¥54.00/月** · [查看](https://vps0.cc/plan/95vps-148pj20)
-- **新补货** · 慈云数据 `香港CN2+CTG精品九区`（香港）— **¥35.00/月** · [查看](https://vps0.cc/plan/zovps-18digo4)
-- **新补货** · 慈云数据 `香港CN2+CTG精品一区`（香港）— **¥35.00/月** · [查看](https://vps0.cc/plan/zovps-193dvyd)
-- **新补货** · MHYIDC `TW-HKG - 2048M`（香港）— **¥49.99/月** · [查看](https://vps0.cc/plan/store-mhyidc-1emj7nq)
-- **新补货** · OneTechCloud `US4837 2C2G-双ISP`（美国）— **¥54.00/月** · [查看](https://vps0.cc/plan/onetechcloud-6bmvp)
-- **新补货** · 桔子数据 `德国双ISP住宅云主机◆2核 4GB 500Mbps`（德国）— **¥54.00/月** · [查看](https://vps0.cc/plan/95vps-icszzu)
-- **新补货** · 丽萨主机 (LisaHost) `【特价年付】韩国双ISP家庭宽带静态住宅原生IP VPS - 特价年付版`（韩国）— **¥58.25/月** · [查看](https://vps0.cc/plan/lisahost-174)
-- **新补货** · 丽萨主机 (LisaHost) `韩国双ISP家庭宽带静态住宅原生IP VPS - 特价年付版`（韩国）— **¥58.25/月** · [查看](https://vps0.cc/plan/lisahost-134)
-- **新补货** · 丽萨主机 (LisaHost) `越南双ISP原生住宅家宽IP VPS - 特价年付版`（越南）— **¥58.25/月** · [查看](https://vps0.cc/plan/lisahost-196)
+- **新补货** · 桔子数据 `美国双ISP住宅云主机◆2核 2GB A型`（美国）— **¥38.00/月** · [查看](https://vps0.cc/plan/95vps-l6j0xj)
 
 ## 当前官网特惠（Deals）
 
