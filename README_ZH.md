@@ -7,7 +7,7 @@
 <h1 align="center">Awesome VPS Stock</h1>
 
 <p align="center">
-  每 12 小时自动同步全球 <strong>491 家厂商 / 15203 款套餐</strong>（当前有货 <strong>12407</strong> 款），统一折算月付人民币（<code>2026-12-30 10:37</code> UTC+8）；附带一行 <code>curl vps0.cc/ip</code> 纯净度检测与免费 GitHub Actions 补货盯盘。
+  每 12 小时自动同步全球 <strong>491 家厂商 / 15203 款套餐</strong>（当前有货 <strong>12375</strong> 款），统一折算月付人民币（<code>2026-12-30 16:34</code> UTC+8）；附带一行 <code>curl vps0.cc/ip</code> 纯净度检测与免费 GitHub Actions 补货盯盘。
 </p>
 
 <p align="center">
@@ -25,8 +25,8 @@
   <a href="https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml"><img src="https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml/badge.svg" alt="Auto Update"></a>
   <img src="https://img.shields.io/badge/Providers-491-1d4ed8?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Plans-15203-0f766e?style=flat-square" alt="Plans">
-  <img src="https://img.shields.io/badge/In%20Stock-12407-15803d?style=flat-square" alt="In Stock">
-  <img src="https://img.shields.io/badge/Updated-2026--12--30%2010%3A37-475569?style=flat-square" alt="Updated">
+  <img src="https://img.shields.io/badge/In%20Stock-12375-15803d?style=flat-square" alt="In Stock">
+  <img src="https://img.shields.io/badge/Updated-2026--12--30%2016%3A34-475569?style=flat-square" alt="Updated">
 </p>
 
 ---
@@ -186,7 +186,11 @@ Windows PowerShell 请用 `irm vps0.cc/ip` · 脚本传参：`bash <(curl -sL vp
 
 > 完整记录：[docs/daily-movers.md](./docs/daily-movers.md) · RSS：`https://raw.githubusercontent.com/e-laniakea/awesome-vps-stock/main/feed.xml`
 
-- **新补货** · 桔子数据 `美国双ISP住宅云主机◆2核 2GB A型`（美国）— **¥38.00/月** · [查看](https://vps0.cc/plan/95vps-l6j0xj)
+- **新补货** · Cherry Servers `Cloud VPS 1 (Gen 2)`（新加坡）— **¥21.36/月** · [查看](https://vps0.cc/plan/social-cherryservers-899-4)
+- **新补货** · 慈云数据 `香港CN2+CTG精品十一区`（香港）— **¥35.00/月** · [查看](https://vps0.cc/plan/zovps-1cukgh8)
+- **新补货** · 慈云数据 `香港CN2+CTG精品十区`（香港）— **¥35.00/月** · [查看](https://vps0.cc/plan/zovps-1sjhnxs)
+- **新补货** · 丽萨主机 (LisaHost) `越南双ISP原生住宅家宽IP VPS - 特价年付版`（越南）— **¥58.25/月** · [查看](https://vps0.cc/plan/lisahost-196)
+- **新补货** · 丽萨主机 (LisaHost) `香港iCable双ISP原生住宅IP VPS - 特价年付版`（香港）— **¥58.25/月** · [查看](https://vps0.cc/plan/lisahost-188)
 
 ---
 

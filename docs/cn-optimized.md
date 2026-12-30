@@ -2,7 +2,7 @@
 
 [中文总榜](../README_ZH.md) · [English](../README.md) · [vps0.cc](https://vps0.cc/) · [CN2 GIA](https://vps0.cc/vps/cn2-gia) · [AS9929](https://vps0.cc/vps/as9929) · [CMIN2](https://vps0.cc/vps/cmin2) · [台湾 HiNet](https://vps0.cc/vps/tw-hinet)
 
-> 更新：`2026-12-30 10:37`（UTC+8）｜ 收录 `30` 款
+> 更新：`2026-12-30 16:34`（UTC+8）｜ 收录 `30` 款
 
 中国大陆方向直连或回程优化且当前有货的套餐，含实测延迟。
 
@@ -37,4 +37,4 @@
 | 27 | [ACEBGP](https://vps0.cc/provider/acebgp) · [HK-CN2GIA-Core](https://vps0.cc/plan/store-acebgp-sku-76) | 香港 | 1G 20G · 5Mbps | CN2 GIA · CN2 · 86ms | **¥49**/月 |
 | 28 | [烟火云](https://vps0.cc/provider/yanhuoidc) · [德国9929云 \| 4核-4G-1024M](https://vps0.cc/plan/yanhuoidc-i7h1ck) | 德国 | 4C 4G 80G · 1500G | AS9929 · 428ms | **¥60**/月 |
 | 29 | [烟火云](https://vps0.cc/provider/yanhuoidc) · [德国9929云 \| 4核-8G-1024M](https://vps0.cc/plan/yanhuoidc-qhx67c) | 德国 | 4C 8G 100G · 2000G | AS9929 · 428ms | **¥85**/月 |
-| 30 | [烟火云](https://vps0.cc/provider/yanhuoidc) · [德国9929云 \| 8核-8G-1024M](https://vps0.cc/plan/yanhuoidc-1ymoy1g) | 德国 | 8C 8G 120G · 2500G | AS9929 · 428ms | **¥115**/月 |
+| 30 | [烟火云](https://vps0.cc/provider/yanhuoidc) · [德国9929云 \| 8核-16G-1024M](https://vps0.cc/plan/yanhuoidc-yhu25) | 德国 | 8C 16G 160G · 3000G | AS9929 · 428ms | **¥170**/月 |

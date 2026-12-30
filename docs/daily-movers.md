@@ -2,11 +2,16 @@
 
 [中文总榜](../README_ZH.md) · [English](../README.md) · [捡漏区](https://vps0.cc/deals) · [Atom RSS](../feed.xml)
 
-> 更新：`2026-12-30 10:37`（UTC+8）
+> 更新：`2026-12-30 16:34`（UTC+8）
 
 ## 新补货 & 降价机型
 
-- **新补货** · 桔子数据 `美国双ISP住宅云主机◆2核 2GB A型`（美国）— **¥38.00/月** · [查看](https://vps0.cc/plan/95vps-l6j0xj)
+- **新补货** · Cherry Servers `Cloud VPS 1 (Gen 2)`（新加坡）— **¥21.36/月** · [查看](https://vps0.cc/plan/social-cherryservers-899-4)
+- **新补货** · 慈云数据 `香港CN2+CTG精品十一区`（香港）— **¥35.00/月** · [查看](https://vps0.cc/plan/zovps-1cukgh8)
+- **新补货** · 慈云数据 `香港CN2+CTG精品十区`（香港）— **¥35.00/月** · [查看](https://vps0.cc/plan/zovps-1sjhnxs)
+- **新补货** · 丽萨主机 (LisaHost) `越南双ISP原生住宅家宽IP VPS - 特价年付版`（越南）— **¥58.25/月** · [查看](https://vps0.cc/plan/lisahost-196)
+- **新补货** · 丽萨主机 (LisaHost) `香港iCable双ISP原生住宅IP VPS - 特价年付版`（香港）— **¥58.25/月** · [查看](https://vps0.cc/plan/lisahost-188)
+- **新补货** · GreenCloud `KVMJP-2 (IIJ)`（日本·东京）— **¥66.74/月** · [查看](https://vps0.cc/plan/store-greencloud-no33xd)
 
 ## 当前官网特惠（Deals）
 
@@ -15,13 +20,13 @@
 | 1 | [RackNerd](https://vps0.cc/provider/racknerd) · [1 GB KVM VPS](https://vps0.cc/deals?q=RackNerd) | 全球 | 1C 1G 20G | — | **¥12.23**/月 ($21.99/年) |
 | 2 | [SoftShellWeb](https://vps0.cc/provider/softshellweb) · [LXC - IPv6 Only](https://vps0.cc/plan/store-softshellweb-ulcsqy) | 美国·洛杉矶 | 1C 1G 15G · 750 GB | 仅 IPv6 | **¥5.53**/月 ($9.95/年) |
 | 3 | [LiteServer](https://vps0.cc/provider/liteserver) · [BF2026-STOR-2.5T](https://vps0.cc/deals?q=LiteServer) | 荷兰 | 2C 3G 2560G | — | **¥55.76**/月 (€94/年) |
-| 4 | [GreenCloud](https://vps0.cc/provider/greencloud) · [BudgetKVMCUK-3](https://vps0.cc/deals?q=GreenCloud) | 英国·考文垂 | 4C 8G 60G | — | **¥25.03**/月 ($45/年) |
-| 5 | [Servarica](https://vps0.cc/provider/servarica) · [V2 Shared SLIM Slice 2](https://vps0.cc/plan/store-servarica-sku-698) | 加拿大·蒙特利尔 | 2C 2G 60G · 250mbps | — | **¥26.7**/月 ($4/月) |
-| 6 | [Netcup](https://vps0.cc/provider/netcup) · [VPS 500 G12.5](https://vps0.cc/deals?q=Netcup) | 德国 | 2C 4G 64G | — | **¥58.8**/月 (€8.26/月(首期)) |
-| 7 | [LuraHosting](https://vps0.cc/provider/lurahosting) · [VPS Starter](https://vps0.cc/plan/lurahosting-configured-2-4-30-sao-paulo) | 巴西·São Paulo | 2C 4G 30G · 不限 | — | **¥74.29**/月 (BRL 54.4/月(首期)) |
-| 8 | [HOSTAFRICA](https://vps0.cc/provider/hostafrica) · [Linux Cloud C1](https://vps0.cc/plan/hostafrica-south-africa-c1) | 南非 | 1C 1G 20G · 不限 | — | **¥46.6**/月 (R65/月(首期)) |
-| 9 | [RackNerd](https://vps0.cc/provider/racknerd) · [2 GB KVM VPS](https://vps0.cc/deals?q=RackNerd) | 全球 | 2C 2G 35G | — | **¥20.02**/月 ($35.99/年) |
-| 10 | [SoftShellWeb](https://vps0.cc/provider/softshellweb) · [LXC - Two IPv6 Only](https://vps0.cc/plan/store-softshellweb-q6p4j4) | 美国·洛杉矶 | 2C 2G 30G · 2500 GB | 仅 IPv6 | **¥8.87**/月 ($15.95/年) |
+| 4 | [Servarica](https://vps0.cc/provider/servarica) · [V2 Shared SLIM Slice 2](https://vps0.cc/plan/store-servarica-sku-698) | 加拿大·蒙特利尔 | 2C 2G 60G · 250mbps | — | **¥26.7**/月 ($4/月) |
+| 5 | [Netcup](https://vps0.cc/provider/netcup) · [VPS 500 G12.5](https://vps0.cc/deals?q=Netcup) | 德国 | 2C 4G 64G | — | **¥58.8**/月 (€8.26/月(首期)) |
+| 6 | [LuraHosting](https://vps0.cc/provider/lurahosting) · [VPS Starter](https://vps0.cc/plan/lurahosting-configured-2-4-30-sao-paulo) | 巴西·São Paulo | 2C 4G 30G · 不限 | — | **¥74.29**/月 (BRL 54.4/月(首期)) |
+| 7 | [HOSTAFRICA](https://vps0.cc/provider/hostafrica) · [Linux Cloud C1](https://vps0.cc/plan/hostafrica-south-africa-c1) | 南非 | 1C 1G 20G · 不限 | — | **¥46.6**/月 (R65/月(首期)) |
+| 8 | [RackNerd](https://vps0.cc/provider/racknerd) · [2 GB KVM VPS](https://vps0.cc/deals?q=RackNerd) | 全球 | 2C 2G 35G | — | **¥20.02**/月 ($35.99/年) |
+| 9 | [SoftShellWeb](https://vps0.cc/provider/softshellweb) · [LXC - Two IPv6 Only](https://vps0.cc/plan/store-softshellweb-q6p4j4) | 美国·洛杉矶 | 2C 2G 30G · 2500 GB | 仅 IPv6 | **¥8.87**/月 ($15.95/年) |
+| 10 | [LiteServer](https://vps0.cc/provider/liteserver) · [BF2026-STOR-5T](https://vps0.cc/deals?q=LiteServer) | 荷兰 | 4C 6G 5120G | — | **¥111.53**/月 (€188/年) |
 | 11 | [LaLa IDC](https://vps0.cc/provider/lalaidc) · [德國\|kvm\|v4NAT\|獨立v6](https://vps0.cc/plan/expwh-lalaidc-sku-197) | 德国 | 1C 0.375G · 1T | 独享 IP · 共享 IP | **¥4**/月 |
 | 12 | [SoftShellWeb](https://vps0.cc/provider/softshellweb) · [LXC-Ryzen-1](https://vps0.cc/plan/store-softshellweb-1pnzjfn) | 全球 | 1C 1G 15G · 1 TB | — | **¥6.65**/月 ($11.95/年) |
 | 13 | [Servitro](https://vps0.cc/provider/servitro) · [$1 Server](https://vps0.cc/plan/expwh-servitro-sku-53) | 德国·法兰克福 | 1C 1G 10G · 1 TB | — | **¥6.67**/月 ($12/年) |
