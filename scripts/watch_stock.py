@@ -64,7 +64,7 @@ def format_message(items: list[dict]) -> str:
         m = x.get("monthlyCny")
         price = f"¥{m:.2f}/月" if isinstance(m, (int, float)) else "—"
         pid = urllib.parse.quote(str(x.get("id") or ""), safe="")
-        lines.append(f"{idx}. [{prov}] {name} ({loc}) - {price} | {BASE_URL}/#overview?plan={pid}")
+        lines.append(f"{idx}. [{prov}] {name} ({loc}) - {price} | {BASE_URL}/plan/{pid}")
     return "\n".join(lines)
 
 
@@ -131,7 +131,7 @@ def main() -> int:
             pid = urllib.parse.quote(str(x.get("id") or ""), safe="")
             m = f"¥{x['monthlyCny']:.2f}" if isinstance(x.get("monthlyCny"), (int, float)) else "—"
             md_lines.append(
-                f"| {idx} | {x.get('providerName')} | {x.get('name')} | {x.get('country') or ''} | {m} | [查看]({BASE_URL}/#overview?plan={pid}) |"
+                f"| {idx} | {x.get('providerName')} | {x.get('name')} | {x.get('country') or ''} | {m} | [查看]({BASE_URL}/plan/{pid}) |"
             )
         Path(summary_file).write_text("\n".join(md_lines) + "\n", encoding="utf-8")
 

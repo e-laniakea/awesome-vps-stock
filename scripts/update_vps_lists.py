@@ -262,13 +262,13 @@ def provider_link(item: dict) -> str:
     raw_name = str(item.get("providerName") or item.get("brand") or item.get("provider") or "Unknown")
     short = re.sub(r"\s*\([^)]*\)$", "", raw_name).strip() or raw_name
     name = md_escape(truncate(short, 18))
-    return f"[{name}]({BASE_URL}/providers/{pid})" if pid else name
+    return f"[{name}]({BASE_URL}/provider/{pid})" if pid else name
 
 
 def plan_href(item: dict) -> str:
     if item.get("planId") or (item.get("id") and not item.get("buyPath", "").startswith("/go/deal/")):
         pid = urllib.parse.quote(str(item.get("planId") or item.get("id") or ""), safe="")
-        return f"{BASE_URL}/#overview?plan={pid}"
+        return f"{BASE_URL}/plan/{pid}"
     q = urllib.parse.quote(str(item.get("brand") or item.get("name") or ""), safe="")
     return f"{BASE_URL}/deals?q={q}" if q else f"{BASE_URL}/deals"
 
@@ -287,6 +287,14 @@ def is_niche_ip(item: dict) -> bool:
         return True
     name = str(item.get("name") or "")
     return bool(NICHE_IP_RE.search(name))
+
+
+def prefer_standard_ipv4(items: list[dict], limit: int = 30) -> list[dict]:
+    standard = [x for x in items if not is_niche_ip(x)]
+    if len(standard) >= limit:
+        return standard[:limit]
+    niche = [x for x in items if is_niche_ip(x)]
+    return (standard + niche)[:limit]
 
 
 def select_top50(candidates: list[dict], max_monthly_cny: float = 120.0) -> list[dict]:
@@ -396,9 +404,9 @@ def build_movers_block(
             pid = urllib.parse.quote(str(item.get("id") or ""), safe="")
             loc = md_escape(fmt_location(item, lang))
             if lang == "en":
-                lines.append(f"- **Drop -{pct:.0f}%** · {md_escape(prov)} `{name}` ({loc}) — ¥{prev_m:.2f} -> **¥{curr_m:.2f}/mo** · [View]({BASE_URL}/#overview?plan={pid})")
+                lines.append(f"- **Drop -{pct:.0f}%** · {md_escape(prov)} `{name}` ({loc}) — ¥{prev_m:.2f} -> **¥{curr_m:.2f}/mo** · [View]({BASE_URL}/plan/{pid})")
             else:
-                lines.append(f"- **降价 -{pct:.0f}%** · {md_escape(prov)} `{name}`（{loc}）— ¥{prev_m:.2f} -> **¥{curr_m:.2f}/月** · [查看]({BASE_URL}/#overview?plan={pid})")
+                lines.append(f"- **降价 -{pct:.0f}%** · {md_escape(prov)} `{name}`（{loc}）— ¥{prev_m:.2f} -> **¥{curr_m:.2f}/月** · [查看]({BASE_URL}/plan/{pid})")
         for item in restocks:
             if len(lines) >= limit:
                 break
@@ -410,9 +418,9 @@ def build_movers_block(
             loc = md_escape(fmt_location(item, lang))
             curr_m = item.get("monthlyCny")
             if lang == "en":
-                lines.append(f"- **Restock** · {md_escape(prov)} `{name}` ({loc}) — **¥{curr_m:.2f}/mo** · [View]({BASE_URL}/#overview?plan={pid})")
+                lines.append(f"- **Restock** · {md_escape(prov)} `{name}` ({loc}) — **¥{curr_m:.2f}/mo** · [View]({BASE_URL}/plan/{pid})")
             else:
-                lines.append(f"- **新补货** · {md_escape(prov)} `{name}`（{loc}）— **¥{curr_m:.2f}/月** · [查看]({BASE_URL}/#overview?plan={pid})")
+                lines.append(f"- **新补货** · {md_escape(prov)} `{name}`（{loc}）— **¥{curr_m:.2f}/月** · [查看]({BASE_URL}/plan/{pid})")
     if not lines and deals:
         for d in deals:
             if len(lines) >= limit:
@@ -443,23 +451,40 @@ def render_zh_readme(
     drops: list[dict],
     deals: list[dict],
 ) -> str:
-    providers = summary.get("providers", 542)
-    plans = summary.get("plans", 13600)
+    providers = summary.get("providers", 491)
+    plans = summary.get("plans", 15200)
     available = summary.get("available", len(top50))
 
-    return f"""# Awesome VPS Stock
+    return f"""<p align="center">
+  <a href="https://vps0.cc/">
+    <img src="./assets/logo.svg" alt="VPS0.cc" width="72" height="72" />
+  </a>
+</p>
 
-**[English](./README.md)** · [vps0.cc](https://vps0.cc/) · [厂商档案](https://vps0.cc/providers) · [捡漏区](https://vps0.cc/deals) · [IP 纯净度](https://vps0.cc/ipcheck) · [线路测评](https://vps0.cc/reviews) · [Atom RSS](./feed.xml)
+<h1 align="center">Awesome VPS Stock</h1>
 
-[![Auto Update]({REPO_URL}/actions/workflows/update-vps-stock.yml/badge.svg)]({REPO_URL}/actions/workflows/update-vps-stock.yml)
-![Providers](https://img.shields.io/badge/Providers-{providers}-1d4ed8?style=flat-square)
-![Plans](https://img.shields.io/badge/Plans-{plans}-0f766e?style=flat-square)
-![In Stock](https://img.shields.io/badge/In%20Stock-{available}-15803d?style=flat-square)
-![Updated](https://img.shields.io/badge/Updated-{urllib.parse.quote(updated_bj.replace('-', '--'))}-475569?style=flat-square)
+<p align="center">
+  每 12 小时自动同步全球 <strong>{providers} 家厂商 / {plans} 款套餐</strong>（当前有货 <strong>{available}</strong> 款），统一折算月付人民币（<code>{updated_bj}</code> UTC+8）；附带一行 <code>curl vps0.cc/ip</code> 纯净度检测与免费 GitHub Actions 补货盯盘。
+</p>
 
-每 12 小时自动同步全球 **{providers} 家厂商 / {plans} 款套餐**（当前有货 **{available}** 款），统一折算为月付人民币（`{updated_bj}` UTC+8）；附带一行 SSH 查 IP 纯净度脚本与免费 GitHub Actions 补货盯盘模板。
+<p align="center">
+  <a href="./README.md"><strong>English</strong></a> ·
+  <a href="https://vps0.cc/">vps0.cc</a> ·
+  <a href="https://vps0.cc/providers">厂商档案</a> ·
+  <a href="https://vps0.cc/deals">捡漏区</a> ·
+  <a href="https://vps0.cc/ipcheck">IP 纯净度</a> ·
+  <a href="https://vps0.cc/reviews">线路测评</a> ·
+  <a href="https://vps0.cc/guides">选购指南</a> ·
+  <a href="./feed.xml">Atom RSS</a>
+</p>
 
-交互筛选、历史价格与厂商点评直接用主站 **[vps0.cc](https://vps0.cc/)**。
+<p align="center">
+  <a href="{REPO_URL}/actions/workflows/update-vps-stock.yml"><img src="{REPO_URL}/actions/workflows/update-vps-stock.yml/badge.svg" alt="Auto Update"></a>
+  <img src="https://img.shields.io/badge/Providers-{providers}-1d4ed8?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Plans-{plans}-0f766e?style=flat-square" alt="Plans">
+  <img src="https://img.shields.io/badge/In%20Stock-{available}-15803d?style=flat-square" alt="In Stock">
+  <img src="https://img.shields.io/badge/Updated-{urllib.parse.quote(updated_bj.replace('-', '--'))}-475569?style=flat-square" alt="Updated">
+</p>
 
 ---
 
@@ -481,7 +506,7 @@ Windows PowerShell 请用 `irm vps0.cc/ip` · 脚本传参：`bash <(curl -sL vp
 │ Location   AU · Queensland · Brisbane
 │ ASN / Org  AS13335 · Cloudflare, Inc.
 │ Type       Native · Hosting
-│ Risk       ██░░░░░░░░  18/100 · Low
+│ Risk       █░░░░░░░░░  12/100 · Low
 │ Blocklist  ✓ Clean (0/2 checked)
 │ AI Access  ✓ Claude   ✓ OpenAI   ✓ Gemini
 │ Report     https://vps0.cc/ipcheck?ip=1.1.1.1
@@ -550,7 +575,7 @@ Windows PowerShell 请用 `irm vps0.cc/ip` · 脚本传参：`bash <(curl -sL vp
 
 ## 厂商接入与社区
 
-- 欢迎厂商或用户提交公开定价页 / JSON 源（已通过 Issue 接入 TovaHub、Zenyx 等官方目录）：[Submit Provider]({REPO_URL}/issues/new?template=submit-provider.yml)
+- 欢迎厂商或用户提交公开定价页 / JSON 源（已通过 Issue 接入 TovaHub、Zenyx、Adapt Cloud、FREAKHOSTING 等官方目录）：[Submit Provider]({REPO_URL}/issues/new?template=submit-provider.yml)
 - 投递线路或 IP 实测：[Benchmark Report]({REPO_URL}/issues/new?template=benchmark-report.yml) · [Discussions]({REPO_URL}/discussions) · [Telegram 群](https://t.me/+EPmM0bqTmSJkNDk1)
 
 数据同步自 [vps0.cc](https://vps0.cc/)，下单前请以厂商结账页为准。
@@ -566,23 +591,40 @@ def render_en_readme(
     drops: list[dict],
     deals: list[dict],
 ) -> str:
-    providers = summary.get("providers", 542)
-    plans = summary.get("plans", 13600)
+    providers = summary.get("providers", 491)
+    plans = summary.get("plans", 15200)
     available = summary.get("available", len(top50))
 
-    return f"""# Awesome VPS Stock
+    return f"""<p align="center">
+  <a href="https://vps0.cc/">
+    <img src="./assets/logo.svg" alt="VPS0.cc" width="72" height="72" />
+  </a>
+</p>
 
-**[简体中文](./README_ZH.md)** · [vps0.cc](https://vps0.cc/) · [Providers](https://vps0.cc/providers) · [Deals](https://vps0.cc/deals) · [IP Check](https://vps0.cc/ipcheck) · [Reviews](https://vps0.cc/reviews) · [Atom RSS](./feed.xml)
+<h1 align="center">Awesome VPS Stock</h1>
 
-[![Auto Update]({REPO_URL}/actions/workflows/update-vps-stock.yml/badge.svg)]({REPO_URL}/actions/workflows/update-vps-stock.yml)
-![Providers](https://img.shields.io/badge/Providers-{providers}-1d4ed8?style=flat-square)
-![Plans](https://img.shields.io/badge/Plans-{plans}-0f766e?style=flat-square)
-![In Stock](https://img.shields.io/badge/In%20Stock-{available}-15803d?style=flat-square)
-![Updated](https://img.shields.io/badge/Updated-{urllib.parse.quote(updated_utc.replace('-', '--'))}-475569?style=flat-square)
+<p align="center">
+  Twice-daily verified <code>in-stock</code> VPS index across <strong>{providers} providers / {plans} plans</strong> (<strong>{available}</strong> in stock as of <code>{updated_utc}</code> UTC) — plus a one-line <code>curl vps0.cc/ip</code> purity checker and a free GitHub Actions stock watcher.
+</p>
 
-Twice-daily verified `in-stock` VPS index across **{providers} providers / {plans} plans** (**{available}** in stock as of `{updated_utc}` UTC), normalized to monthly cost — plus a one-line SSH IP purity checker and a free GitHub Actions stock watcher.
+<p align="center">
+  <a href="./README_ZH.md"><strong>简体中文</strong></a> ·
+  <a href="https://vps0.cc/">vps0.cc</a> ·
+  <a href="https://vps0.cc/providers">Providers</a> ·
+  <a href="https://vps0.cc/deals">Deals</a> ·
+  <a href="https://vps0.cc/ipcheck">IP Check</a> ·
+  <a href="https://vps0.cc/reviews">Reviews</a> ·
+  <a href="https://vps0.cc/guides">Guides</a> ·
+  <a href="./feed.xml">Atom RSS</a>
+</p>
 
-For live filtering, price history, and provider reviews, use **[vps0.cc](https://vps0.cc/)**.
+<p align="center">
+  <a href="{REPO_URL}/actions/workflows/update-vps-stock.yml"><img src="{REPO_URL}/actions/workflows/update-vps-stock.yml/badge.svg" alt="Auto Update"></a>
+  <img src="https://img.shields.io/badge/Providers-{providers}-1d4ed8?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Plans-{plans}-0f766e?style=flat-square" alt="Plans">
+  <img src="https://img.shields.io/badge/In%20Stock-{available}-15803d?style=flat-square" alt="In Stock">
+  <img src="https://img.shields.io/badge/Updated-{urllib.parse.quote(updated_utc.replace('-', '--'))}-475569?style=flat-square" alt="Updated">
+</p>
 
 ---
 
@@ -604,7 +646,7 @@ Windows PowerShell: `irm vps0.cc/ip` · Script flags: `bash <(curl -sL vps0.cc/i
 │ Location   AU · Queensland · Brisbane
 │ ASN / Org  AS13335 · Cloudflare, Inc.
 │ Type       Native · Hosting
-│ Risk       ██░░░░░░░░  18/100 · Low
+│ Risk       █░░░░░░░░░  12/100 · Low
 │ Blocklist  ✓ Clean (0/2 checked)
 │ AI Access  ✓ Claude   ✓ OpenAI   ✓ Gemini
 │ Report     https://vps0.cc/ipcheck?ip=1.1.1.1
@@ -666,7 +708,7 @@ Standard IPv4 plans only, capped at 2 plans per provider. Full live catalog & pr
 
 ## Providers & Community
 
-- Hosting providers can submit public pricing pages or JSON feeds via [Submit Provider]({REPO_URL}/issues/new?template=submit-provider.yml) (already integrated via Issues: TovaHub, Zenyx, and {providers}+ providers).
+- Hosting providers can submit public pricing pages or JSON feeds via [Submit Provider]({REPO_URL}/issues/new?template=submit-provider.yml) (already integrated via Issues: TovaHub, Zenyx, Adapt Cloud, FREAKHOSTING — {providers} providers tracked).
 - Share benchmarks / IP reports: [Benchmark Report]({REPO_URL}/issues/new?template=benchmark-report.yml) · [Discussions]({REPO_URL}/discussions) · [Telegram](https://t.me/+EPmM0bqTmSJkNDk1)
 
 Data synced from [vps0.cc](https://vps0.cc/); always verify final pricing and stock at checkout.
@@ -866,12 +908,12 @@ def main() -> int:
     cn_opt = (cn_data or {}).get("items") or prev.get("cnOptimized") or []
 
     time.sleep(REQUEST_GAP_SECONDS)
-    native_data = fetch_json(f"{BASE_URL}/api/stock?status=in&preset=native-ip&sort=monthly&page=1&pageSize=30", required=False)
-    native_ip = (native_data or {}).get("items") or prev.get("nativeIp") or []
+    native_data = fetch_json(f"{BASE_URL}/api/stock?status=in&preset=native-ip&sort=monthly&page=1&pageSize=50", required=False)
+    native_ip = prefer_standard_ipv4((native_data or {}).get("items") or prev.get("nativeIp") or [], limit=30)
 
     time.sleep(REQUEST_GAP_SECONDS)
-    budget_data = fetch_json(f"{BASE_URL}/api/stock?status=in&budget=35&sort=default&page=1&pageSize=30", required=False)
-    budget = (budget_data or {}).get("items") or prev.get("budget") or []
+    budget_data = fetch_json(f"{BASE_URL}/api/stock?status=in&budget=35&sort=default&page=1&pageSize=50", required=False)
+    budget = prefer_standard_ipv4((budget_data or {}).get("items") or prev.get("budget") or [], limit=30)
 
     time.sleep(REQUEST_GAP_SECONDS)
     deals_data = fetch_json(f"{BASE_URL}/api/deals?page=1&pageSize=20", required=False)
