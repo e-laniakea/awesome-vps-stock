@@ -2,7 +2,7 @@
 
 [中文总榜](../README_ZH.md) · [English](../README.md) · [vps0.cc](https://vps0.cc/) · [捡漏区](https://vps0.cc/deals)
 
-> 更新：`2026-12-31 04:25`（UTC+8）
+> 更新：`2026-12-31 16:33`（UTC+8）
 
 ## 日本 Japan
 
@@ -68,7 +68,7 @@
 | 12 | [宝乐云](https://vps0.cc/provider/baoleyun) · [美国CN2云—4核4G](https://vps0.cc/plan/baoleyun-2elzd0) | 美国 | 4C 4G | CN2 | **¥40**/月 |
 | 13 | [烟火云](https://vps0.cc/provider/yanhuoidc) · [美国CN2云 \| 2核-2G-500M](https://vps0.cc/plan/yanhuoidc-1ttav56) | 美国 | 2C 2G 60G · 512G | CN2 · 297ms | **¥35**/月 |
 | 14 | [OneTechCloud](https://vps0.cc/provider/onetechcloud) · [US9929 2C4G](https://vps0.cc/plan/onetechcloud-wpwf4l) | 美国 | 2C 4G 40G · 2500 GB | AS9929 | **¥80**/月 |
-| 15 | [烟火云](https://vps0.cc/provider/yanhuoidc) · [美国CN2云 \| 2核-4G-500M](https://vps0.cc/plan/yanhuoidc-1al4w8g) | 美国 | 2C 4G 70G · 512G | CN2 · 297ms | **¥50**/月 |
+| 15 | [丽萨主机](https://vps0.cc/provider/lisahost) · [美国9929精品网络 - 双ISP家宽住宅美国原生IP](https://vps0.cc/plan/lisahost-61) | 美国·洛杉矶 | 1C 1G 10G · 600GB月 | AS9929 · 原生 IP | **¥41.58**/月 (¥499/年) |
 
 ## 新加坡 Singapore
 
@@ -79,15 +79,15 @@
 | 1 | [BandwagonHost](https://vps0.cc/provider/bandwagonhost) · [SPECIAL 40G KVM PROMO V5 - SI…](https://vps0.cc/plan/social-bandwagonhost-173-sg-8) | 新加坡·Singapo… | 2C 2G 40G · 500 GB | CN2 GIA · CN2 | **¥333.15**/月 ($49.99/月) |
 | 2 | [BackWaves](https://vps0.cc/provider/backwaves) · [SG \| SIN \| Global 01](https://vps0.cc/plan/expwh-backwaves-sku-60) | 新加坡 | 1C 1G 8G · 1000 Mbps | BGP · 固定 IP · 124ms | **¥25.41**/月 (起HK$29.9/月) |
 | 3 | [BackWaves](https://vps0.cc/provider/backwaves) · [SG \| SIN \| Global 02](https://vps0.cc/plan/expwh-backwaves-sku-61) | 新加坡 | 2C 1G 10G · 2000 Mbps | BGP · 固定 IP · 124ms | **¥50.91**/月 (起HK$59.9/月) |
-| 4 | [ExtraVM](https://vps0.cc/provider/extravm) · [1GB RAM](https://vps0.cc/plan/store-extravm-18nmnur) | 新加坡 | 1C 1G 15G · 1TB | 278ms | **¥33.32**/月 ($5/月) |
-| 5 | [ExtraVM](https://vps0.cc/provider/extravm) · [2GB RAM](https://vps0.cc/plan/store-extravm-e55hc2) | 新加坡 | 1C 2G 30G · 2TB | 278ms | **¥53.31**/月 ($8/月) |
-| 6 | [BandwagonHost](https://vps0.cc/provider/bandwagonhost) · [SPECIAL 80G KVM PROMO V5 - SI…](https://vps0.cc/plan/social-bandwagonhost-174-sg-8) | 新加坡·Singapo… | 4C 4G 80G · 1000 GB | CN2 GIA · CN2 | **¥579.72**/月 ($86.99/月) |
-| 7 | [ExtraVM](https://vps0.cc/provider/extravm) · [3GB RAM](https://vps0.cc/plan/store-extravm-2zm3x) | 新加坡 | 2C 3G 45G · 3TB | 278ms | **¥79.97**/月 ($12/月) |
-| 8 | [BackWaves](https://vps0.cc/provider/backwaves) · [SG \| SIN \| Global 03](https://vps0.cc/plan/expwh-backwaves-sku-62) | 新加坡 | 3C 2G 15G · 3000 Mbps | BGP · 固定 IP · 124ms | **¥101.91**/月 (起HK$119.9/月) |
-| 9 | [Misaka Network](https://vps0.cc/provider/misaka) · [S3N-1C1G](https://vps0.cc/plan/misaka-singapore-s3n-1c1g-premium) | 新加坡 | 1C 1G 16G · 1 TB | 339ms | **¥66.64**/月 ($10/月) |
-| 10 | [Cherry Servers](https://vps0.cc/provider/cherryservers) · [Cloud VPS 1 (Gen 2)](https://vps0.cc/plan/social-cherryservers-899-4) | 新加坡 | 1C 1G 20G · 1TB | — | **¥21.25**/月 (起€3/月) |
-| 11 | [UQIDC](https://vps0.cc/provider/uqidc) · [新加坡-1G](https://vps0.cc/plan/uqidc-15pvybx) | 新加坡 | 1C 1G 20G · 1TB | — | **¥25**/月 |
-| 12 | [TooServer](https://vps0.cc/provider/tooserver) · [新加坡 8vCore-EPYC VPS 16G/160G…](https://vps0.cc/plan/tooserver-singapore-vps-4776) | 新加坡 | 8C 16G 160G · 不限 | 独享 IP · 原生 IP · 126ms | **¥599**/月 |
-| 13 | [TovaHub](https://vps0.cc/provider/tovahub) · [Core 4](https://vps0.cc/plan/tovahub-v153-sin) | 新加坡 | 4C 8G 100G · 不限 (Fair Us… | — | **¥94.63**/月 ($14.2/月) |
-| 14 | [Akamai Cloud](https://vps0.cc/provider/linode) · [Nanode 1GB](https://vps0.cc/plan/linode-ap-south-g6-nanode-1) | 新加坡·Singapo… | 1C 1G 25G · 1000 GB | — | **¥33.32**/月 ($5/月) |
-| 15 | [Vultr](https://vps0.cc/provider/vultr) · [vc2-1c-1gb](https://vps0.cc/plan/vultr-sgp-vc2-1c-1gb) | 新加坡·Singapo… | 1C 1G 25G · 1024 GB | — | **¥33.32**/月 ($5/月) |
+| 4 | [BandwagonHost](https://vps0.cc/provider/bandwagonhost) · [SPECIAL 80G KVM PROMO V5 - SI…](https://vps0.cc/plan/social-bandwagonhost-174-sg-8) | 新加坡·Singapo… | 4C 4G 80G · 1000 GB | CN2 GIA · CN2 | **¥579.72**/月 ($86.99/月) |
+| 5 | [BackWaves](https://vps0.cc/provider/backwaves) · [SG \| SIN \| Global 03](https://vps0.cc/plan/expwh-backwaves-sku-62) | 新加坡 | 3C 2G 15G · 3000 Mbps | BGP · 固定 IP · 124ms | **¥101.91**/月 (起HK$119.9/月) |
+| 6 | [Misaka Network](https://vps0.cc/provider/misaka) · [S3N-1C1G](https://vps0.cc/plan/misaka-singapore-s3n-1c1g-premium) | 新加坡 | 1C 1G 16G · 1 TB | 339ms | **¥66.64**/月 ($10/月) |
+| 7 | [Cherry Servers](https://vps0.cc/provider/cherryservers) · [Cloud VPS 1 (Gen 2)](https://vps0.cc/plan/social-cherryservers-899-4) | 新加坡 | 1C 1G 20G · 1TB | — | **¥21.25**/月 (起€3/月) |
+| 8 | [UQIDC](https://vps0.cc/provider/uqidc) · [新加坡-1G](https://vps0.cc/plan/uqidc-15pvybx) | 新加坡 | 1C 1G 20G · 1TB | — | **¥25**/月 |
+| 9 | [TooServer](https://vps0.cc/provider/tooserver) · [新加坡 8vCore-EPYC VPS 16G/160G…](https://vps0.cc/plan/tooserver-singapore-vps-4776) | 新加坡 | 8C 16G 160G · 不限 | 独享 IP · 原生 IP · 126ms | **¥599**/月 |
+| 10 | [TovaHub](https://vps0.cc/provider/tovahub) · [Core 4](https://vps0.cc/plan/tovahub-v153-sin) | 新加坡 | 4C 8G 100G · 不限 (Fair Us… | — | **¥94.63**/月 ($14.2/月) |
+| 11 | [Akamai Cloud](https://vps0.cc/provider/linode) · [Nanode 1GB](https://vps0.cc/plan/linode-ap-south-g6-nanode-1) | 新加坡·Singapo… | 1C 1G 25G · 1000 GB | — | **¥33.32**/月 ($5/月) |
+| 12 | [Vultr](https://vps0.cc/provider/vultr) · [vc2-1c-1gb](https://vps0.cc/plan/vultr-sgp-vc2-1c-1gb) | 新加坡·Singapo… | 1C 1G 25G · 1024 GB | — | **¥33.32**/月 ($5/月) |
+| 13 | [GreenCloud](https://vps0.cc/provider/greencloud) · [KVMSG1-1](https://vps0.cc/plan/store-greencloud-1fe5tb4) | 新加坡 | 1C 1G 15G · 750GB | 132ms | **¥39.99**/月 ($6/月) |
+| 14 | [TovaHub](https://vps0.cc/provider/tovahub) · [Core 6](https://vps0.cc/plan/tovahub-v154-sin) | 新加坡 | 6C 12G 200G · 不限 (Fair Us… | — | **¥148.61**/月 ($22.3/月) |
+| 15 | [Vultr](https://vps0.cc/provider/vultr) · [vhp-1c-1gb-amd](https://vps0.cc/plan/vultr-sgp-vhp-1c-1gb-amd) | 新加坡·Singapo… | 1C 1G 25G · 2048 GB | — | **¥39.99**/月 ($6/月) |

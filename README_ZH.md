@@ -7,7 +7,7 @@
 <h1 align="center">Awesome VPS Stock</h1>
 
 <p align="center">
-  每 12 小时自动同步全球 <strong>491 家厂商 / 15203 款套餐</strong>（当前有货 <strong>12367</strong> 款），统一折算月付人民币（<code>2026-12-31 04:25</code> UTC+8）；附带一行 <code>curl vps0.cc/ip</code> 纯净度检测与免费 GitHub Actions 补货盯盘。
+  每 12 小时自动同步全球 <strong>491 家厂商 / 15203 款套餐</strong>（当前有货 <strong>12363</strong> 款），统一折算月付人民币（<code>2026-12-31 16:33</code> UTC+8）；附带一行 <code>curl vps0.cc/ip</code> 纯净度检测与免费 GitHub Actions 补货盯盘。
 </p>
 
 <p align="center">
@@ -25,8 +25,8 @@
   <a href="https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml"><img src="https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml/badge.svg" alt="Auto Update"></a>
   <img src="https://img.shields.io/badge/Providers-491-1d4ed8?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Plans-15203-0f766e?style=flat-square" alt="Plans">
-  <img src="https://img.shields.io/badge/In%20Stock-12367-15803d?style=flat-square" alt="In Stock">
-  <img src="https://img.shields.io/badge/Updated-2026--12--31%2004%3A25-475569?style=flat-square" alt="Updated">
+  <img src="https://img.shields.io/badge/In%20Stock-12363-15803d?style=flat-square" alt="In Stock">
+  <img src="https://img.shields.io/badge/Updated-2026--12--31%2016%3A33-475569?style=flat-square" alt="Updated">
 </p>
 
 ---
@@ -186,11 +186,11 @@ Windows PowerShell 请用 `irm vps0.cc/ip` · 脚本传参：`bash <(curl -sL vp
 
 > 完整记录：[docs/daily-movers.md](./docs/daily-movers.md) · RSS：`https://raw.githubusercontent.com/e-laniakea/awesome-vps-stock/main/feed.xml`
 
-- **新补货** · 烟火云 `日本轻量云 | 2核-2G-10M`（日本）— **¥24.00/月** · [查看](https://vps0.cc/plan/yanhuoidc-at7ytw)
-- **新补货** · 烟火云 `美国精品云 | 2核-2G-1024M`（美国）— **¥28.00/月** · [查看](https://vps0.cc/plan/yanhuoidc-1w7g8dh)
-- **新补货** · ExtraVM `1GB RAM`（新加坡）— **¥33.32/月** · [查看](https://vps0.cc/plan/store-extravm-18nmnur)
-- **新补货** · OneTechCloud `US4837 1C1G-双ISP`（美国）— **¥38.00/月** · [查看](https://vps0.cc/plan/onetechcloud-1pvc521)
-- **新补货** · ExtraVM `2GB RAM`（新加坡）— **¥53.31/月** · [查看](https://vps0.cc/plan/store-extravm-e55hc2)
+- **新补货** · Vultr `vhp-1c-1gb-amd`（新加坡·Singapo…）— **¥39.99/月** · [查看](https://vps0.cc/plan/vultr-sgp-vhp-1c-1gb-amd)
+- **新补货** · TovaHub `Core 6`（新加坡）— **¥148.61/月** · [查看](https://vps0.cc/plan/tovahub-v154-sin)
+- **新补货** · BackWaves `LAX | BGP | Global 01`（美国·洛杉矶）— **¥17.76/月** · [查看](https://vps0.cc/plan/expwh-backwaves-sku-15)
+- **新补货** · 桔子数据 `美国双ISP住宅云主机◆2核 2GB A型`（美国）— **¥38.00/月** · [查看](https://vps0.cc/plan/95vps-l6j0xj)
+- **新补货** · GreenCloud `KVMSG1-1`（新加坡）— **¥39.99/月** · [查看](https://vps0.cc/plan/store-greencloud-1fe5tb4)
 
 ---
 
