@@ -2,7 +2,7 @@
 
 [中文总榜](../README_ZH.md) · [English](../README.md) · [vps0.cc](https://vps0.cc/) · [捡漏区](https://vps0.cc/deals)
 
-> 更新：`2026-12-31 16:33`（UTC+8）｜ 收录 `30` 款
+> 更新：`2027-01-01 04:40`（UTC+8）｜ 收录 `30` 款
 
 全周期折算等效月付不超过 ¥35 的有货套餐。
 
@@ -28,7 +28,7 @@
 | 18 | [烟火云](https://vps0.cc/provider/yanhuoidc) · [日本轻量云 \| 2核-2G-10M](https://vps0.cc/plan/yanhuoidc-at7ytw) | 日本 | 2C 2G 40G · 10M | 118ms | **¥24**/月 |
 | 19 | [烟火云](https://vps0.cc/provider/yanhuoidc) · [美国CN2云 \| 2核-2G-15M](https://vps0.cc/plan/yanhuoidc-1hp9naf) | 美国 | 2C 2G 60G · 15M | CN2 | **¥30**/月 |
 | 20 | [BackWaves](https://vps0.cc/provider/backwaves) · [SG \| SIN \| Global 01](https://vps0.cc/plan/expwh-backwaves-sku-60) | 新加坡 | 1C 1G 8G · 1000 Mbps | BGP · 固定 IP · 124ms | **¥25.41**/月 (起HK$29.9/月) |
-| 21 | [DediOne](https://vps0.cc/provider/dedione) · [LAX.VPS.CMIN2.2C2G20G-Annual](https://vps0.cc/plan/store-dedione-1ny8ba8) | 美国·洛杉矶 | 2G 20G · 1TB | CMIN2 · 211ms | **¥33.32**/月 ($59.99/年) |
+| 21 | [DediOne](https://vps0.cc/provider/dedione) · [LAX.VPS.CMIN2.2C2G20G-Annual](https://vps0.cc/plan/store-dedione-1ny8ba8) | 美国·洛杉矶 | 2G 20G · 1TB | CMIN2 · 211ms | **¥33.31**/月 ($59.99/年) |
 | 22 | [桔子数据](https://vps0.cc/provider/95vps) · [德国双ISP住宅云主机◆2核 2GB A型](https://vps0.cc/plan/95vps-8xjyty) | 德国 | 2C 2G 40G · 不限 | 住宅 / 家宽 · 双 ISP | **¥30**/月 |
 | 23 | [BackWaves](https://vps0.cc/provider/backwaves) · [LAX \| BGP \| Global 01](https://vps0.cc/plan/expwh-backwaves-sku-15) | 美国·洛杉矶 | 2C 2G 15G · 1000 Mbps | BGP · 固定 IP · 321ms | **¥17.76**/月 (起HK$20.9/月) |
 | 24 | [慈云数据](https://vps0.cc/provider/zovps) · [香港CTG—B型【年付】](https://vps0.cc/plan/zovps-1m68nsc) | 香港 | 2C 2G 30G · 无限 | 101ms | **¥32.33**/月 (起¥388/年) |

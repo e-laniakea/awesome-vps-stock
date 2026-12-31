@@ -2,7 +2,7 @@
 
 [中文总榜](../README_ZH.md) · [English](../README.md) · [vps0.cc](https://vps0.cc/) · [原生/家宽专题](https://vps0.cc/vps/native-ip) · [IP 纯净度查询](https://vps0.cc/ipcheck)
 
-> 更新：`2026-12-31 16:33`（UTC+8）｜ 收录 `30` 款
+> 更新：`2027-01-01 04:40`（UTC+8）｜ 收录 `30` 款
 
 自带原生 IP、双 ISP 或住宅家宽标签的在售套餐，下单后可用 [vps0.cc/ipcheck](https://vps0.cc/ipcheck) 复测纯净度。
 
@@ -25,7 +25,7 @@
 | 15 | [丽萨主机](https://vps0.cc/provider/lisahost) · [【特价年付】英国双ISP住宅IP VPS - 特价年付版](https://vps0.cc/plan/lisahost-173) | 英国 | 1C 1G 10G · 2000GB | BGP · 住宅 / 家宽 | **¥38.83**/月 (¥466/年) |
 | 16 | [丽萨主机](https://vps0.cc/provider/lisahost) · [【特价年付】新加坡原生IP VPS - 特价年付版](https://vps0.cc/plan/lisahost-172) | 新加坡 | 1C 1G 10G · 2000GB | BGP · 原生 IP | **¥38.83**/月 (¥466/年) |
 | 17 | [丽萨主机](https://vps0.cc/provider/lisahost) · [新加坡原生IP VPS - 特价年付版](https://vps0.cc/plan/lisahost-75) | 新加坡 | 1C 1G 10G · 2000GB | BGP · 原生 IP | **¥38.83**/月 (¥466/年) |
-| 18 | [YINNET](https://vps0.cc/provider/yinnet) · [美國雙ISP\| VPS ①](https://vps0.cc/plan/store-yinnet-1w63jsf) | 美国 | 1C 1G 10G · 1000GB | 双 ISP · ISP IP | **¥39.99**/月 (起$6/月) |
+| 18 | [YINNET](https://vps0.cc/provider/yinnet) · [美國雙ISP\| VPS ①](https://vps0.cc/plan/store-yinnet-1w63jsf) | 美国 | 1C 1G 10G · 1000GB | 双 ISP · ISP IP | **¥39.98**/月 (起$6/月) |
 | 19 | [丽萨主机](https://vps0.cc/provider/lisahost) · [美国9929精品网络 - 双ISP家宽住宅美国原生IP](https://vps0.cc/plan/lisahost-61) | 美国·洛杉矶 | 1C 1G 10G · 600GB月 | AS9929 · 原生 IP | **¥41.58**/月 (¥499/年) |
 | 20 | [丽萨主机](https://vps0.cc/provider/lisahost) · [【特价年付】美国9929精品网络双ISP住宅IP VPS…](https://vps0.cc/plan/lisahost-168) | 美国·洛杉矶 | 1C 1G 10G · 600GB月 | AS9929 · 住宅 / 家宽 | **¥41.58**/月 (¥499/年) |
 | 21 | [丽萨主机](https://vps0.cc/provider/lisahost) · [日本原生IP大带宽VPS - IIJ国际线路优化](https://vps0.cc/plan/lisahost-96) | 日本 | 1C 1G 10G · 600GB | IIJ · 原生 IP | **¥41.58**/月 (¥499/年) |
