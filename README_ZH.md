@@ -7,7 +7,7 @@
 <h1 align="center">Awesome VPS Stock</h1>
 
 <p align="center">
-  每 12 小时自动同步全球 <strong>491 家厂商 / 15203 款套餐</strong>（当前有货 <strong>12361</strong> 款），统一折算月付人民币（<code>2027-01-01 04:40</code> UTC+8）；附带一行 <code>curl vps0.cc/ip</code> 纯净度检测与免费 GitHub Actions 补货盯盘。
+  每 12 小时自动同步全球 <strong>491 家厂商 / 15203 款套餐</strong>（当前有货 <strong>12296</strong> 款），统一折算月付人民币（<code>2027-01-01 16:53</code> UTC+8）；附带一行 <code>curl vps0.cc/ip</code> 纯净度检测与免费 GitHub Actions 补货盯盘。
 </p>
 
 <p align="center">
@@ -25,8 +25,8 @@
   <a href="https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml"><img src="https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml/badge.svg" alt="Auto Update"></a>
   <img src="https://img.shields.io/badge/Providers-491-1d4ed8?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Plans-15203-0f766e?style=flat-square" alt="Plans">
-  <img src="https://img.shields.io/badge/In%20Stock-12361-15803d?style=flat-square" alt="In Stock">
-  <img src="https://img.shields.io/badge/Updated-2027--01--01%2004%3A40-475569?style=flat-square" alt="Updated">
+  <img src="https://img.shields.io/badge/In%20Stock-12296-15803d?style=flat-square" alt="In Stock">
+  <img src="https://img.shields.io/badge/Updated-2027--01--01%2016%3A53-475569?style=flat-square" alt="Updated">
 </p>
 
 ---
@@ -186,8 +186,8 @@ Windows PowerShell 请用 `irm vps0.cc/ip` · 脚本传参：`bash <(curl -sL vp
 
 > 完整记录：[docs/daily-movers.md](./docs/daily-movers.md) · RSS：`https://raw.githubusercontent.com/e-laniakea/awesome-vps-stock/main/feed.xml`
 
-- **新补货** · ExtraVM `1GB RAM`（日本·东京）— **¥33.32/月** · [查看](https://vps0.cc/plan/store-extravm-1vh2rta)
-- **新补货** · 烟火云 `美国CN2云 | 2核-4G-500M`（美国）— **¥50.00/月** · [查看](https://vps0.cc/plan/yanhuoidc-1al4w8g)
+- **新补货** · 丽萨主机 (LisaHost) `韩国双ISP家庭宽带静态住宅原生IP VPS - 特价年付版`（韩国）— **¥58.25/月** · [查看](https://vps0.cc/plan/lisahost-134)
+- **新补货** · 丽萨主机 (LisaHost) `越南双ISP原生住宅家宽IP VPS - 特价年付版`（越南）— **¥58.25/月** · [查看](https://vps0.cc/plan/lisahost-196)
 
 ---
 

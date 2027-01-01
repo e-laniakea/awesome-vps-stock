@@ -7,7 +7,7 @@
 <h1 align="center">Awesome VPS Stock</h1>
 
 <p align="center">
-  Twice-daily verified <code>in-stock</code> VPS index across <strong>491 providers / 15203 plans</strong> (<strong>12361</strong> in stock as of <code>2026-12-31 20:40</code> UTC) — plus a one-line <code>curl vps0.cc/ip</code> purity checker and a free GitHub Actions stock watcher.
+  Twice-daily verified <code>in-stock</code> VPS index across <strong>491 providers / 15203 plans</strong> (<strong>12296</strong> in stock as of <code>2027-01-01 08:53</code> UTC) — plus a one-line <code>curl vps0.cc/ip</code> purity checker and a free GitHub Actions stock watcher.
 </p>
 
 <p align="center">
@@ -25,8 +25,8 @@
   <a href="https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml"><img src="https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml/badge.svg" alt="Auto Update"></a>
   <img src="https://img.shields.io/badge/Providers-491-1d4ed8?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Plans-15203-0f766e?style=flat-square" alt="Plans">
-  <img src="https://img.shields.io/badge/In%20Stock-12361-15803d?style=flat-square" alt="In Stock">
-  <img src="https://img.shields.io/badge/Updated-2026--12--31%2020%3A40-475569?style=flat-square" alt="Updated">
+  <img src="https://img.shields.io/badge/In%20Stock-12296-15803d?style=flat-square" alt="In Stock">
+  <img src="https://img.shields.io/badge/Updated-2027--01--01%2008%3A53-475569?style=flat-square" alt="Updated">
 </p>
 
 ---
@@ -168,8 +168,8 @@ Standard IPv4 plans only, capped at 2 plans per provider. Full live catalog & pr
 
 > Full log: [docs/daily-movers.md](./docs/daily-movers.md) · RSS: `https://raw.githubusercontent.com/e-laniakea/awesome-vps-stock/main/feed.xml`
 
-- **Restock** · ExtraVM `1GB RAM` (JP) — **¥33.32/mo** · [View](https://vps0.cc/plan/store-extravm-1vh2rta)
-- **Restock** · 烟火云 `美国CN2云 | 2核-4G-500M` (US) — **¥50.00/mo** · [View](https://vps0.cc/plan/yanhuoidc-1al4w8g)
+- **Restock** · 丽萨主机 (LisaHost) `韩国双ISP家庭宽带静态住宅原生IP VPS - 特价年付版` (KR) — **¥58.25/mo** · [View](https://vps0.cc/plan/lisahost-134)
+- **Restock** · 丽萨主机 (LisaHost) `越南双ISP原生住宅家宽IP VPS - 特价年付版` (VN) — **¥58.25/mo** · [View](https://vps0.cc/plan/lisahost-196)
 
 ---
 
