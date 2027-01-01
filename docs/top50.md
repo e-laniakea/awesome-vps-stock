@@ -2,15 +2,15 @@
 
 [中文总榜](../README_ZH.md) · [English](../README.md) · [vps0.cc](https://vps0.cc/) · [捡漏区](https://vps0.cc/deals) · [IP 纯净度](https://vps0.cc/ipcheck)
 
-> 更新：`2027-01-01 16:53`（UTC+8）｜ 收录 `50` 款
+> 更新：`2027-01-02 04:59`（UTC+8）｜ 收录 `50` 款
 
 仅保留 `in-stock` 且等效月付 `≤ ¥120` 的常规配置，每家厂商最多展示 2 款。完整实时筛选请前往 [vps0.cc](https://vps0.cc/)。
 
 | # | 厂商 / 型号 | 地区 | 配置 | 线路 / IP | 折合月付 |
 | :---: | :--- | :--- | :--- | :--- | ---: |
-| 1 | [Servitro](https://vps0.cc/provider/servitro) · [$1 Server](https://vps0.cc/plan/expwh-servitro-sku-53) | 德国·法兰克福 | 1C 1G 10G · 1 TB | — | **¥6.66**/月 ($12/年) |
+| 1 | [Servitro](https://vps0.cc/provider/servitro) · [$1 Server](https://vps0.cc/plan/expwh-servitro-sku-53) | 德国·法兰克福 | 1C 1G 10G · 1 TB | — | **¥6.67**/月 ($12/年) |
 | 2 | [TNAHosting](https://vps0.cc/provider/tnahosting) · [SSD KVM 1GB](https://vps0.cc/plan/sheet-tnahosting-ssd-kvm-1gb-2-1-30-yr) | 全球 | 2C 1G 30G · 15 TB | — | **¥8.89**/月 ($16/年) |
-| 3 | [ITLDC](https://vps0.cc/provider/itldc) · [SOF HD VDS 100G](https://vps0.cc/plan/sheet-itldc-sof-hd-vds-100g-eu2-sof-1-0-5-100-mo) | 保加利亚·Sofia | 1C 0.5G 100G | 400ms | **¥9.39**/月 (€1.33/月) |
+| 3 | [ITLDC](https://vps0.cc/provider/itldc) · [SOF HD VDS 100G](https://vps0.cc/plan/sheet-itldc-sof-hd-vds-100g-eu2-sof-1-0-5-100-mo) | 保加利亚·Sofia | 1C 0.5G 100G | 400ms | **¥9.35**/月 (€1.33/月) |
 | 4 | [SoftShellWeb](https://vps0.cc/provider/softshellweb) · [LXC - One](https://vps0.cc/plan/store-softshellweb-jfebw5) | 美国·洛杉矶 | 1C 1G 20G · 1500 GB | 独享 IP | **¥9.97**/月 (起$17.95/年) |
 | 5 | [Adapt Cloud](https://vps0.cc/provider/adaptcloud) · [VPS A1 · EPYC (20% vCPU)](https://vps0.cc/plan/adaptcloud-vps-loc4-epyc-20-a1) | 德国·法兰克福 | 1C 1G 20G · 2 TB/月 | NTT | **¥11**/月 ($1.65/月) |
 | 6 | [DediOne](https://vps0.cc/provider/dedione) · [20250927-KC-Special-20.99](https://vps0.cc/plan/store-dedione-1t0dfig) | 美国 | 2G 40G · 4TB | — | **¥11.66**/月 ($20.99/年) |
@@ -18,43 +18,43 @@
 | 8 | [Adapt Cloud](https://vps0.cc/provider/adaptcloud) · [VPS A1 · EPYC (20% vCPU)](https://vps0.cc/plan/adaptcloud-vps-loc5-epyc-20-a1) | 保加利亚·索菲亚 | 1C 1G 20G · 2 TB/月 | — | **¥13.33**/月 ($2/月) |
 | 9 | [UpNet](https://vps0.cc/provider/upnet) · [VIETNAM SSD 1](https://vps0.cc/plan/sheet-upnet-vietnam-ssd-1-1-1-20-mo) | 越南 | 1C 1G 20G · 2 TB | — | **¥13.33**/月 ($2/月) |
 | 10 | [SoftShellWeb](https://vps0.cc/provider/softshellweb) · [LXC - Two](https://vps0.cc/plan/store-softshellweb-h3kg9r) | 美国·洛杉矶 | 2C 2G 30G · 2500 GB | 独享 IP | **¥13.86**/月 (起$24.95/年) |
-| 11 | [Webdock](https://vps0.cc/provider/webdock) · [VPS Essential](https://vps0.cc/plan/webdock-vps-xeon-essential-2025-dk) | 丹麦 | 1C 2G 15G · 1 TB | — | **¥15.17**/月 (€2.15/月) |
+| 11 | [Webdock](https://vps0.cc/provider/webdock) · [VPS Essential](https://vps0.cc/plan/webdock-vps-xeon-essential-2025-dk) | 丹麦 | 1C 2G 15G · 1 TB | — | **¥15.11**/月 (€2.15/月) |
 | 12 | [梦云互联](https://vps0.cc/provider/mengyun) · [年费特惠【4-4】](https://vps0.cc/plan/mengyun-1jr5qlo) | 全球 | 4C 4G 50G · 不限 | — | **¥16.58**/月 (起¥199/年) |
-| 13 | [Chunkserve](https://vps0.cc/provider/chunkserve) · [Xeon Standard 2](https://vps0.cc/plan/expwh-chunkserve-sku-13) | 荷兰 | 2C 2G 25G · 5TB | — | **¥17.57**/月 (起€2.49/月) |
-| 14 | [KhanWebHost](https://vps0.cc/provider/khanwebhost) · [CA-V4 xmas](https://vps0.cc/plan/store-khanwebhost-17hvkpl) | 加拿大 | 4G 50G · 2 TB | — | **¥19.99**/月 (起$3/月) |
-| 15 | [Cherry Servers](https://vps0.cc/provider/cherryservers) · [Cloud VPS 1 (Gen 2)](https://vps0.cc/plan/social-cherryservers-899-1) | 立陶宛·Šiauliai | 1C 1G 20G · 1TB | — | **¥21.17**/月 (起€3/月) |
-| 16 | [Infomaniak](https://vps0.cc/provider/infomaniak) · [VPS Lite · 1 vCPU / 2 GB / 20…](https://vps0.cc/plan/infomaniak-lite-1cpu-2gb-20gb) | 瑞士 | 1C 2G 20G · 500 Mbit/s | — | **¥22.35**/月 (CHF 105.05/三年) |
-| 17 | [HOSTAFRICA](https://vps0.cc/provider/hostafrica) · [Linux Cloud C1](https://vps0.cc/plan/hostafrica-south-africa-c1) | 南非 | 1C 1G 20G · 不限 | — | **¥24.07**/月 (R65/月) |
+| 13 | [Chunkserve](https://vps0.cc/provider/chunkserve) · [Xeon Standard 2](https://vps0.cc/plan/expwh-chunkserve-sku-13) | 荷兰 | 2C 2G 25G · 5TB | — | **¥17.5**/月 (起€2.49/月) |
+| 14 | [KhanWebHost](https://vps0.cc/provider/khanwebhost) · [CA-V4 xmas](https://vps0.cc/plan/store-khanwebhost-17hvkpl) | 加拿大 | 4G 50G · 2 TB | — | **¥20**/月 (起$3/月) |
+| 15 | [Cherry Servers](https://vps0.cc/provider/cherryservers) · [Cloud VPS 1 (Gen 2)](https://vps0.cc/plan/social-cherryservers-899-1) | 立陶宛·Šiauliai | 1C 1G 20G · 1TB | — | **¥21.08**/月 (起€3/月) |
+| 16 | [Infomaniak](https://vps0.cc/provider/infomaniak) · [VPS Lite · 1 vCPU / 2 GB / 20…](https://vps0.cc/plan/infomaniak-lite-1cpu-2gb-20gb) | 瑞士 | 1C 2G 20G · 500 Mbit/s | — | **¥22.26**/月 (CHF 105.05/三年) |
+| 17 | [HOSTAFRICA](https://vps0.cc/provider/hostafrica) · [Linux Cloud C1](https://vps0.cc/plan/hostafrica-south-africa-c1) | 南非 | 1C 1G 20G · 不限 | — | **¥23.99**/月 (R65/月) |
 | 18 | [UQIDC](https://vps0.cc/provider/uqidc) · [SLC-1G](https://vps0.cc/plan/uqidc-1hhpzo7) | 美国·盐湖城 | 1C 1G 500G · 2TB | — | **¥25**/月 |
-| 19 | [KAGOYA CLOUD VPS](https://vps0.cc/provider/kagoya) · [NVMe 2GB](https://vps0.cc/plan/kagoya-nvme-2gb) | 日本 | 2C 2G 200G | — | **¥29.34**/月 (JP¥8580/年) |
+| 19 | [KAGOYA CLOUD VPS](https://vps0.cc/provider/kagoya) · [NVMe 2GB](https://vps0.cc/plan/kagoya-nvme-2gb) | 日本 | 2C 2G 200G | — | **¥29.25**/月 (JP¥8580/年) |
 | 20 | [稳爱云](https://vps0.cc/provider/wenaiyun) · [香港CN2 GIA 弹性 [大宽带] 2区](https://vps0.cc/plan/wenaiyun-dwozge) | 香港 | 1C 1G 20G · 10-20M | CN2 GIA · CN2 | **¥30**/月 |
-| 21 | [Vultr](https://vps0.cc/provider/vultr) · [vc2-1c-1gb](https://vps0.cc/plan/vultr-mex-vc2-1c-1gb) | 墨西哥·Mexico… | 1C 1G 25G · 1024 GB | — | **¥33.32**/月 ($5/月) |
+| 21 | [Vultr](https://vps0.cc/provider/vultr) · [vc2-1c-1gb](https://vps0.cc/plan/vultr-mex-vc2-1c-1gb) | 墨西哥·Mexico… | 1C 1G 25G · 1024 GB | — | **¥33.33**/月 ($5/月) |
 | 22 | [不二云](https://vps0.cc/provider/cb2) · [ECS·日本精品.大带宽](https://vps0.cc/plan/cb2-1r5np74) | 日本 | 1C 1G 500G · 500G | — | **¥35**/月 |
 | 23 | [桔子数据](https://vps0.cc/provider/95vps) · [香港优化CN2云-A型](https://vps0.cc/plan/95vps-j666xm) | 香港 | 2C 2G 30G · 10Mbps | CN2 · 73ms | **¥30**/月 |
 | 24 | [UQIDC](https://vps0.cc/provider/uqidc) · [Platinum 8259CL](https://vps0.cc/plan/uqidc-1y45evk) | 全球 | 1C 1G 20G | — | **¥9**/月 |
-| 25 | [Innova Communicat…](https://vps0.cc/provider/innovacommunications) · [1GB-1C](https://vps0.cc/plan/store-innovacommunications-66ok0r) | 全球 | 1C 1G 10G · 150mbps | — | **¥9.31**/月 (£1.1/月) |
+| 25 | [Innova Communicat…](https://vps0.cc/provider/innovacommunications) · [1GB-1C](https://vps0.cc/plan/store-innovacommunications-66ok0r) | 全球 | 1C 1G 10G · 150mbps | — | **¥9.29**/月 (£1.1/月) |
 | 26 | [Hostodo](https://vps0.cc/provider/hostodo) · [EPYC-1G1C16GN](https://vps0.cc/plan/sheet-hostodo-epyc-1g1c16gn-1-1-20-yr) | 全球 | 1C 1G 20G · 3072GB | — | **¥11.11**/月 ($20/年) |
-| 27 | [HostEONS](https://vps0.cc/provider/hosteons) · [Gigabit KVM VPS 1](https://vps0.cc/plan/expwh-hosteons-sku-77) | 全球 | 1C 1G 10G · 1 TB | — | **¥11.66**/月 (起$21/年) |
-| 28 | [HostFactor](https://vps0.cc/provider/hostfactor) · [NVMe SSD 10 GB](https://vps0.cc/plan/sheet-hostfactor-nvme-ssd-10-gb-1-1-10-mo) | 全球 | 1C 1G 10G · 1 TB | — | **¥11.71**/月 (€1.66/月) |
-| 29 | [Caliber Node](https://vps0.cc/provider/calibernode) · [VPS 1](https://vps0.cc/plan/sheet-calibernode-vps-1-1-1-10-qtr) | 全球 | 1C 1G 10G · 1 TB | — | **¥12.66**/月 ($5.7/季) |
+| 27 | [HostEONS](https://vps0.cc/provider/hosteons) · [Gigabit KVM VPS 1](https://vps0.cc/plan/expwh-hosteons-sku-77) | 全球 | 1C 1G 10G · 1 TB | — | **¥11.67**/月 (起$21/年) |
+| 28 | [HostFactor](https://vps0.cc/provider/hostfactor) · [NVMe SSD 10 GB](https://vps0.cc/plan/sheet-hostfactor-nvme-ssd-10-gb-1-1-10-mo) | 全球 | 1C 1G 10G · 1 TB | — | **¥11.67**/月 (€1.66/月) |
+| 29 | [Caliber Node](https://vps0.cc/provider/calibernode) · [VPS 1](https://vps0.cc/plan/sheet-calibernode-vps-1-1-1-10-qtr) | 全球 | 1C 1G 10G · 1 TB | — | **¥12.67**/月 ($5.7/季) |
 | 30 | [MHYIDC](https://vps0.cc/provider/mhyidc) · [TW-HKG - 512M](https://vps0.cc/plan/store-mhyidc-14t7xvz) | 香港 | 1C 0.5G 10G | 原生 IP | **¥12.99**/月 |
 | 31 | [Lamhosting](https://vps0.cc/provider/lamhosting) · [HKLR-Zero](https://vps0.cc/plan/store-lamhosting-pqq8tv) | 香港 | 1C 0.5G 10G · 512G 单向 | — | **¥12.99**/月 |
 | 32 | [TNAHosting](https://vps0.cc/provider/tnahosting) · [SSD KVM 2GB](https://vps0.cc/plan/sheet-tnahosting-ssd-kvm-2gb-2-2-50-yr) | 全球 | 2C 2G 50G · 20 TB | — | **¥13.33**/月 ($24/年) |
 | 33 | [HostEONS](https://vps0.cc/provider/hosteons) · [RYZEN 512 MB](https://vps0.cc/plan/expwh-hosteons-sku-119) | 美国 | 1C 0.5G 10G · 500 GB | — | **¥13.33**/月 (起$24/年) |
-| 34 | [DediOne](https://vps0.cc/provider/dedione) · [20260520-LAX.VPS.CN.2C2G40G-S…](https://vps0.cc/plan/store-dedione-1g705go) | 美国·洛杉矶 | 2G 40G · 200Mbps | 258ms | **¥14.43**/月 ($25.99/年) |
+| 34 | [DediOne](https://vps0.cc/provider/dedione) · [20260520-LAX.VPS.CN.2C2G40G-S…](https://vps0.cc/plan/store-dedione-1g705go) | 美国·洛杉矶 | 2G 40G · 200Mbps | 258ms | **¥14.44**/月 ($25.99/年) |
 | 35 | [Lycheen](https://vps0.cc/provider/lycheen) · [US-SLC Lite V1 Tall](https://vps0.cc/plan/expwh-lycheen-sku-45) | 美国 | 1C 1G 10G · 1 Gbps | BGP · 309ms | **¥14.8**/月 |
 | 36 | [RackNerd](https://vps0.cc/provider/racknerd) · [KVM · 512 MB RAM](https://vps0.cc/plan/racknerd-kvm-512mb) | 全球 | 1C 0.5G 30G · 500 GB | — | **¥14.99**/月 ($26.99/年) |
 | 37 | [Bumboohost](https://vps0.cc/provider/bumboohost) · [BUMBOO#1-1](https://vps0.cc/plan/store-bumboohost-vqpogp) | 全球 | 1C 1G 20G · 200Mbps | — | **¥15.39**/月 (VND 60000/月) |
 | 38 | [彩豆云](https://vps0.cc/provider/caidouyun) · [洛杉矶小弹性](https://vps0.cc/plan/caidouyun-18yzkex) | 美国·洛杉矶 | 1C 1G 60G · 100-200Mbps | — | **¥16**/月 |
-| 39 | [FREAKHOSTING](https://vps0.cc/provider/freakhosting) · [Budget BVPS-1 (EPYC)](https://vps0.cc/plan/freakhosting-budget-1-us-los-angeles) | 美国·洛杉矶 | 1C 1G 25G · 不限 (Fair Us… | — | **¥17.57**/月 (€2.49/月) |
+| 39 | [FREAKHOSTING](https://vps0.cc/provider/freakhosting) · [Budget BVPS-1 (EPYC)](https://vps0.cc/plan/freakhosting-budget-1-us-los-angeles) | 美国·洛杉矶 | 1C 1G 25G · 不限 (Fair Us… | — | **¥17.5**/月 (€2.49/月) |
 | 40 | [彩豆云](https://vps0.cc/provider/caidouyun) · [洛杉矶2H2G](https://vps0.cc/plan/caidouyun-1qvfred) | 美国·洛杉矶 | 2C 2G 60G · 100Mbps | — | **¥20**/月 |
 | 41 | [轻云互联](https://vps0.cc/provider/qingyunl) · [美国·晓](https://vps0.cc/plan/qingyunl-sku-209) | 美国·洛杉矶 | 0.5G 40G · 不限 | CN2 GIA · CN2 | **¥22**/月 |
-| 42 | [LunaNode](https://vps0.cc/provider/lunanode) · [m.1s](https://vps0.cc/plan/sheet-lunanode-m-1s-toronto-1-1-15-mo) | 加拿大·Toronto | 1C 1G 15G · 1000 GB | 334ms | **¥23.32**/月 ($3.5/月) |
+| 42 | [LunaNode](https://vps0.cc/provider/lunanode) · [m.1s](https://vps0.cc/plan/sheet-lunanode-m-1s-toronto-1-1-15-mo) | 加拿大·Toronto | 1C 1G 15G · 1000 GB | 334ms | **¥23.33**/月 ($3.5/月) |
 | 43 | [丽萨主机](https://vps0.cc/provider/lisahost) · [美国9929精品网 - 美国原生ip](https://vps0.cc/plan/lisahost-66) | 美国·洛杉矶 | 1C 1G 10G · 400GB | AS9929 · 原生 IP | **¥24.92**/月 (¥299/年) |
 | 44 | [轻云互联](https://vps0.cc/provider/qingyunl) · [美国·御](https://vps0.cc/plan/qingyunl-sku-210) | 美国·洛杉矶 | 1G 70G · 不限 | CN2 GIA · CN2 | **¥29**/月 |
 | 45 | [丽萨主机](https://vps0.cc/provider/lisahost) · [美国4837三网大陆回程优化 - 双ISP家宽住宅美国原生…](https://vps0.cc/plan/lisahost-52) | 美国·洛杉矶 | 1C 1G 10G · 600GB | AS4837 · 大陆优化 | **¥33.25**/月 (¥399/年) |
 | 46 | [烟火云](https://vps0.cc/provider/yanhuoidc) · [美国CN2云 \| 2核-2G-500M](https://vps0.cc/plan/yanhuoidc-1ttav56) | 美国 | 2C 2G 60G · 512G | CN2 · 297ms | **¥35**/月 |
 | 47 | [Lycheen](https://vps0.cc/provider/lycheen) · [HK v1 Lite Micro](https://vps0.cc/plan/expwh-lycheen-sku-70) | 香港 | 1G 5G · 1 Gbps | BGP · 238ms | **¥14.8**/月 |
-| 48 | [Zenyx](https://vps0.cc/provider/zenyx) · [Cloud 4](https://vps0.cc/plan/zenyx-cloud-4) | 法国·巴黎 | 2C 4G 80G · 不限 (Fair Us… | — | **¥35.22**/月 (€4.99/月) |
+| 48 | [Zenyx](https://vps0.cc/provider/zenyx) · [Cloud 4](https://vps0.cc/plan/zenyx-cloud-4) | 法国·巴黎 | 2C 4G 80G · 不限 (Fair Us… | — | **¥35.07**/月 (€4.99/月) |
 | 49 | [速科云](https://vps0.cc/provider/sukeyun) · [内蒙铂金高性能8核8G A型](https://vps0.cc/plan/sukeyun-12eo6zo) | 中国 | 8C 8G 40G | — | **¥39**/月 |
-| 50 | [Akamai Cloud](https://vps0.cc/provider/linode) · [Nanode 1GB](https://vps0.cc/plan/linode-id-cgk-g6-nanode-1) | 印尼·Jakarta | 1C 1G 25G · 1000 GB | — | **¥39.98**/月 ($6/月) |
+| 50 | [Akamai Cloud](https://vps0.cc/provider/linode) · [Nanode 1GB](https://vps0.cc/plan/linode-id-cgk-g6-nanode-1) | 印尼·Jakarta | 1C 1G 25G · 1000 GB | — | **¥40**/月 ($6/月) |
