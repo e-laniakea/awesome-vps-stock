@@ -2,11 +2,12 @@
 
 [中文总榜](../README_ZH.md) · [English](../README.md) · [捡漏区](https://vps0.cc/deals) · [Atom RSS](../feed.xml)
 
-> 更新：`2027-01-02 16:26`（UTC+8）
+> 更新：`2027-01-02 20:39`（UTC+8）
 
 ## 新补货 & 降价机型
 
-- **新补货** · ExtraVM `1GB RAM`（日本·东京）— **¥33.33/月** · [查看](https://vps0.cc/plan/store-extravm-1vh2rta)
+- **新补货** · 烟火云 `美国精品云 | 2核-2G-1024M`（美国）— **¥28.00/月** · [查看](https://vps0.cc/plan/yanhuoidc-1w7g8dh)
+- **新补货** · 丽萨主机 (LisaHost) `韩国双ISP家庭宽带静态住宅原生IP VPS - 特价年付版`（韩国）— **¥58.25/月** · [查看](https://vps0.cc/plan/lisahost-134)
 
 ## 当前官网特惠（Deals）
 
@@ -14,14 +15,14 @@
 | :---: | :--- | :--- | :--- | :--- | ---: |
 | 1 | [RackNerd](https://vps0.cc/provider/racknerd) · [1 GB KVM VPS](https://vps0.cc/deals?q=RackNerd) | 全球 | 1C 1G 20G | — | **¥12.22**/月 ($21.99/年) |
 | 2 | [SoftShellWeb](https://vps0.cc/provider/softshellweb) · [LXC - IPv6 Only](https://vps0.cc/plan/store-softshellweb-ulcsqy) | 美国·洛杉矶 | 1C 1G 15G · 750 GB | 仅 IPv6 | **¥5.53**/月 ($9.95/年) |
-| 3 | [LiteServer](https://vps0.cc/provider/liteserver) · [BF2026-STOR-2.5T](https://vps0.cc/deals?q=LiteServer) | 荷兰 | 2C 3G 2560G | — | **¥55.05**/月 (€94/年) |
+| 3 | [LiteServer](https://vps0.cc/provider/liteserver) · [BF2026-STOR-2.5T](https://vps0.cc/deals?q=LiteServer) | 荷兰 | 2C 3G 2560G | — | **¥55.06**/月 (€94/年) |
 | 4 | [Servarica](https://vps0.cc/provider/servarica) · [V2 Shared SLIM Slice 2](https://vps0.cc/plan/store-servarica-sku-698) | 加拿大·蒙特利尔 | 2C 2G 60G · 250mbps | — | **¥26.67**/月 ($4/月) |
-| 5 | [Netcup](https://vps0.cc/provider/netcup) · [VPS 500 G12.5](https://vps0.cc/deals?q=Netcup) | 德国 | 2C 4G 64G | — | **¥58.05**/月 (€8.26/月(首期)) |
+| 5 | [Netcup](https://vps0.cc/provider/netcup) · [VPS 500 G12.5](https://vps0.cc/deals?q=Netcup) | 德国 | 2C 4G 64G | — | **¥58.06**/月 (€8.26/月(首期)) |
 | 6 | [DediOne](https://vps0.cc/provider/dedione) · [20260606-LAX.VPS.CMIN2.1C1G10…](https://vps0.cc/plan/store-dedione-ob3iwh) | 美国·洛杉矶 | 1C 1G 10G · 不限 | CMIN2 · 211ms | **¥11.11**/月 ($19.99/年) |
-| 7 | [就速台北](https://vps0.cc/provider/joyso) · [台湾 Kbro 上游 TFN 家宽静态 500M 无限流量…](https://vps0.cc/deals?q=%E5%B0%B1%E9%80%9F%E5%8F%B0%E5%8C%97) | 台湾·台北 | 2C 2G 20G · 不限 | 家宽 · 原生 IP | **¥166.1**/月 ($299/年) |
+| 7 | [就速台北](https://vps0.cc/provider/joyso) · [台湾 Kbro 上游 TFN 家宽静态 500M 无限流量…](https://vps0.cc/deals?q=%E5%B0%B1%E9%80%9F%E5%8F%B0%E5%8C%97) | 台湾·台北 | 2C 2G 20G · 不限 | 家宽 · 原生 IP | **¥166.12**/月 ($299/年) |
 | 8 | [轻云互联](https://vps0.cc/provider/qingyunl) · [入门型云电脑 · 江苏镇江 (年付特惠)](https://vps0.cc/deals?q=%E8%BD%BB%E4%BA%91%E4%BA%92%E8%81%94) | 中国·镇江 | 2C 1G 50G · 100 Mbps | — | **¥4.08**/月 (¥49/年) |
-| 9 | [VM6 Networks](https://vps0.cc/provider/vm6networks) · [UK AMD 2G VPS · Ryzen 9 9950X…](https://vps0.cc/plan/store-vm6networks-1bk7fzg) | 英国·考文垂 | 2C 2G 50G · 6TB | — | **¥48.55**/月 (£3/月(首期)) |
-| 10 | [LuraHosting](https://vps0.cc/provider/lurahosting) · [VPS Starter](https://vps0.cc/plan/lurahosting-configured-2-4-30-sao-paulo) | 巴西·São Paulo | 2C 4G 30G · 不限 | — | **¥73.77**/月 (BRL 54.4/月(首期)) |
+| 9 | [VM6 Networks](https://vps0.cc/provider/vm6networks) · [UK AMD 2G VPS · Ryzen 9 9950X…](https://vps0.cc/plan/store-vm6networks-1bk7fzg) | 英国·考文垂 | 2C 2G 50G · 6TB | — | **¥48.56**/月 (£3/月(首期)) |
+| 10 | [LuraHosting](https://vps0.cc/provider/lurahosting) · [VPS Starter](https://vps0.cc/plan/lurahosting-configured-2-4-30-sao-paulo) | 巴西·São Paulo | 2C 4G 30G · 不限 | — | **¥73.74**/月 (BRL 54.4/月(首期)) |
 | 11 | [LaLa IDC](https://vps0.cc/provider/lalaidc) · [德國\|kvm\|v4NAT\|獨立v6](https://vps0.cc/plan/expwh-lalaidc-sku-197) | 德国 | 1C 0.375G · 1T | 独享 IP · 共享 IP | **¥4**/月 |
 | 12 | [SoftShellWeb](https://vps0.cc/provider/softshellweb) · [LXC-Ryzen-1](https://vps0.cc/plan/store-softshellweb-1pnzjfn) | 全球 | 1C 1G 15G · 1 TB | — | **¥6.64**/月 ($11.95/年) |
 | 13 | [Servitro](https://vps0.cc/provider/servitro) · [$1 Server](https://vps0.cc/plan/expwh-servitro-sku-53) | 德国·法兰克福 | 1C 1G 10G · 1 TB | — | **¥6.67**/月 ($12/年) |

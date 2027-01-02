@@ -7,7 +7,7 @@
 <h1 align="center">Awesome VPS Stock</h1>
 
 <p align="center">
-  Twice-daily verified <code>in-stock</code> VPS index across <strong>491 providers / 15203 plans</strong> (<strong>12252</strong> in stock as of <code>2027-01-02 08:26</code> UTC) — plus a one-line <code>curl vps0.cc/ip</code> purity checker and a free GitHub Actions stock watcher.
+  Tracks in-stock VPS plans across <strong>491 providers / 15,203 plans</strong> (<strong>12,254</strong> in stock as of <code>2027-01-02 12:39</code> UTC), refreshed twice a day. Also includes a <code>curl vps0.cc/ip</code> check and a GitHub Actions restock watcher.
 </p>
 
 <p align="center">
@@ -25,15 +25,15 @@
   <a href="https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml"><img src="https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml/badge.svg" alt="Auto Update"></a>
   <img src="https://img.shields.io/badge/Providers-491-1d4ed8?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Plans-15203-0f766e?style=flat-square" alt="Plans">
-  <img src="https://img.shields.io/badge/In%20Stock-12252-15803d?style=flat-square" alt="In Stock">
-  <img src="https://img.shields.io/badge/Updated-2027--01--02%2008%3A26-475569?style=flat-square" alt="Updated">
+  <img src="https://img.shields.io/badge/In%20Stock-12254-15803d?style=flat-square" alt="In Stock">
+  <img src="https://img.shields.io/badge/Updated-2027--01--02%2012%3A39-475569?style=flat-square" alt="Updated">
 </p>
 
 ---
 
 ## One-Line IP Purity Check
 
-Run on any Linux / macOS / Windows terminal (pure `curl`, no local script execution required):
+Check an IP over plain `curl` without running any local script (on Windows PowerShell, use `irm vps0.cc/ip`):
 
 ```bash
 curl vps0.cc/ip                  # check your current exit IP
@@ -41,7 +41,7 @@ curl vps0.cc/ip/1.1.1.1          # check any IP, domain, or ASN (e.g. AS13335)
 curl "vps0.cc/ip?md=1"           # forum-ready Markdown table (or ?json=1 / ?plain=1)
 ```
 
-Windows PowerShell: `irm vps0.cc/ip` · Script flags: `bash <(curl -sL vps0.cc/ip.sh) [ip|domain|asn] [--md|--json|--plain]` · Web UI with 5-region ping: [vps0.cc/ipcheck](https://vps0.cc/ipcheck).
+Prefer CLI flags? Use `bash <(curl -sL vps0.cc/ip.sh) [ip|domain|asn] [--md|--json|--plain]`. For 5-region live ping, see [vps0.cc/ipcheck](https://vps0.cc/ipcheck).
 
 ```text
 ╭─ VPS0.cc · IP Purity Report ──────────────────────────────
@@ -60,11 +60,11 @@ Windows PowerShell: `irm vps0.cc/ip` · Script flags: `bash <(curl -sL vps0.cc/i
 
 ## Free Stock Watcher (Fork & Run)
 
-No server required — fork this repo and uncomment `schedule` in [`.github/workflows/watch-my-vps.yml`](./.github/workflows/watch-my-vps.yml) to poll `vps0.cc` hourly:
+Fork this repo and uncomment `schedule` in [`.github/workflows/watch-my-vps.yml`](./.github/workflows/watch-my-vps.yml) to check `vps0.cc` hourly on GitHub Actions without running your own server:
 
-- **Variables**: `WATCH_REGION` (e.g. `JP`), `WATCH_MAX_CNY` (e.g. `35`), `WATCH_ROUTE` (e.g. `CN2 GIA`), `WATCH_QUERY`
-- **Secrets**: `WEBHOOK_URL` (Discord / Feishu / DingTalk / Bark / generic) or `TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID`
-- **Open feeds**: [`data/snapshot.json`](./data/snapshot.json) (12h JSON snapshot) · [`feed.xml`](./feed.xml) (Atom RSS)
+- Repository Variables: `WATCH_REGION` (e.g. `JP`), `WATCH_MAX_CNY` (e.g. `35`), `WATCH_ROUTE` (e.g. `CN2 GIA`), `WATCH_QUERY`
+- Repository Secrets: `WEBHOOK_URL` (Discord / Feishu / DingTalk / Bark / generic) or `TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID`
+- Raw feeds: [`data/snapshot.json`](./data/snapshot.json) (updated every 12h) and [`feed.xml`](./feed.xml) (Atom RSS)
 
 ---
 
@@ -123,13 +123,13 @@ Standard IPv4 plans only, capped at 2 plans per provider. Full live catalog & pr
 | 12 | [梦云互联](https://vps0.cc/provider/mengyun) · [年费特惠【4-4】](https://vps0.cc/plan/mengyun-1jr5qlo) | Global | 4C 4G 50G · Unl. | — | **¥16.58**/mo (from ¥199/yr) |
 | 13 | [Chunkserve](https://vps0.cc/provider/chunkserve) · [Xeon Standard 2](https://vps0.cc/plan/expwh-chunkserve-sku-13) | NL | 2C 2G 25G · 5TB | — | **¥17.5**/mo (from €2.49/mo) |
 | 14 | [KhanWebHost](https://vps0.cc/provider/khanwebhost) · [CA-V4 xmas](https://vps0.cc/plan/store-khanwebhost-17hvkpl) | CA | 4G 50G · 2 TB | — | **¥20**/mo (from $3/mo) |
-| 15 | [Cherry Servers](https://vps0.cc/provider/cherryservers) · [Cloud VPS 1 (Gen 2)](https://vps0.cc/plan/social-cherryservers-899-1) | LT | 1C 1G 20G · 1TB | — | **¥21.08**/mo (from €3/mo) |
-| 16 | [Infomaniak](https://vps0.cc/provider/infomaniak) · [VPS Lite · 1 vCPU / 2 GB / 20…](https://vps0.cc/plan/infomaniak-lite-1cpu-2gb-20gb) | CH | 1C 2G 20G · 500 Mbit/s | — | **¥22.26**/mo (CHF 105.05/3yr) |
+| 15 | [Cherry Servers](https://vps0.cc/provider/cherryservers) · [Cloud VPS 1 (Gen 2)](https://vps0.cc/plan/social-cherryservers-899-1) | LT | 1C 1G 20G · 1TB | — | **¥21.09**/mo (from €3/mo) |
+| 16 | [Infomaniak](https://vps0.cc/provider/infomaniak) · [VPS Lite · 1 vCPU / 2 GB / 20…](https://vps0.cc/plan/infomaniak-lite-1cpu-2gb-20gb) | CH | 1C 2G 20G · 500 Mbit/s | — | **¥22.33**/mo (CHF 105.05/3yr) |
 | 17 | [HOSTAFRICA](https://vps0.cc/provider/hostafrica) · [Linux Cloud C1](https://vps0.cc/plan/hostafrica-south-africa-c1) | ZA | 1C 1G 20G · Unl. | — | **¥23.99**/mo (R65/mo) |
 | 18 | [UQIDC](https://vps0.cc/provider/uqidc) · [SLC-1G](https://vps0.cc/plan/uqidc-1hhpzo7) | US | 1C 1G 500G · 2TB | — | **¥25**/mo |
 | 19 | [KAGOYA CLOUD VPS](https://vps0.cc/provider/kagoya) · [NVMe 2GB](https://vps0.cc/plan/kagoya-nvme-2gb) | JP | 2C 2G 200G | — | **¥29.25**/mo (JP¥8580/yr) |
 | 20 | [稳爱云](https://vps0.cc/provider/wenaiyun) · [香港CN2 GIA 弹性 [大宽带] 2区](https://vps0.cc/plan/wenaiyun-dwozge) | HK | 1C 1G 20G · 10-20M | CN2 GIA · CN2 | **¥30**/mo |
-| 21 | [Vultr](https://vps0.cc/provider/vultr) · [vc2-1c-1gb](https://vps0.cc/plan/vultr-mex-vc2-1c-1gb) | MX · Mexico City | 1C 1G 25G · 1024 GB | — | **¥33.33**/mo ($5/mo) |
+| 21 | [Vultr](https://vps0.cc/provider/vultr) · [vc2-1c-1gb](https://vps0.cc/plan/vultr-mex-vc2-1c-1gb) | MX · Mexico City | 1C 1G 25G · 1024 GB | — | **¥33.34**/mo ($5/mo) |
 | 22 | [不二云](https://vps0.cc/provider/cb2) · [ECS·日本精品.大带宽](https://vps0.cc/plan/cb2-1r5np74) | JP | 1C 1G 500G · 500G | — | **¥35**/mo |
 | 23 | [桔子数据](https://vps0.cc/provider/95vps) · [香港优化CN2云-A型](https://vps0.cc/plan/95vps-j666xm) | HK | 2C 2G 30G · 10Mbps | CN2 · 73ms | **¥30**/mo |
 | 24 | [UQIDC](https://vps0.cc/provider/uqidc) · [Platinum 8259CL](https://vps0.cc/plan/uqidc-1y45evk) | Global | 1C 1G 20G | — | **¥9**/mo |
@@ -144,13 +144,13 @@ Standard IPv4 plans only, capped at 2 plans per provider. Full live catalog & pr
 | 33 | [HostEONS](https://vps0.cc/provider/hosteons) · [RYZEN 512 MB](https://vps0.cc/plan/expwh-hosteons-sku-119) | US | 1C 0.5G 10G · 500 GB | — | **¥13.33**/mo (from $24/yr) |
 | 34 | [DediOne](https://vps0.cc/provider/dedione) · [20260520-LAX.VPS.CN.2C2G40G-S…](https://vps0.cc/plan/store-dedione-1g705go) | US | 2G 40G · 200Mbps | 258ms | **¥14.44**/mo ($25.99/yr) |
 | 35 | [Lycheen](https://vps0.cc/provider/lycheen) · [US-SLC Lite V1 Tall](https://vps0.cc/plan/expwh-lycheen-sku-45) | US | 1C 1G 10G · 1 Gbps | BGP · 309ms | **¥14.8**/mo |
-| 36 | [RackNerd](https://vps0.cc/provider/racknerd) · [KVM · 512 MB RAM](https://vps0.cc/plan/racknerd-kvm-512mb) | Global | 1C 0.5G 30G · 500 GB | — | **¥14.99**/mo ($26.99/yr) |
-| 37 | [Bumboohost](https://vps0.cc/provider/bumboohost) · [BUMBOO#1-1](https://vps0.cc/plan/store-bumboohost-vqpogp) | Global | 1C 1G 20G · 200Mbps | — | **¥15.39**/mo (VND 60000/mo) |
+| 36 | [RackNerd](https://vps0.cc/provider/racknerd) · [KVM · 512 MB RAM](https://vps0.cc/plan/racknerd-kvm-512mb) | Global | 1C 0.5G 30G · 500 GB | — | **¥15**/mo ($26.99/yr) |
+| 37 | [Bumboohost](https://vps0.cc/provider/bumboohost) · [BUMBOO#1-1](https://vps0.cc/plan/store-bumboohost-vqpogp) | Global | 1C 1G 20G · 200Mbps | — | **¥15.3**/mo (VND 60000/mo) |
 | 38 | [彩豆云](https://vps0.cc/provider/caidouyun) · [洛杉矶小弹性](https://vps0.cc/plan/caidouyun-18yzkex) | US | 1C 1G 60G · 100-200Mbps | — | **¥16**/mo |
 | 39 | [FREAKHOSTING](https://vps0.cc/provider/freakhosting) · [Budget BVPS-1 (EPYC)](https://vps0.cc/plan/freakhosting-budget-1-us-los-angeles) | US | 1C 1G 25G · Unl. (Fair… | — | **¥17.5**/mo (€2.49/mo) |
 | 40 | [彩豆云](https://vps0.cc/provider/caidouyun) · [洛杉矶2H2G](https://vps0.cc/plan/caidouyun-1qvfred) | US | 2C 2G 60G · 100Mbps | — | **¥20**/mo |
 | 41 | [轻云互联](https://vps0.cc/provider/qingyunl) · [美国·晓](https://vps0.cc/plan/qingyunl-sku-209) | US | 0.5G 40G · Unl. | CN2 GIA · CN2 | **¥22**/mo |
-| 42 | [LunaNode](https://vps0.cc/provider/lunanode) · [m.1s](https://vps0.cc/plan/sheet-lunanode-m-1s-toronto-1-1-15-mo) | CA · Toronto | 1C 1G 15G · 1000 GB | 334ms | **¥23.33**/mo ($3.5/mo) |
+| 42 | [LunaNode](https://vps0.cc/provider/lunanode) · [m.1s](https://vps0.cc/plan/sheet-lunanode-m-1s-toronto-1-1-15-mo) | CA · Toronto | 1C 1G 15G · 1000 GB | 334ms | **¥23.34**/mo ($3.5/mo) |
 | 43 | [丽萨主机](https://vps0.cc/provider/lisahost) · [美国9929精品网 - 美国原生ip](https://vps0.cc/plan/lisahost-66) | US | 1C 1G 10G · 400GB | AS9929 · Native IP | **¥24.92**/mo (¥299/yr) |
 | 44 | [轻云互联](https://vps0.cc/provider/qingyunl) · [美国·御](https://vps0.cc/plan/qingyunl-sku-210) | US | 1G 70G · Unl. | CN2 GIA · CN2 | **¥29**/mo |
 | 45 | [丽萨主机](https://vps0.cc/provider/lisahost) · [美国4837三网大陆回程优化 - 双ISP家宽住宅美国原生…](https://vps0.cc/plan/lisahost-52) | US | 1C 1G 10G · 600GB | AS4837 · CN Opt | **¥33.25**/mo (¥399/yr) |
@@ -168,13 +168,14 @@ Standard IPv4 plans only, capped at 2 plans per provider. Full live catalog & pr
 
 > Full log: [docs/daily-movers.md](./docs/daily-movers.md) · RSS: `https://raw.githubusercontent.com/e-laniakea/awesome-vps-stock/main/feed.xml`
 
-- **Restock** · ExtraVM `1GB RAM` (JP) — **¥33.33/mo** · [View](https://vps0.cc/plan/store-extravm-1vh2rta)
+- **Restock** · 烟火云 `美国精品云 | 2核-2G-1024M` (US) — **¥28.00/mo** · [View](https://vps0.cc/plan/yanhuoidc-1w7g8dh)
+- **Restock** · 丽萨主机 (LisaHost) `韩国双ISP家庭宽带静态住宅原生IP VPS - 特价年付版` (KR) — **¥58.25/mo** · [View](https://vps0.cc/plan/lisahost-134)
 
 ---
 
 ## Providers & Community
 
-- Hosting providers can submit public pricing pages or JSON feeds via [Submit Provider](https://github.com/e-laniakea/awesome-vps-stock/issues/new?template=submit-provider.yml) (already integrated via Issues: TovaHub, Zenyx, Adapt Cloud, FREAKHOSTING — 491 providers tracked).
-- Share benchmarks / IP reports: [Benchmark Report](https://github.com/e-laniakea/awesome-vps-stock/issues/new?template=benchmark-report.yml) · [Discussions](https://github.com/e-laniakea/awesome-vps-stock/discussions) · [Telegram](https://t.me/+EPmM0bqTmSJkNDk1)
+- Providers or users can submit public pricing pages or JSON feeds via [Submit Provider](https://github.com/e-laniakea/awesome-vps-stock/issues/new?template=submit-provider.yml) (TovaHub, Zenyx, Adapt Cloud, and FREAKHOSTING were added this way).
+- Share network or IP tests: [Benchmark Report](https://github.com/e-laniakea/awesome-vps-stock/issues/new?template=benchmark-report.yml) · [Discussions](https://github.com/e-laniakea/awesome-vps-stock/discussions) · [Telegram](https://t.me/+EPmM0bqTmSJkNDk1)
 
-Data synced from [vps0.cc](https://vps0.cc/); always verify final pricing and stock at checkout.
+Synced from [vps0.cc](https://vps0.cc/). Prices and stock change quickly, so double-check the provider checkout page before ordering.

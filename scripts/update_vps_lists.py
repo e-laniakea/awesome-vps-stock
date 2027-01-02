@@ -451,9 +451,9 @@ def render_zh_readme(
     drops: list[dict],
     deals: list[dict],
 ) -> str:
-    providers = summary.get("providers", 491)
-    plans = summary.get("plans", 15200)
-    available = summary.get("available", len(top50))
+    providers = int(summary.get("providers", 491))
+    plans = int(summary.get("plans", 15200))
+    available = int(summary.get("available", len(top50)))
 
     return f"""<p align="center">
   <a href="https://vps0.cc/">
@@ -464,7 +464,7 @@ def render_zh_readme(
 <h1 align="center">Awesome VPS Stock</h1>
 
 <p align="center">
-  每 12 小时自动同步全球 <strong>{providers} 家厂商 / {plans} 款套餐</strong>（当前有货 <strong>{available}</strong> 款），统一折算月付人民币（<code>{updated_bj}</code> UTC+8）；附带一行 <code>curl vps0.cc/ip</code> 纯净度检测与免费 GitHub Actions 补货盯盘。
+  每 12 小时同步一次 <strong>{providers} 家厂商 / {plans:,} 款套餐</strong>的库存和月付折算价（当前有货 <strong>{available:,}</strong> 款，更新于 <code>{updated_bj}</code> UTC+8），另附 <code>curl vps0.cc/ip</code> 查 IP 和 GitHub Actions 补货提醒。
 </p>
 
 <p align="center">
@@ -490,7 +490,7 @@ def render_zh_readme(
 
 ## 一行命令查 IP 纯净度
 
-任意 Linux / macOS / Windows 终端直接执行（纯 `curl`，无需本地执行脚本、零依赖）：
+只用 `curl` 查出口 IP，不在本地执行脚本（Linux / macOS / Git Bash 可直接跑，Windows PowerShell 请用 `irm vps0.cc/ip`）：
 
 ```bash
 curl vps0.cc/ip                  # 查本机出口 IP 纯净度
@@ -498,7 +498,7 @@ curl vps0.cc/ip/1.1.1.1          # 查任意 IP / 域名 / ASN（如 AS13335）
 curl "vps0.cc/ip?md=1"           # 输出论坛 Markdown 表格（另支持 ?json=1 / ?plain=1）
 ```
 
-Windows PowerShell 请用 `irm vps0.cc/ip` · 脚本传参：`bash <(curl -sL vps0.cc/ip.sh) [IP|域名|ASN] [--md|--json|--plain]` · 网页版带 5 节点实时 Ping：[vps0.cc/ipcheck](https://vps0.cc/ipcheck)。
+习惯命令行参数也可以用 `bash <(curl -sL vps0.cc/ip.sh) [IP|域名|ASN] [--md|--json|--plain]`；需要 5 节点实时 Ping 看网页版 [vps0.cc/ipcheck](https://vps0.cc/ipcheck)。
 
 ```text
 ╭─ VPS0.cc · IP Purity Report ──────────────────────────────
@@ -517,11 +517,11 @@ Windows PowerShell 请用 `irm vps0.cc/ip` · 脚本传参：`bash <(curl -sL vp
 
 ## 免费自建补货盯盘（Fork 即用）
 
-无需服务器：Fork 本仓库，取消 [`.github/workflows/watch-my-vps.yml`](./.github/workflows/watch-my-vps.yml) 中的 `schedule` 注释即可每小时自动盯盘：
+Fork 本仓库后，取消 [`.github/workflows/watch-my-vps.yml`](./.github/workflows/watch-my-vps.yml) 里 `schedule` 的注释，就能借 GitHub Actions 每小时查一次库存，不用自己挂服务器：
 
-- **Variables** 配筛选：`WATCH_REGION`（如 `JP`）、`WATCH_MAX_CNY`（如 `35`）、`WATCH_ROUTE`（如 `CN2 GIA`）、`WATCH_QUERY`
-- **Secrets** 配推送：`WEBHOOK_URL`（飞书 / 钉钉 / Discord / Bark / Server酱）或 `TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID`
-- **开放数据源**：[`data/snapshot.json`](./data/snapshot.json)（12 小时结构化快照）· [`feed.xml`](./feed.xml)（Atom RSS）
+- 筛选条件（Repository Variables）：`WATCH_REGION`（如 `JP`）、`WATCH_MAX_CNY`（如 `35`）、`WATCH_ROUTE`（如 `CN2 GIA`）、`WATCH_QUERY`
+- 通知渠道（Repository Secrets）：`WEBHOOK_URL`（飞书 / 钉钉 / Discord / Bark / Server酱）或 `TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID`
+- 原始数据：[`data/snapshot.json`](./data/snapshot.json)（每 12 小时更新）和 [`feed.xml`](./feed.xml)（Atom RSS）
 
 ---
 
@@ -575,10 +575,10 @@ Windows PowerShell 请用 `irm vps0.cc/ip` · 脚本传参：`bash <(curl -sL vp
 
 ## 厂商接入与社区
 
-- 欢迎厂商或用户提交公开定价页 / JSON 源（已通过 Issue 接入 TovaHub、Zenyx、Adapt Cloud、FREAKHOSTING 等官方目录）：[Submit Provider]({REPO_URL}/issues/new?template=submit-provider.yml)
-- 投递线路或 IP 实测：[Benchmark Report]({REPO_URL}/issues/new?template=benchmark-report.yml) · [Discussions]({REPO_URL}/discussions) · [Telegram 群](https://t.me/+EPmM0bqTmSJkNDk1)
+- 厂商或用户想补充公开定价页 / JSON 接口，可直接提 [Submit Provider]({REPO_URL}/issues/new?template=submit-provider.yml)（TovaHub、Zenyx、Adapt Cloud、FREAKHOSTING 都是通过 Issue 接入的）。
+- 反馈线路或 IP 实测：[Benchmark Report]({REPO_URL}/issues/new?template=benchmark-report.yml) · [Discussions]({REPO_URL}/discussions) · [Telegram 群](https://t.me/+EPmM0bqTmSJkNDk1)
 
-数据同步自 [vps0.cc](https://vps0.cc/)，下单前请以厂商结账页为准。
+数据来自 [vps0.cc](https://vps0.cc/)，价格和库存变动较快，下单前请以厂商结账页为准。
 """
 
 
@@ -591,9 +591,9 @@ def render_en_readme(
     drops: list[dict],
     deals: list[dict],
 ) -> str:
-    providers = summary.get("providers", 491)
-    plans = summary.get("plans", 15200)
-    available = summary.get("available", len(top50))
+    providers = int(summary.get("providers", 491))
+    plans = int(summary.get("plans", 15200))
+    available = int(summary.get("available", len(top50)))
 
     return f"""<p align="center">
   <a href="https://vps0.cc/">
@@ -604,7 +604,7 @@ def render_en_readme(
 <h1 align="center">Awesome VPS Stock</h1>
 
 <p align="center">
-  Twice-daily verified <code>in-stock</code> VPS index across <strong>{providers} providers / {plans} plans</strong> (<strong>{available}</strong> in stock as of <code>{updated_utc}</code> UTC) — plus a one-line <code>curl vps0.cc/ip</code> purity checker and a free GitHub Actions stock watcher.
+  Tracks in-stock VPS plans across <strong>{providers} providers / {plans:,} plans</strong> (<strong>{available:,}</strong> in stock as of <code>{updated_utc}</code> UTC), refreshed twice a day. Also includes a <code>curl vps0.cc/ip</code> check and a GitHub Actions restock watcher.
 </p>
 
 <p align="center">
@@ -630,7 +630,7 @@ def render_en_readme(
 
 ## One-Line IP Purity Check
 
-Run on any Linux / macOS / Windows terminal (pure `curl`, no local script execution required):
+Check an IP over plain `curl` without running any local script (on Windows PowerShell, use `irm vps0.cc/ip`):
 
 ```bash
 curl vps0.cc/ip                  # check your current exit IP
@@ -638,7 +638,7 @@ curl vps0.cc/ip/1.1.1.1          # check any IP, domain, or ASN (e.g. AS13335)
 curl "vps0.cc/ip?md=1"           # forum-ready Markdown table (or ?json=1 / ?plain=1)
 ```
 
-Windows PowerShell: `irm vps0.cc/ip` · Script flags: `bash <(curl -sL vps0.cc/ip.sh) [ip|domain|asn] [--md|--json|--plain]` · Web UI with 5-region ping: [vps0.cc/ipcheck](https://vps0.cc/ipcheck).
+Prefer CLI flags? Use `bash <(curl -sL vps0.cc/ip.sh) [ip|domain|asn] [--md|--json|--plain]`. For 5-region live ping, see [vps0.cc/ipcheck](https://vps0.cc/ipcheck).
 
 ```text
 ╭─ VPS0.cc · IP Purity Report ──────────────────────────────
@@ -657,11 +657,11 @@ Windows PowerShell: `irm vps0.cc/ip` · Script flags: `bash <(curl -sL vps0.cc/i
 
 ## Free Stock Watcher (Fork & Run)
 
-No server required — fork this repo and uncomment `schedule` in [`.github/workflows/watch-my-vps.yml`](./.github/workflows/watch-my-vps.yml) to poll `vps0.cc` hourly:
+Fork this repo and uncomment `schedule` in [`.github/workflows/watch-my-vps.yml`](./.github/workflows/watch-my-vps.yml) to check `vps0.cc` hourly on GitHub Actions without running your own server:
 
-- **Variables**: `WATCH_REGION` (e.g. `JP`), `WATCH_MAX_CNY` (e.g. `35`), `WATCH_ROUTE` (e.g. `CN2 GIA`), `WATCH_QUERY`
-- **Secrets**: `WEBHOOK_URL` (Discord / Feishu / DingTalk / Bark / generic) or `TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID`
-- **Open feeds**: [`data/snapshot.json`](./data/snapshot.json) (12h JSON snapshot) · [`feed.xml`](./feed.xml) (Atom RSS)
+- Repository Variables: `WATCH_REGION` (e.g. `JP`), `WATCH_MAX_CNY` (e.g. `35`), `WATCH_ROUTE` (e.g. `CN2 GIA`), `WATCH_QUERY`
+- Repository Secrets: `WEBHOOK_URL` (Discord / Feishu / DingTalk / Bark / generic) or `TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID`
+- Raw feeds: [`data/snapshot.json`](./data/snapshot.json) (updated every 12h) and [`feed.xml`](./feed.xml) (Atom RSS)
 
 ---
 
@@ -708,10 +708,10 @@ Standard IPv4 plans only, capped at 2 plans per provider. Full live catalog & pr
 
 ## Providers & Community
 
-- Hosting providers can submit public pricing pages or JSON feeds via [Submit Provider]({REPO_URL}/issues/new?template=submit-provider.yml) (already integrated via Issues: TovaHub, Zenyx, Adapt Cloud, FREAKHOSTING — {providers} providers tracked).
-- Share benchmarks / IP reports: [Benchmark Report]({REPO_URL}/issues/new?template=benchmark-report.yml) · [Discussions]({REPO_URL}/discussions) · [Telegram](https://t.me/+EPmM0bqTmSJkNDk1)
+- Providers or users can submit public pricing pages or JSON feeds via [Submit Provider]({REPO_URL}/issues/new?template=submit-provider.yml) (TovaHub, Zenyx, Adapt Cloud, and FREAKHOSTING were added this way).
+- Share network or IP tests: [Benchmark Report]({REPO_URL}/issues/new?template=benchmark-report.yml) · [Discussions]({REPO_URL}/discussions) · [Telegram](https://t.me/+EPmM0bqTmSJkNDk1)
 
-Data synced from [vps0.cc](https://vps0.cc/); always verify final pricing and stock at checkout.
+Synced from [vps0.cc](https://vps0.cc/). Prices and stock change quickly, so double-check the provider checkout page before ordering.
 """
 
 

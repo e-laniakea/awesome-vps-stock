@@ -2,7 +2,7 @@
 
 [中文总榜](../README_ZH.md) · [English](../README.md) · [vps0.cc](https://vps0.cc/) · [原生/家宽专题](https://vps0.cc/vps/native-ip) · [IP 纯净度查询](https://vps0.cc/ipcheck)
 
-> 更新：`2027-01-02 16:26`（UTC+8）｜ 收录 `30` 款
+> 更新：`2027-01-02 20:39`（UTC+8）｜ 收录 `30` 款
 
 自带原生 IP、双 ISP 或住宅家宽标签的在售套餐，下单后可用 [vps0.cc/ipcheck](https://vps0.cc/ipcheck) 复测纯净度。
 
@@ -31,10 +31,10 @@
 | 21 | [丽萨主机](https://vps0.cc/provider/lisahost) · [日本原生IP大带宽VPS - IIJ国际线路优化](https://vps0.cc/plan/lisahost-96) | 日本 | 1C 1G 10G · 600GB | IIJ · 原生 IP | **¥41.58**/月 (¥499/年) |
 | 22 | [丽萨主机](https://vps0.cc/provider/lisahost) · [【特价年付】日本原生IP大带宽VPS - 特价年付版](https://vps0.cc/plan/lisahost-171) | 日本 | 1C 1G 10G · 600GB | IIJ · 原生 IP | **¥41.58**/月 (¥499/年) |
 | 23 | [桔子数据](https://vps0.cc/provider/95vps) · [德国双ISP住宅云主机◆2核 4GB B型](https://vps0.cc/plan/95vps-1s3mcs7) | 德国 | 2C 4G 50G · 不限 | 住宅 / 家宽 · 双 ISP | **¥42**/月 |
-| 24 | [桔子数据](https://vps0.cc/provider/95vps) · [美国双ISP住宅云主机◆2核 2GB 500Mbps](https://vps0.cc/plan/95vps-1y5i40b) | 美国 | 2C 2G 40G · 500G | 住宅 / 家宽 · 双 ISP | **¥45**/月 |
-| 25 | [OneTechCloud](https://vps0.cc/provider/onetechcloud) · [US9929 1C1G-双ISP](https://vps0.cc/plan/onetechcloud-1v50ai1) | 美国 | 1C 1G 20G · 1000 GB | AS9929 · 双 ISP | **¥48**/月 |
-| 26 | [MHYIDC](https://vps0.cc/provider/mhyidc) · [TW-HKG - 2048M](https://vps0.cc/plan/store-mhyidc-1emj7nq) | 香港 | 2C 2G 40G | 原生 IP | **¥49.99**/月 |
-| 27 | [OneTechCloud](https://vps0.cc/provider/onetechcloud) · [US4837 2C2G-双ISP](https://vps0.cc/plan/onetechcloud-6bmvp) | 美国 | 2C 2G 20G · 2000 GB | AS4837 · 双 ISP | **¥54**/月 |
-| 28 | [桔子数据](https://vps0.cc/provider/95vps) · [德国双ISP住宅云主机◆4核 4GB C型](https://vps0.cc/plan/95vps-148pj20) | 德国 | 4C 4G 60G · 不限 | 住宅 / 家宽 · 双 ISP | **¥54**/月 |
-| 29 | [桔子数据](https://vps0.cc/provider/95vps) · [德国双ISP住宅云主机◆2核 4GB 500Mbps](https://vps0.cc/plan/95vps-icszzu) | 德国 | 2C 4G 50G · 1000G | 住宅 / 家宽 · 双 ISP | **¥54**/月 |
-| 30 | [丽萨主机](https://vps0.cc/provider/lisahost) · [【特价年付】韩国双ISP家庭宽带静态住宅原生IP VPS…](https://vps0.cc/plan/lisahost-174) | 韩国 | 1C 1G 10G · 1000GB | 固定 IP · 原生 IP | **¥58.25**/月 (¥699/年) |
+| 24 | [OneTechCloud](https://vps0.cc/provider/onetechcloud) · [US9929 1C1G-双ISP](https://vps0.cc/plan/onetechcloud-1v50ai1) | 美国 | 1C 1G 20G · 1000 GB | AS9929 · 双 ISP | **¥48**/月 |
+| 25 | [MHYIDC](https://vps0.cc/provider/mhyidc) · [TW-HKG - 2048M](https://vps0.cc/plan/store-mhyidc-1emj7nq) | 香港 | 2C 2G 40G | 原生 IP | **¥49.99**/月 |
+| 26 | [OneTechCloud](https://vps0.cc/provider/onetechcloud) · [US4837 2C2G-双ISP](https://vps0.cc/plan/onetechcloud-6bmvp) | 美国 | 2C 2G 20G · 2000 GB | AS4837 · 双 ISP | **¥54**/月 |
+| 27 | [桔子数据](https://vps0.cc/provider/95vps) · [德国双ISP住宅云主机◆4核 4GB C型](https://vps0.cc/plan/95vps-148pj20) | 德国 | 4C 4G 60G · 不限 | 住宅 / 家宽 · 双 ISP | **¥54**/月 |
+| 28 | [桔子数据](https://vps0.cc/provider/95vps) · [德国双ISP住宅云主机◆2核 4GB 500Mbps](https://vps0.cc/plan/95vps-icszzu) | 德国 | 2C 4G 50G · 1000G | 住宅 / 家宽 · 双 ISP | **¥54**/月 |
+| 29 | [丽萨主机](https://vps0.cc/provider/lisahost) · [【特价年付】韩国双ISP家庭宽带静态住宅原生IP VPS…](https://vps0.cc/plan/lisahost-174) | 韩国 | 1C 1G 10G · 1000GB | 固定 IP · 原生 IP | **¥58.25**/月 (¥699/年) |
+| 30 | [丽萨主机](https://vps0.cc/provider/lisahost) · [韩国双ISP家庭宽带静态住宅原生IP VPS - 特价年付版](https://vps0.cc/plan/lisahost-134) | 韩国 | 1C 1G 10G · 1000GB | 固定 IP · 原生 IP | **¥58.25**/月 (¥699/年) |
