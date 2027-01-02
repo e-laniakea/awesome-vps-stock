@@ -2,7 +2,7 @@
 
 [中文总榜](../README_ZH.md) · [English](../README.md) · [vps0.cc](https://vps0.cc/) · [捡漏区](https://vps0.cc/deals)
 
-> 更新：`2027-01-02 04:59`（UTC+8）
+> 更新：`2027-01-02 16:26`（UTC+8）
 
 ## 日本 Japan
 
@@ -20,11 +20,11 @@
 | 8 | [烟火云](https://vps0.cc/provider/yanhuoidc) · [日本轻量云 \| 2核-2G-10M](https://vps0.cc/plan/yanhuoidc-at7ytw) | 日本 | 2C 2G 40G · 10M | 118ms | **¥24**/月 |
 | 9 | [BandwagonHost](https://vps0.cc/provider/bandwagonhost) · [SPECIAL 40G KVM PROMO V5 - CN…](https://vps0.cc/plan/social-bandwagonhost-88-jpos-1) | 日本·Osaka | 3C 2G 40G · 2000 GB | CN2 GIA · CN2 | **¥199.97**/月 ($89.99/季) |
 | 10 | [BackWaves](https://vps0.cc/provider/backwaves) · [JP \| TKY \| Global 01](https://vps0.cc/plan/expwh-backwaves-sku-54) | 日本 | 1C 1G 10G · 1500 Mbps | BGP · 固定 IP · 377ms | **¥21.17**/月 (起HK$24.9/月) |
-| 11 | [BackWaves](https://vps0.cc/provider/backwaves) · [JP \| TKY \| Global 02](https://vps0.cc/plan/expwh-backwaves-sku-55) | 日本 | 2C 2G 10G · 2500 Mbps | BGP · 固定 IP · 377ms | **¥42.42**/月 (起HK$49.9/月) |
-| 12 | [丽萨主机](https://vps0.cc/provider/lisahost) · [日本原生IP大带宽VPS - IIJ国际线路优化](https://vps0.cc/plan/lisahost-96) | 日本 | 1C 1G 10G · 600GB | IIJ · 原生 IP | **¥41.58**/月 (¥499/年) |
-| 13 | [丽萨主机](https://vps0.cc/provider/lisahost) · [【特价年付】日本原生IP大带宽VPS - 特价年付版](https://vps0.cc/plan/lisahost-171) | 日本 | 1C 1G 10G · 600GB | IIJ · 原生 IP | **¥41.58**/月 (¥499/年) |
-| 14 | [BackWaves](https://vps0.cc/provider/backwaves) · [TKY \| BGP \| IIJ 04](https://vps0.cc/plan/expwh-backwaves-sku-14) | 日本·东京 | 4C 4G 20G · 1500 Mbps | IIJ · BGP · 71ms | **¥254.97**/月 (起HK$299.9/月) |
-| 15 | [GreenCloud](https://vps0.cc/provider/greencloud) · [KVMJP-2 (IIJ)](https://vps0.cc/plan/store-greencloud-no33xd) | 日本·东京 | 1C 2G 15G · 1TB | IIJ · 110ms | **¥66.66**/月 ($10/月) |
+| 11 | [ExtraVM](https://vps0.cc/provider/extravm) · [1GB RAM](https://vps0.cc/plan/store-extravm-1vh2rta) | 日本·东京 | 1C 1G 15G · 1TB | 392ms | **¥33.33**/月 ($5/月) |
+| 12 | [BackWaves](https://vps0.cc/provider/backwaves) · [JP \| TKY \| Global 02](https://vps0.cc/plan/expwh-backwaves-sku-55) | 日本 | 2C 2G 10G · 2500 Mbps | BGP · 固定 IP · 377ms | **¥42.42**/月 (起HK$49.9/月) |
+| 13 | [丽萨主机](https://vps0.cc/provider/lisahost) · [日本原生IP大带宽VPS - IIJ国际线路优化](https://vps0.cc/plan/lisahost-96) | 日本 | 1C 1G 10G · 600GB | IIJ · 原生 IP | **¥41.58**/月 (¥499/年) |
+| 14 | [丽萨主机](https://vps0.cc/provider/lisahost) · [【特价年付】日本原生IP大带宽VPS - 特价年付版](https://vps0.cc/plan/lisahost-171) | 日本 | 1C 1G 10G · 600GB | IIJ · 原生 IP | **¥41.58**/月 (¥499/年) |
+| 15 | [BackWaves](https://vps0.cc/provider/backwaves) · [TKY \| BGP \| IIJ 04](https://vps0.cc/plan/expwh-backwaves-sku-14) | 日本·东京 | 4C 4G 20G · 1500 Mbps | IIJ · BGP · 71ms | **¥254.97**/月 (起HK$299.9/月) |
 
 ## 香港 Hong Kong
 

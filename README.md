@@ -7,7 +7,7 @@
 <h1 align="center">Awesome VPS Stock</h1>
 
 <p align="center">
-  Twice-daily verified <code>in-stock</code> VPS index across <strong>491 providers / 15203 plans</strong> (<strong>12216</strong> in stock as of <code>2027-01-01 20:59</code> UTC) — plus a one-line <code>curl vps0.cc/ip</code> purity checker and a free GitHub Actions stock watcher.
+  Twice-daily verified <code>in-stock</code> VPS index across <strong>491 providers / 15203 plans</strong> (<strong>12252</strong> in stock as of <code>2027-01-02 08:26</code> UTC) — plus a one-line <code>curl vps0.cc/ip</code> purity checker and a free GitHub Actions stock watcher.
 </p>
 
 <p align="center">
@@ -25,8 +25,8 @@
   <a href="https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml"><img src="https://github.com/e-laniakea/awesome-vps-stock/actions/workflows/update-vps-stock.yml/badge.svg" alt="Auto Update"></a>
   <img src="https://img.shields.io/badge/Providers-491-1d4ed8?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Plans-15203-0f766e?style=flat-square" alt="Plans">
-  <img src="https://img.shields.io/badge/In%20Stock-12216-15803d?style=flat-square" alt="In Stock">
-  <img src="https://img.shields.io/badge/Updated-2027--01--01%2020%3A59-475569?style=flat-square" alt="Updated">
+  <img src="https://img.shields.io/badge/In%20Stock-12252-15803d?style=flat-square" alt="In Stock">
+  <img src="https://img.shields.io/badge/Updated-2027--01--02%2008%3A26-475569?style=flat-square" alt="Updated">
 </p>
 
 ---
@@ -168,11 +168,7 @@ Standard IPv4 plans only, capped at 2 plans per provider. Full live catalog & pr
 
 > Full log: [docs/daily-movers.md](./docs/daily-movers.md) · RSS: `https://raw.githubusercontent.com/e-laniakea/awesome-vps-stock/main/feed.xml`
 
-- **Restock** · ExtraVM `1GB RAM` (SG) — **¥33.33/mo** · [View](https://vps0.cc/plan/store-extravm-18nmnur)
-- **Restock** · 桔子数据 `美国双ISP住宅云主机◆2核 2GB A型` (US) — **¥38.00/mo** · [View](https://vps0.cc/plan/95vps-l6j0xj)
-- **Restock** · 桔子数据 `美国双ISP住宅云主机◆2核 2GB 500Mbps` (US) — **¥45.00/mo** · [View](https://vps0.cc/plan/95vps-1y5i40b)
-- **Restock** · ExtraVM `2GB RAM` (SG) — **¥53.33/mo** · [View](https://vps0.cc/plan/store-extravm-e55hc2)
-- **Restock** · OneTechCloud `US4837 2C2G-双ISP` (US) — **¥54.00/mo** · [View](https://vps0.cc/plan/onetechcloud-6bmvp)
+- **Restock** · ExtraVM `1GB RAM` (JP) — **¥33.33/mo** · [View](https://vps0.cc/plan/store-extravm-1vh2rta)
 
 ---
 
